@@ -26,4 +26,4 @@ Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirem
 
 Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://x.com/lachkarme). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
 
-No open-source license is included. Contact [Salah Eddine Lachkar](https://x.com/lachkarme) for usage and redistribution terms.
+Najma 212 is **free for personal and commercial use**, including logos, merchandise and web embedding. No credit is required. Please link to this repository instead of sharing the files. See the [Najma 212 Free Use License](LICENSE.txt) for restrictions on resale, redistribution and modification of the fonts.

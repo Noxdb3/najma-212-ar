@@ -105,6 +105,7 @@ def compileface(w,data,kern):
     fb.setupHorizontalMetrics(met)
     fb.setupHorizontalHeader(ascent=1510,descent=-675,lineGap=0)
     names={'familyName':family if w!=300 else family+' Light','styleName':style if w!=300 else 'Regular','uniqueFontIdentifier':f'1.000;N212;{stem}-{style}','fullName':family+' '+style,'psName':stem+'-'+style,'version':'Version 1.000','typographicFamily':family,'typographicSubfamily':style,'description':'A geometric display typeface built around the four distinct letters in the supplied Morocco wordmark. Latin and Moroccan Tifinagh.'}
+    names.update({13: 'Free for personal and commercial use, including logos. No attribution required. Font file resale, redistribution and modification are restricted. See the Najma 212 Free Use License.', 14: 'https://github.com/artpumpkin/najma-212/blob/main/LICENSE.txt'})
     fb.setupNameTable(names)
     fb.setupOS2(version=4,sTypoAscender=1510,sTypoDescender=-675,sTypoLineGap=0,usWinAscent=1510,usWinDescent=675,usWeightClass=w,usWidthClass=5,fsSelection=(0x80 | (32 if w==700 else 64)),sCapHeight=1000,sxHeight=720,achVendID='N212',fsType=0,usDefaultChar=0,usBreakChar=32,yStrikeoutPosition=460,yStrikeoutSize=94)
     fb.setupPost(underlinePosition=-220,underlineThickness=92)
