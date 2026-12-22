@@ -1,6 +1,6 @@
 # Najma 212
 
-A Moroccan variable display typeface for Latin and Tifinagh. The weight axis runs from 300 to 700.
+A Moroccan variable display typeface for Latin and Tifinagh and Arabic. The weight axis runs from 300 to 700.
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
