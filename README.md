@@ -1,6 +1,7 @@
 # Najma 212
 
-<img width="2560" height="1280" alt="MOROCCO in Najma 212, red on black" src="https://github.com/user-attachments/assets/fd5aa9dd-e1c1-42df-ac9e-0cc4bde51dbc" />
+<img width="2560" height="1280" alt="01-banner-crimson" src="https://github.com/user-attachments/assets/38fb330c-6179-44de-8bae-9c75e4e3adae" />
+
 
 **One star. Four letters. A whole typeface.**
 
@@ -12,13 +13,13 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights" src="https://github.com/user-attachments/assets/2aa6d80c-5bf5-4a1e-abba-48247e03a01b" />
+<img width="2560" height="1600" alt="02-weights-crimson" src="https://github.com/user-attachments/assets/f7a75831-631b-4ff5-be34-472b7c30ed3d" />
 
 ## Characters
 
-<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/b9fecf9c-c0e3-4b4a-949d-e8904661f8b7" />
+<img width="2560" height="1600" alt="03-latin-crimson" src="https://github.com/user-attachments/assets/c14f8d16-0935-4e98-8131-05cf2642e204" />
 
-<img width="2560" height="1600" alt="03-latin" src="https://github.com/user-attachments/assets/ab59484e-b96f-453a-b2a8-75cd0e5a6d25" />
+<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/6a645ba0-da1a-4d1c-a5b5-a977ed71889b" />
 
 ## Install
 
