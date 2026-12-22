@@ -1,13 +1,28 @@
 # Najma 212
 
-A Moroccan variable display typeface for Latin and Tifinagh. The weight axis runs from 300 to 700.
+<img width="2560" height="1280" alt="MOROCCO in Najma 212, red on black" src="https://github.com/user-attachments/assets/fd5aa9dd-e1c1-42df-ac9e-0cc4bde51dbc" />
+
+**One star. Four letters. A whole typeface.**
+
+Najma 212 is a Moroccan variable display typeface inspired by the star on the national flag. It began with four letters drawn from that star (M, O, R and C) and grew into a family for both Latin and Tifinagh, the script of Amazigh.
+
+*Najma* means “star” in Arabic, and *212* is Morocco’s dialling code. With sharp angles, pointed terminals and weights from 300 to 700, it is made for posters, headlines, logos and anything else that should feel unmistakably Moroccan.
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## Weights
+
+<img width="2560" height="1600" alt="02-weights" src="https://github.com/user-attachments/assets/2aa6d80c-5bf5-4a1e-abba-48247e03a01b" />
+
+## Characters
+
+<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/b9fecf9c-c0e3-4b4a-949d-e8904661f8b7" />
+
+<img width="2560" height="1600" alt="03-latin" src="https://github.com/user-attachments/assets/ab59484e-b96f-453a-b2a8-75cd0e5a6d25" />
+
 ## Install
 
-[Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes static Light, Regular and Bold fonts.
-
+[Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes the font ttf file.
 ## Web specimen
 
 Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212-Variable.woff2). Load the stylesheet and apply the `najma` class. The `signature` class activates the joined MOROCCO lettering.
