@@ -7,6 +7,8 @@ def nam(c):
     if '.' in c and len(c)>1 and c[0].isnumeric():return UV2AGL[ord(c[0])]+c[1:]
     if len(c)>1:return c
     return UV2AGL.get(ord(c),'uni%04X'%ord(c))
+LEGS={'R':'R.short','M':'M.short','W':'W.short','R.long':'R','M.long':'M','W.long':'W'}
+legs=lambda c:LEGS.get(c,c)   # spacing rules below were written for the v1 names
 def spacing_glyph(c):
     if c in mapping:
         o,m=mapping[c]
@@ -21,12 +23,12 @@ def place(g):
         base=spacing_glyph(c)
         shp=g[base]
         l,t,r,b=shp.bounds
+        key=legs(c);base=legs(base)
         ls=rs=5.5
-        if base in 'HIUBDEFKLNbilhkmnprtuı' or c in ('R.short',):ls=7
+        if base in 'HIUBDEFKLNbilhkmnprtuı' or base=='R.short':ls=7
         if base in 'HINUlhiıdtuqnmb':rs=7
-        if base in 'ACOQSGVMRWXPFJTZY0123456789acsvwxyzog' or c in ('W.short','M.short','0.slash'):ls=rs=4
-        if base in 'MPRA':ls=0
-        if base in 'MR':rs=0
+        if base in 'ACOQSGVMRWXPFJTZY0123456789acsvwxyzog' or base in ('W.short','M.short','0.slash'):ls=rs=4
+        if base in 'A':ls=2.5
         if base in 'TVWY':ls=rs=2.5
         if c in '.:,;!?' and len(c)==1:ls=rs=8
         if base=='ı':ls=rs=8.5
@@ -84,14 +86,15 @@ def kernmatrix(data,ks,gap=5.25,vert=1):
     b=glow(-L,gap/2).T.copy().astype(np.float32)
     for xx,yy in zip(a,b):np.maximum(out,xx[:,None]+yy[None,:],out=out)
     return out
+TIF='ⴰⴱⴳⴷⴹⴻⴼⴽⵀⵃⵄⵅⵇⵉⵊⵍⵎⵏⵓⵔⵕⵖⵙⵚⵛⵜⵟⵡⵢⵣⵥ'
 def kerning(data):
     d=data[400][0]
-    ks=[c for c in d if (c in mapping or c in string.ascii_letters+string.digits+'-.!?,«»“”‘’–:;—ØøıŁłÆæœŒŊŋßĲŸĳþđÐŁĐÞç' or c in ('M.short','W.short','R.short','0.slash') or c in 'ⴰⴱⴳⴷⴹⴻⴼⴽⵀⵃⵄⵅⵇⵉⵊⵍⵎⵏⵓⵔⵕⵖⵙⵚⵛⵜⵟⵡⵢⵣⵥⵯ')]
+    ks=[c for c in d if (c in mapping or c in string.ascii_letters+string.digits+'ɛƐɣƔ-.!?,«»“”‘’–:;—ØøıŁłÆæœŒŊŋßĲŸĳþđÐŁĐÞç' or c in ('M.long','W.long','R.long','0.slash') or c in 'ⴰⴱⴳⴷⴹⴻⴼⴽⵀⵃⵄⵅⵇⵉⵊⵍⵎⵏⵓⵔⵕⵖⵙⵚⵛⵜⵟⵡⵢⵣⵥⵯ')]
     km=kernmatrix(data,ks,6.5)
     k={}
     for ia,a in enumerate(ks):
         for ib,b in enumerate(ks):
-            u=spacing_glyph(a);v=spacing_glyph(b)
+            u=legs(spacing_glyph(a));v=legs(spacing_glyph(b))
             if (a in 'ⴰⴱⴳⴷⴹⴻⴼⴽⵀⵃⵄⵅⵇⵉⵊⵍⵎⵏⵓⵔⵕⵖⵙⵚⵛⵜⵟⵡⵢⵣⵥⵯ')!=(b in 'ⴰⴱⴳⴷⴹⴻⴼⴽⵀⵃⵄⵅⵇⵉⵊⵍⵎⵏⵓⵔⵕⵖⵙⵚⵛⵜⵟⵡⵢⵣⵥⵯ'):continue
             gap=km[ia,ib]
             x=gap
@@ -109,8 +112,13 @@ def kerning(data):
             if u=='R' and v in 'A':maxmove=27
             if u=='ⵯ' or v=='ⵯ':maxmove=6
             if u in '.,:!;' or v in '.,:!;':maxmove=17
+            if u in ('R.short','M.short','W.short','J') or v in ('R.short','M.short','W.short','J'):maxmove=max(maxmove,28);x+=3.6
+            if u in TIF and v in TIF:   # room between the letters, more between two stems
+                x=gap+(8.5 if u in 'ⵏⵍⵡⵖⵎⴽ' and v in 'ⵏⵍⵎⴽⵡⴹⵟⵇⵖ' and u not in 'ⵎⴽ' else 4)
+            if u in string.digits and v in string.digits:x=gap+7.5+(1.5 if '1' in(u,v) else 0);maxmove=12
+            elif u in string.digits and v in ':.,' or v in string.digits and u in ':.,':x=max(x,gap+6.5)
             x=max(-maxmove,x)
-            if abs(x)<2.1:continue
+            if abs(x)<(.5 if u in TIF and v in TIF else 2.1):continue
             x=round(x)
             if x:k[a,b]=int(x*10)
     return k
