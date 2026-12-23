@@ -32,14 +32,15 @@ Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212
 <link rel="stylesheet" href="release/najma.css">
 <h1 class="najma signature">MOROCCO</h1>
 <p class="najma" lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</p>
+<p class="najma" lang="ar" dir="rtl">مرحبا بكم</p>
 ```
 
 ## Build from source
 
-Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirements.txt` followed by `python build.py` in this directory. The build writes the masters, variable fonts and static exports to `release/` and generates the designspace at the repository root.
+Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirements.txt` followed by `python build.py` in this directory. The build writes the variable and static fonts to `release/`, the masters to `masters/` and generates the designspace at the repository root.
 
 ## Credits and use
 
-Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://x.com/lachkarme). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
+Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
 
 Najma 212 is **free for personal and commercial use**, including logos, merchandise and web embedding. No credit is required. Please link to this repository instead of sharing the files. See the [Najma 212 Free Use License](LICENSE.txt) for restrictions on resale, redistribution and modification of the fonts.

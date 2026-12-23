@@ -33,6 +33,23 @@ def draw_offset(orig,dist,portion=.92):
     xscale=1+(max(.82,min(1.3,(r-l)/max(1,rr-ll)))-1)*.85 if r-l>52 else 1
     return mv(scale(mv(nw,-(ll+rr)/2,-(tt+bb)/2),xscale,yscale),(l+r)/2,(t+b)/2)
 
+def square(new,old):
+    """edges that are exactly level or upright in the drawing stay so after the offset"""
+    cs=[]
+    for z,zo in zip(outlines(new),outlines(old)):
+        rs=[]
+        for r,ro in zip(z,zo):
+            r=[list(p) for p in r];n=len(r)
+            for ax in(0,1):
+                for i in range(n):
+                    if abs(ro[i-1][ax]-ro[i][ax])<.02 and abs(r[i-1][ax]-r[i][ax])>1e-6:
+                        run=[i-1,i];k=i+1                       # the whole straight run moves together
+                        while abs(ro[k%n][ax]-ro[i][ax])<.02 and len(run)<n:run.append(k%n);k+=1
+                        a=sum(r[j][ax] for j in run)/len(run)
+                        for j in run:r[j][ax]=a
+            rs.append(r)
+        cs.append(rs)
+    return polygonize(cs)
 def countpts(shape):
     return [[len(r) for r in z] for z in outlines(shape)]
 def valid(shp,orig):
@@ -52,7 +69,7 @@ def weightreg():
     d['»']=mirror(d['«'])
     d['≤']=combine(mv(scale(d['<'],1,.81),0,-2),box(0,83,65,98))
     d['≥']=mirror(d['≤'])
-    d['A']=p("0 110 34 0 66 0 100 110 73 90 68 74 32 74 27 90")-p("37 55 48 19 52 19 63 55")
+    d['A']=p("0 110 34 0 66 0 100 110 73 90 68 74 32 74 27 90")-p("36.5 55 46.5 20 53.5 20 63.5 55")
     d['æ']=(d['æ']-p("78 44 100 44 102 50 73 59"))
     d['®']=(node(54,50,59,12)-node(54,50,49,12)).union(mv(scale(d['R'],.35),34,22))
     d['®']=mv(scale(d['®'],.68),0,5)
@@ -86,8 +103,11 @@ def masters(d=None,debug=False):
                 if c in '⁰¹²³⁴⁵⁶⁷⁸⁹':f=.47
                 if c in 'øØð' or c=='0.slash': f=.52 if weight==700 else .72
                 if c=='A' and weight==300: f=.94
+                if weight==700:f={'e':.3,'8':.6,'!':.3,'¡':.3,'?':.3,'¿':.3,'A':.75,'I':.75,'ⵏ':.75,'l':.6,'i':.6,'ı':.6,'j':.6,'œ':.35,'æ':.35,'ⴳ':.6}.get(c,f)
+                if weight==300:f={'I':.87,'ⵏ':.87,'l':.685,'i':.685,'ı':.685,'j':.685,'L':1.11}.get(c,f)
                 for ratio in [1,.9,.8,.7,.6,.5,.4,.3,.2,.1,0]:
-                    v=draw_offset(s,f*off*ratio)
+                    v=square(draw_offset(s,f*off*ratio),s)
+                    if not v.is_valid:v=draw_offset(s,f*off*ratio)
                     if valid(v,s) and v.minimum_clearance>.92 and blend(s,v,.5).is_valid:break
                 else:v=s
                 if ratio<1:ratios[c]=ratio
