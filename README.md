@@ -52,6 +52,10 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 <img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/79f8c4f8-33d1-4a18-a9f4-d526fc451c7b" />
 
+## Monospace version available only in releases 
+
+<img width="2560" height="1280" alt="najma212-mono-banner" src="https://github.com/user-attachments/assets/5da1f898-87d5-4ff7-a7d0-b198de01b1fb" />
+
 ## Install
 
 [Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes static Light, Regular, SemiBold and Bold fonts.
@@ -74,5 +78,7 @@ Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirem
 ## Credits and use
 
 Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
+
+Monospace lettering by Noxdb3.
 
 Najma 212 is **free for personal and commercial use**, including logos, merchandise and web embedding. No credit is required. Please link to this repository instead of sharing the files. See the [Najma 212 Free Use License](LICENSE.txt) for restrictions on resale, redistribution and modification of the fonts.
