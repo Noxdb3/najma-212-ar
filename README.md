@@ -1,29 +1,61 @@
+
 # Najma 212
 
-<img width="2560" height="1280" alt="01-banner-crimson" src="https://github.com/user-attachments/assets/38fb330c-6179-44de-8bae-9c75e4e3adae" />
+<img width="2560" height="1280" alt="01-banner" src="https://github.com/user-attachments/assets/fa21582c-98e0-4f9d-a798-7e50308301c6" />
+
+<img width="2560" height="1280" alt="05-arabic-banner" src="https://github.com/user-attachments/assets/55daeb42-ed56-4a65-8b6b-3dbb8f5ce4bd" />
 
 
 **One star. Four letters. A whole typeface.**
 
-Najma 212 is a Moroccan variable display typeface inspired by the star on the national flag. It began with four letters drawn from that star (M, O, R and C) and grew into a family for both Latin and Tifinagh, the script of Amazigh.
+Najma 212 is a Moroccan variable display typeface inspired by the star on the national flag. It began with four letters drawn from that star (M, O, R and C) and grew into a family for Latin, Arabic and Tifinagh, the script of Amazigh.
 
 *Najma* means “star” in Arabic, and *212* is Morocco’s dialling code. With sharp angles, pointed terminals and weights from 300 to 700, it is made for posters, headlines, logos and anything else that should feel unmistakably Moroccan.
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## New in version 1.1
+
+- Arabic: all letter forms, tachkil (vowel marks), numbers and punctuation, plus پ چ ژ ڤ ڨ ڭ گ.
+- Shorter R, M and W, so stacked lines no longer collide. The long versions are in Stylistic Set 2 (`ss02`), or use the `long` class.
+- A lighter Regular for everyday text, and a new SemiBold at about the weight of the old Regular.
+- Every letter redrawn to sit on the same lines.
+- 34 new symbols, including ₿ ₹ № √ ∑ π ↔ ✓ ♥ and ۞.
+- 682 characters. Nothing from version 1.0 was removed.
+
+Updating will change how existing designs look, because letter shapes, weights and spacing are different.
+
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights-crimson" src="https://github.com/user-attachments/assets/f7a75831-631b-4ff5-be34-472b7c30ed3d" />
+<img width="2560" height="1600" alt="02-weights" src="https://github.com/user-attachments/assets/0214b052-6d2a-4395-ae3f-e0325b5fe5a4" />
+
+<img width="2560" height="1600" alt="06-arabic-weights" src="https://github.com/user-attachments/assets/cefc5c15-136b-4faf-9129-2e56e824ff8a" />
+
 
 ## Characters
 
-<img width="2560" height="1600" alt="03-latin-crimson" src="https://github.com/user-attachments/assets/c14f8d16-0935-4e98-8131-05cf2642e204" />
+### Latin
 
-<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/6a645ba0-da1a-4d1c-a5b5-a977ed71889b" />
+<img width="2560" height="1600" alt="03-latin" src="https://github.com/user-attachments/assets/9c35b23f-f59d-4886-86ac-3f6ab9387b2e" />
+
+
+### Arabic
+
+<img width="2560" height="1600" alt="07-arabic-alphabet" src="https://github.com/user-attachments/assets/d02b6351-4c17-4769-b26b-b75c80211998" />
+
+
+<img width="2560" height="1600" alt="08-arabic-harakat" src="https://github.com/user-attachments/assets/1f728106-a39a-4afa-8ebd-c8a5c5106e97" />
+
+
+
+### Tifinagh
+
+<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/79f8c4f8-33d1-4a18-a9f4-d526fc451c7b" />
 
 ## Install
 
-[Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes the font ttf file.
+[Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes static Light, Regular, SemiBold and Bold fonts.
+
 ## Web specimen
 
 Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212-Variable.woff2). Load the stylesheet and apply the `najma` class. The `signature` class activates the joined MOROCCO lettering.
