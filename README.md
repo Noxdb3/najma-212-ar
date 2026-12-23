@@ -1,9 +1,9 @@
 
 # Najma 212
 
-<img width="2560" height="1280" alt="01-banner" src="https://github.com/user-attachments/assets/fa21582c-98e0-4f9d-a798-7e50308301c6" />
+<img width="2560" height="1280" alt="01-banner" src="docs/01-banner.png" />
 
-<img width="2560" height="1280" alt="05-arabic-banner" src="https://github.com/user-attachments/assets/55daeb42-ed56-4a65-8b6b-3dbb8f5ce4bd" />
+<img width="2560" height="1280" alt="05-arabic-banner" src="docs/05-arabic-banner.png" />
 
 
 **One star. Four letters. A whole typeface.**
@@ -27,30 +27,30 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights" src="https://github.com/user-attachments/assets/0214b052-6d2a-4395-ae3f-e0325b5fe5a4" />
+<img width="2560" height="1600" alt="02-weights" src="docs/02-weights.png" />
 
-<img width="2560" height="1600" alt="06-arabic-weights" src="https://github.com/user-attachments/assets/cefc5c15-136b-4faf-9129-2e56e824ff8a" />
+<img width="2560" height="1600" alt="06-arabic-weights" src="docs/06-arabic-weights.png" />
 
 
 ## Characters
 
 ### Latin
 
-<img width="2560" height="1600" alt="03-latin" src="https://github.com/user-attachments/assets/9c35b23f-f59d-4886-86ac-3f6ab9387b2e" />
+<img width="2560" height="1600" alt="03-latin" src="docs/03-latin.png" />
 
 
 ### Arabic
 
-<img width="2560" height="1600" alt="07-arabic-alphabet" src="https://github.com/user-attachments/assets/d02b6351-4c17-4769-b26b-b75c80211998" />
+<img width="2560" height="1600" alt="07-arabic-alphabet" src="docs/07-arabic-alphabet.png" />
 
 
-<img width="2560" height="1600" alt="08-arabic-harakat" src="https://github.com/user-attachments/assets/1f728106-a39a-4afa-8ebd-c8a5c5106e97" />
+<img width="2560" height="1600" alt="08-arabic-harakat" src="docs/08-arabic-harakat.png" />
 
 
 
 ### Tifinagh
 
-<img width="2560" height="1600" alt="04-tifinagh" src="https://github.com/user-attachments/assets/79f8c4f8-33d1-4a18-a9f4-d526fc451c7b" />
+<img width="2560" height="1600" alt="04-tifinagh" src="docs/04-tifinagh.png" />
 
 ## Install
 
