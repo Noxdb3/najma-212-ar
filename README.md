@@ -79,7 +79,15 @@ Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212
 
 ## Build from source
 
-Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirements.txt` followed by `python build.py` in this directory. The build writes the variable and static fonts to `release/`, the masters to `masters/` and generates the designspace at the repository root.
+Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirements.txt` followed by these commands in this directory:
+
+```sh
+python build.py
+python najma_mono.py release/Najma212-Variable.ttf
+python -m unittest discover -s tests -v
+```
+
+The build writes the variable and static fonts to `release/`, the masters to `masters/` and generates the designspace at the repository root. The mono builder writes its fonts to `fonts/`. To check Arabic shaping and mark placement, install the HarfBuzz command-line tools (including `hb-shape`) and run `python testmarks.py`; missing glyphs fail the check, while mark-overlap findings are reported for review.
 
 ## Credits and use
 
