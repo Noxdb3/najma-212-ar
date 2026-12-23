@@ -63,12 +63,18 @@ Updating will change how existing designs look, because letter shapes, weights a
 ## Web specimen
 
 Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212-Variable.woff2). Load the stylesheet and apply the `najma` class. The `signature` class activates the joined MOROCCO lettering.
-
+### Najma 212:
 ```html
 <link rel="stylesheet" href="release/najma.css">
 <h1 class="najma signature">MOROCCO</h1>
 <p class="najma" lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</p>
 <p class="najma" lang="ar" dir="rtl">مرحبا بكم</p>
+```
+### Najma 212 mono:
+```html
+<link rel="stylesheet" href="fonts/najma-mono.css">
+
+<pre><code>const country = "Morocco";</code></pre>
 ```
 
 ## Build from source
