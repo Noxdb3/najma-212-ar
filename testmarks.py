@@ -47,4 +47,5 @@ def main(w):
                 if q.distance(r)<4 and q.buffer(-1).intersects(r.buffer(3)):bad[kind+(' mark on mark' if k in mk else ' mark on letter')].append((s,n,k))
     print('weight',w,len(T),'strings',{k:len(v) for k,v in bad.items()} or 'no touching ink')
     for k,v in bad.items():print('  ',k,Counter((n[1:] if isinstance(n,tuple) else n) for n in v).most_common(14))
+    if bad.get('missing glyph'):raise SystemExit('Arabic shaping produced missing glyphs')
 for w in(map(int,sys.argv[1:]) if len(sys.argv)>1 else(300,400,700)):main(w)
