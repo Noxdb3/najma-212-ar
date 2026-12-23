@@ -22,6 +22,7 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 - Every letter redrawn to sit on the same lines.
 - 34 new symbols, including ₿ ₹ № √ ∑ π ↔ ✓ ♥ and ۞.
 - 682 characters. Nothing from version 1.0 was removed.
+- A matching monospace family for code, terminals and aligned text.
 
 Updating will change how existing designs look, because letter shapes, weights and spacing are different.
 
@@ -93,6 +94,6 @@ The build writes the variable and static fonts to `release/`, the masters to `ma
 
 Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
 
-Monospace lettering by Noxdb3.
+Monospace lettering by [Noxdb3](https://github.com/Noxdb3).
 
 Najma 212 is **free for personal and commercial use**, including logos, merchandise and web embedding. No credit is required. Please link to this repository instead of sharing the files. See the [Najma 212 Free Use License](LICENSE.txt) for restrictions on resale, redistribution and modification of the fonts.
