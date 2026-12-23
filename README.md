@@ -55,7 +55,8 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 ## Monospace specimen 
 
-<img width="2560" height="1280" alt="najma212-mono-banner" src="https://github.com/user-attachments/assets/5da1f898-87d5-4ff7-a7d0-b198de01b1fb" />
+<img width="10240" height="5120" alt="najma212-mono-v1 1-banner-1200dpi" src="https://github.com/user-attachments/assets/58fe37c6-4494-4ff1-a19e-fbbf6b1e31d1" />
+
 
 ## Install
 
