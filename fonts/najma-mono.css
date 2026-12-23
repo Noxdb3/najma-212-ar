@@ -1,0 +1,28 @@
+@font-face {
+  font-family: 'Najma 212 Mono';
+  src: url('Najma212Mono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Najma 212 Mono';
+  src: url('Najma212Mono-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Najma 212 Mono';
+  src: url('Najma212Mono-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Najma 212 Mono';
+  src: url('Najma212Mono-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+code, pre, kbd, samp, .najma-mono {
+  font-family: 'Najma 212 Mono', ui-monospace, monospace;
+}
