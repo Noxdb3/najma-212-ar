@@ -17,5 +17,6 @@
   font-variant-ligatures: discretionary-ligatures;
   letter-spacing: normal;
 }
-.najma.compact { font-feature-settings: "ss01" 1; }
+/* The long R, M and W of version 1.0. */
+.najma.long { font-feature-settings: "ss02" 1; }
 .najma.figures { font-variant-numeric: tabular-nums slashed-zero; }
