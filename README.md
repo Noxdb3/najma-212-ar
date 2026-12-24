@@ -20,7 +20,7 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 - Shorter R, M and W, so stacked lines no longer collide. The long versions are in Stylistic Set 2 (`ss02`), or use the `long` class.
 - A lighter Regular for everyday text, and a new SemiBold at about the weight of the old Regular.
 - Every letter redrawn to sit on the same lines.
-- 34 new symbols, including ₿ ₹ № √ ∑ π ↔ and ✓ .
+- 34 new symbols, including ₿ ₹ № √ ∑ π ↔ ✓ ♥ and ۞.
 - 682 characters. Nothing from version 1.0 was removed.
 
 Updating will change how existing designs look, because letter shapes, weights and spacing are different.
