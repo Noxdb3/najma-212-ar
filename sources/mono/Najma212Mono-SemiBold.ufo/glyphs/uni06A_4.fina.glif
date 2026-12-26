@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06A4.fina" format="2">
+  <advance width="1927"/>
+  <anchor x="1487" y="1325" name="top"/>
+  <anchor x="1051" y="-60" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="67" y="254" type="line"/>
+      <point x="334" y="0" type="line"/>
+      <point x="1937" y="0" type="line"/>
+      <point x="1937" y="122" type="line"/>
+      <point x="1542" y="122" type="line"/>
+      <point x="1827" y="340" type="line"/>
+      <point x="1697" y="760" type="line"/>
+      <point x="1277" y="760" type="line"/>
+      <point x="1147" y="340" type="line"/>
+      <point x="1433" y="122" type="line"/>
+      <point x="381" y="122" type="line"/>
+      <point x="188" y="306" type="line"/>
+      <point x="188" y="606" type="line"/>
+      <point x="67" y="514" type="line"/>
+    </contour>
+    <contour>
+      <point x="1619" y="653" type="line"/>
+      <point x="1703" y="380" type="line"/>
+      <point x="1487" y="214" type="line"/>
+      <point x="1272" y="380" type="line"/>
+      <point x="1356" y="653" type="line"/>
+    </contour>
+    <contour>
+      <point x="1699" y="979" type="line"/>
+      <point x="1664" y="1090" type="line"/>
+      <point x="1554" y="1090" type="line"/>
+      <point x="1519" y="979" type="line"/>
+      <point x="1609" y="910" type="line"/>
+    </contour>
+    <contour>
+      <point x="1455" y="979" type="line"/>
+      <point x="1421" y="1090" type="line"/>
+      <point x="1311" y="1090" type="line"/>
+      <point x="1276" y="979" type="line"/>
+      <point x="1366" y="910" type="line"/>
+    </contour>
+    <contour>
+      <point x="1543" y="1265" type="line"/>
+      <point x="1432" y="1265" type="line"/>
+      <point x="1398" y="1155" type="line"/>
+      <point x="1487" y="1086" type="line"/>
+      <point x="1577" y="1155" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

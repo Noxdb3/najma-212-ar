@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni064A" format="2">
+  <advance width="1490"/>
+  <unicode hex="064A"/>
+  <anchor x="1029" y="760" name="top"/>
+  <anchor x="713" y="-821" name="bottom"/>
+  <outline>
+    <component base="uni0649"/>
+    <component base="part.twodots" xOffset="-143" yOffset="-1126"/>
+  </outline>
+</glyph>

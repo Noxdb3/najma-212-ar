@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yacute" format="2">
+  <advance width="680"/>
+  <unicode hex="00DD"/>
+  <anchor x="340" y="1293" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="257" y="450" type="line"/>
+      <point x="257" y="-68" type="line"/>
+      <point x="423" y="98" type="line"/>
+      <point x="423" y="450" type="line"/>
+      <point x="619" y="999" type="line"/>
+      <point x="437" y="999" type="line"/>
+      <point x="340" y="717" type="line"/>
+      <point x="243" y="999" type="line"/>
+      <point x="61" y="999" type="line"/>
+    </contour>
+    <contour>
+      <point x="355" y="1071" type="line"/>
+      <point x="461" y="1225" type="line"/>
+      <point x="282" y="1220" type="line"/>
+      <point x="217" y="1071" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

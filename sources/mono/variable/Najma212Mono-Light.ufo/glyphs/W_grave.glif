@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wgrave" format="2">
+  <advance width="680"/>
+  <unicode hex="1E80"/>
+  <anchor x="340" y="1262" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="59" y="986" type="line"/>
+      <point x="164" y="-38" type="line"/>
+      <point x="340" y="245" type="line"/>
+      <point x="516" y="-38" type="line"/>
+      <point x="621" y="986" type="line"/>
+      <point x="540" y="986" type="line"/>
+      <point x="465" y="205" type="line"/>
+      <point x="340" y="411" type="line"/>
+      <point x="215" y="205" type="line"/>
+      <point x="140" y="986" type="line"/>
+    </contour>
+    <contour>
+      <point x="371" y="1179" type="line"/>
+      <point x="267" y="1195" type="line"/>
+      <point x="347" y="1079" type="line"/>
+      <point x="412" y="1079" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,5 +1,8 @@
 __pycache__/
-.venv/
-masters/
+.venv*/
+venv/
 .DS_Store
-Najma212.designspace
+sources/.ninja_log
+sources/build.ninja
+sources/instance_ufos/
+ots_gf_results.txt

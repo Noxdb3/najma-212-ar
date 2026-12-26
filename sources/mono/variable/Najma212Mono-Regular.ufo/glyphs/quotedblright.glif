@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblright" format="2">
+  <advance width="680"/>
+  <unicode hex="201D"/>
+  <outline>
+    <contour>
+      <point x="206" y="723" type="line"/>
+      <point x="273" y="993" type="line"/>
+      <point x="125" y="993" type="line"/>
+      <point x="117" y="637" type="line"/>
+    </contour>
+    <contour>
+      <point x="496" y="723" type="line"/>
+      <point x="563" y="993" type="line"/>
+      <point x="415" y="993" type="line"/>
+      <point x="407" y="637" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

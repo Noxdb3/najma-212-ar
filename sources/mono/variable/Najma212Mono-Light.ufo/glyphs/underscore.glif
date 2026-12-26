@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore" format="2">
+  <advance width="680"/>
+  <unicode hex="005F"/>
+  <outline>
+    <contour>
+      <point x="75" y="-90" type="line"/>
+      <point x="75" y="-190" type="line"/>
+      <point x="605" y="-190" type="line"/>
+      <point x="605" y="-90" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

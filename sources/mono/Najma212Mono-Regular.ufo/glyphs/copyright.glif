@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="copyright" format="2">
+  <advance width="680"/>
+  <unicode hex="00A9"/>
+  <outline>
+    <contour>
+      <point x="62" y="345" type="line"/>
+      <point x="128" y="77" type="line"/>
+      <point x="243" y="-78" type="line"/>
+      <point x="437" y="-78" type="line"/>
+      <point x="552" y="77" type="line"/>
+      <point x="618" y="345" type="line"/>
+      <point x="618" y="655" type="line"/>
+      <point x="552" y="923" type="line"/>
+      <point x="437" y="1078" type="line"/>
+      <point x="243" y="1078" type="line"/>
+      <point x="128" y="923" type="line"/>
+      <point x="62" y="655" type="line"/>
+    </contour>
+    <contour>
+      <point x="370" y="-25" type="line"/>
+      <point x="310" y="-25" type="line"/>
+      <point x="206" y="116" type="line"/>
+      <point x="145" y="359" type="line"/>
+      <point x="145" y="641" type="line"/>
+      <point x="206" y="885" type="line"/>
+      <point x="310" y="1025" type="line"/>
+      <point x="370" y="1025" type="line"/>
+      <point x="474" y="884" type="line"/>
+      <point x="534" y="641" type="line"/>
+      <point x="534" y="359" type="line"/>
+      <point x="474" y="115" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="444" type="line"/>
+      <point x="365" y="366" type="line"/>
+      <point x="309" y="462" type="line"/>
+      <point x="342" y="702" type="line"/>
+      <point x="447" y="702" type="line"/>
+      <point x="465" y="760" type="line"/>
+      <point x="264" y="760" type="line"/>
+      <point x="220" y="441" type="line"/>
+      <point x="335" y="243" type="line"/>
+      <point x="396" y="243" type="line"/>
+      <point x="471" y="373" type="line"/>
+      <point x="471" y="444" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

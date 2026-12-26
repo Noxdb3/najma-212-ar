@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06C1.init" format="2">
+  <advance width="575"/>
+  <anchor x="420" y="679" name="top"/>
+  <anchor x="332" y="-440" name="bottom"/>
+  <outline>
+    <component base="uni0649.init"/>
+    <component base="part.hehgoalhook"/>
+  </outline>
+</glyph>

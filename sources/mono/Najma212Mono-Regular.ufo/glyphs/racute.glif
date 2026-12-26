@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute" format="2">
+  <advance width="680"/>
+  <unicode hex="0155"/>
+  <anchor x="453" y="1002" name="top"/>
+  <anchor x="330" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="288" y="791" type="line"/>
+      <point x="395" y="791" type="line"/>
+      <point x="569" y="930" type="line"/>
+      <point x="568" y="932" type="line"/>
+      <point x="397" y="928" type="line"/>
+    </contour>
+    <contour>
+      <point x="219" y="585" type="line"/>
+      <point x="219" y="720" type="line"/>
+      <point x="111" y="660" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="219" y="60" type="line"/>
+      <point x="219" y="443" type="line"/>
+      <point x="529" y="720" type="line"/>
+      <point x="370" y="720" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

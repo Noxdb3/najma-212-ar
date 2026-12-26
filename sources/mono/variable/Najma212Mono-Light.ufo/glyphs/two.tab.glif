@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.tab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="485" y="919" type="line"/>
+      <point x="530" y="686" type="line"/>
+      <point x="69" y="142" type="line"/>
+      <point x="69" y="0" type="line"/>
+      <point x="592" y="0" type="line"/>
+      <point x="554" y="86" type="line"/>
+      <point x="144" y="91" type="line"/>
+      <point x="610" y="672" type="line"/>
+      <point x="544" y="1000" type="line"/>
+      <point x="157" y="1000" type="line"/>
+      <point x="121" y="919" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

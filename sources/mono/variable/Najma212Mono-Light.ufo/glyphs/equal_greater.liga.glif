@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_greater.liga" format="2">
+  <advance width="1360"/>
+  <outline>
+    <contour>
+      <point x="1013" y="592" type="line"/>
+      <point x="1040" y="678" type="line"/>
+      <point x="217" y="678" type="line"/>
+      <point x="190" y="592" type="line"/>
+    </contour>
+    <contour>
+      <point x="1013" y="402" type="line"/>
+      <point x="1040" y="488" type="line"/>
+      <point x="217" y="488" type="line"/>
+      <point x="190" y="402" type="line"/>
+    </contour>
+    <contour>
+      <point x="1116" y="540" type="line"/>
+      <point x="688" y="146" type="line"/>
+      <point x="638" y="-17" type="line"/>
+      <point x="1244" y="540" type="line"/>
+      <point x="906" y="850" type="line"/>
+      <point x="878" y="759" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

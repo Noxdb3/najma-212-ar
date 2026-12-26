@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.dotless" format="2">
+  <advance width="462"/>
+  <anchor x="270" y="790" name="top"/>
+  <anchor x="270" y="-237" name="bottom"/>
+  <outline>
+    <component base="dotlessi" xOffset="79"/>
+    <component base="uni0328.alt" xOffset="190" yOffset="87"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

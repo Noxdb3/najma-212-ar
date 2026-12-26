@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni031B" format="2">
+  <unicode hex="031B"/>
+  <anchor x="-436" y="1018" name="_horn"/>
+  <outline>
+    <contour>
+      <point x="-291" y="1018" type="line"/>
+      <point x="-244" y="1182" type="line"/>
+      <point x="-313" y="1182" type="line"/>
+      <point x="-341" y="1085" type="line"/>
+      <point x="-436" y="1085" type="line"/>
+      <point x="-436" y="1018" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

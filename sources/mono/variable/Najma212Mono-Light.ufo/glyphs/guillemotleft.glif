@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="680"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="280" y="121" type="line"/>
+      <point x="312" y="208" type="line"/>
+      <point x="156" y="390" type="line"/>
+      <point x="312" y="572" type="line"/>
+      <point x="280" y="659" type="line"/>
+      <point x="62" y="398" type="line"/>
+      <point x="62" y="382" type="line"/>
+    </contour>
+    <contour>
+      <point x="585" y="121" type="line"/>
+      <point x="618" y="208" type="line"/>
+      <point x="462" y="390" type="line"/>
+      <point x="618" y="572" type="line"/>
+      <point x="585" y="659" type="line"/>
+      <point x="368" y="398" type="line"/>
+      <point x="368" y="382" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

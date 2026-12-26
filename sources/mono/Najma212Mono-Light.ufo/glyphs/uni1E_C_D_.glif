@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECD" format="2">
+  <advance width="680"/>
+  <unicode hex="1ECD"/>
+  <anchor x="340" y="790" name="top"/>
+  <anchor x="340" y="-255" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="327" y="6" type="line"/>
+      <point x="354" y="6" type="line"/>
+      <point x="618" y="278" type="line"/>
+      <point x="516" y="720" type="line"/>
+      <point x="164" y="720" type="line"/>
+      <point x="62" y="278" type="line"/>
+    </contour>
+    <contour>
+      <point x="456" y="647" type="line"/>
+      <point x="535" y="304" type="line"/>
+      <point x="340" y="103" type="line"/>
+      <point x="145" y="304" type="line"/>
+      <point x="224" y="647" type="line"/>
+    </contour>
+    <contour>
+      <point x="370" y="-100" type="line"/>
+      <point x="310" y="-100" type="line"/>
+      <point x="297" y="-155" type="line"/>
+      <point x="326" y="-185" type="line"/>
+      <point x="353" y="-185" type="line"/>
+      <point x="382" y="-155" type="line"/>
+    </contour>
+  </outline>
+</glyph>

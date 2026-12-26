@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tilde" format="2">
+  <advance width="680"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="251" y="990" type="line"/>
+      <point x="100" y="914" type="line"/>
+      <point x="100" y="815" type="line"/>
+      <point x="229" y="870" type="line"/>
+      <point x="439" y="810" type="line"/>
+      <point x="580" y="886" type="line"/>
+      <point x="580" y="985" type="line"/>
+      <point x="461" y="930" type="line"/>
+    </contour>
+  </outline>
+</glyph>

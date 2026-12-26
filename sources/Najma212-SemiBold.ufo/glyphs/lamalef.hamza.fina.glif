@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef.hamza.fina" format="2">
+  <advance width="1313"/>
+  <anchor x="1053" y="1052" name="top_1"/>
+  <anchor x="1053" y="-60" name="bottom_1"/>
+  <anchor x="228" y="1416" name="top_2"/>
+  <anchor x="812" y="-60" name="bottom_2"/>
+  <anchor x="656" y="0" name="caret_1"/>
+  <outline>
+    <component base="body.lamalef.hamza.fina"/>
+    <component base="part.hamza" yOffset="20"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

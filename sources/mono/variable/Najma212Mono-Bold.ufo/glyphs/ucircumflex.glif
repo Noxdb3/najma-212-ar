@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ucircumflex" format="2">
+  <advance width="680"/>
+  <unicode hex="00FB"/>
+  <anchor x="340" y="1012" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="49" y="258" type="line"/>
+      <point x="340" y="-11" type="line"/>
+      <point x="464" y="104" type="line"/>
+      <point x="463" y="4" type="line"/>
+      <point x="631" y="4" type="line"/>
+      <point x="631" y="750" type="line"/>
+      <point x="463" y="646" type="line"/>
+      <point x="463" y="307" type="line"/>
+      <point x="340" y="187" type="line"/>
+      <point x="217" y="307" type="line"/>
+      <point x="217" y="750" type="line"/>
+      <point x="49" y="646" type="line"/>
+    </contour>
+    <contour>
+      <point x="293" y="775" type="line"/>
+      <point x="340" y="827" type="line"/>
+      <point x="388" y="775" type="line"/>
+      <point x="544" y="775" type="line"/>
+      <point x="418" y="942" type="line"/>
+      <point x="262" y="942" type="line"/>
+      <point x="136" y="775" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

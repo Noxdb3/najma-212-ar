@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0627.fina" format="2">
+  <advance width="443"/>
+  <anchor x="123" y="1060" name="top"/>
+  <anchor x="259" y="-60" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="65" y="912" type="line"/>
+      <point x="65" y="0" type="line"/>
+      <point x="453" y="0" type="line"/>
+      <point x="453" y="116" type="line"/>
+      <point x="181" y="116" type="line"/>
+      <point x="181" y="1000" type="line"/>
+    </contour>
+  </outline>
+</glyph>

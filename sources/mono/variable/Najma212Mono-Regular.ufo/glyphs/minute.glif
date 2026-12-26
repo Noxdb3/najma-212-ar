@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance width="680"/>
+  <unicode hex="2032"/>
+  <outline>
+    <contour>
+      <point x="256" y="640" type="line"/>
+      <point x="348" y="640" type="line"/>
+      <point x="424" y="1000" type="line"/>
+      <point x="316" y="1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

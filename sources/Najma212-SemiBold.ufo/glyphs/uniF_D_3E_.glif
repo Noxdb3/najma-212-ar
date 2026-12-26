@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFD3E" format="2">
+  <advance width="657"/>
+  <unicode hex="FD3E"/>
+  <outline>
+    <contour>
+      <point x="419" y="1040" type="line"/>
+      <point x="210" y="814" type="line"/>
+      <point x="55" y="470" type="line"/>
+      <point x="210" y="126" type="line"/>
+      <point x="419" y="-100" type="line"/>
+      <point x="585" y="-100" type="line"/>
+      <point x="313" y="194" type="line"/>
+      <point x="189" y="470" type="line"/>
+      <point x="313" y="746" type="line"/>
+      <point x="585" y="1040" type="line"/>
+    </contour>
+    <contour>
+      <point x="482" y="670" type="line"/>
+      <point x="362" y="470" type="line"/>
+      <point x="482" y="270" type="line"/>
+      <point x="602" y="470" type="line"/>
+    </contour>
+  </outline>
+</glyph>

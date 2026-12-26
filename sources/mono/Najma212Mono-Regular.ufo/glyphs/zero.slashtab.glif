@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zero.slashtab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="73" y="500" type="line"/>
+      <point x="177" y="3" type="line"/>
+      <point x="503" y="3" type="line"/>
+      <point x="607" y="500" type="line"/>
+      <point x="503" y="997" type="line"/>
+      <point x="177" y="997" type="line"/>
+    </contour>
+    <contour>
+      <point x="422" y="105" type="line"/>
+      <point x="258" y="105" type="line"/>
+      <point x="233" y="226" type="line"/>
+      <point x="466" y="680" type="line"/>
+      <point x="502" y="500" type="line"/>
+    </contour>
+    <contour>
+      <point x="446" y="782" type="line"/>
+      <point x="212" y="328" type="line"/>
+      <point x="178" y="500" type="line"/>
+      <point x="258" y="895" type="line"/>
+      <point x="422" y="895" type="line"/>
+    </contour>
+  </outline>
+</glyph>

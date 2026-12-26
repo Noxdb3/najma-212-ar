@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="680"/>
+  <unicode hex="012B"/>
+  <anchor x="332" y="1096" name="top"/>
+  <anchor x="332" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="270" y="-19" type="line"/>
+      <point x="393" y="55" type="line"/>
+      <point x="393" y="728" type="line"/>
+      <point x="270" y="655" type="line"/>
+    </contour>
+    <contour>
+      <point x="149" y="868" type="line"/>
+      <point x="149" y="790" type="line"/>
+      <point x="514" y="790" type="line"/>
+      <point x="514" y="868" type="line"/>
+    </contour>
+    <contour>
+      <point x="608" y="-39" type="line"/>
+      <point x="635" y="62" type="line"/>
+      <point x="72" y="62" type="line"/>
+      <point x="45" y="-39" type="line"/>
+    </contour>
+    <contour>
+      <point x="330" y="495" type="line"/>
+      <point x="357" y="596" type="line"/>
+      <point x="83" y="596" type="line"/>
+      <point x="56" y="495" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

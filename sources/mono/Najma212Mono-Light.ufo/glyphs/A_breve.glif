@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreve" format="2">
+  <advance width="680"/>
+  <unicode hex="0102"/>
+  <anchor x="340" y="1279" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="66" y="0" type="line"/>
+      <point x="151" y="0" type="line"/>
+      <point x="201" y="273" type="line"/>
+      <point x="479" y="273" type="line"/>
+      <point x="529" y="0" type="line"/>
+      <point x="614" y="0" type="line"/>
+      <point x="431" y="990" type="line"/>
+      <point x="249" y="990" type="line"/>
+    </contour>
+    <contour>
+      <point x="224" y="341" type="line"/>
+      <point x="319" y="911" type="line"/>
+      <point x="361" y="911" type="line"/>
+      <point x="456" y="341" type="line"/>
+    </contour>
+    <contour>
+      <point x="279" y="1208" type="line"/>
+      <point x="227" y="1208" type="line"/>
+      <point x="257" y="1120" type="line"/>
+      <point x="423" y="1120" type="line"/>
+      <point x="453" y="1208" type="line"/>
+      <point x="401" y="1208" type="line"/>
+      <point x="371" y="1145" type="line"/>
+      <point x="309" y="1145" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scedilla" format="2">
+  <advance width="970"/>
+  <unicode hex="015E"/>
+  <anchor x="485" y="1070" name="top"/>
+  <anchor x="485" y="-328" name="bottom"/>
+  <outline>
+    <component base="S"/>
+    <component base="uni0327" xOffset="429" yOffset="11"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

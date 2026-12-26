@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="680"/>
+  <unicode hex="00D8"/>
+  <anchor x="340" y="1129" name="top"/>
+  <anchor x="340" y="-129" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="210" y="-59" type="line"/>
+      <point x="261" y="96" type="line"/>
+      <point x="339" y="-40" type="line"/>
+      <point x="598" y="394" type="line"/>
+      <point x="525" y="899" type="line"/>
+      <point x="578" y="1059" type="line"/>
+      <point x="465" y="1059" type="line"/>
+      <point x="443" y="998" type="line"/>
+      <point x="168" y="998" type="line"/>
+      <point x="82" y="394" type="line"/>
+      <point x="189" y="219" type="line"/>
+      <point x="97" y="-59" type="line"/>
+    </contour>
+    <contour>
+      <point x="216" y="438" type="line"/>
+      <point x="276" y="850" type="line"/>
+      <point x="396" y="850" type="line"/>
+      <point x="245" y="391" type="line"/>
+    </contour>
+    <contour>
+      <point x="463" y="437" type="line"/>
+      <point x="340" y="235" type="line"/>
+      <point x="319" y="270" type="line"/>
+      <point x="441" y="658" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

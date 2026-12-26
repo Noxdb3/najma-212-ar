@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="napostrophe" format="2">
+  <advance width="1060"/>
+  <unicode hex="0149"/>
+  <outline>
+    <contour>
+      <point x="55" y="634" type="line"/>
+      <point x="168" y="731" type="line"/>
+      <point x="241" y="996" type="line"/>
+      <point x="64" y="996" type="line"/>
+    </contour>
+    <contour>
+      <point x="341" y="0" type="line"/>
+      <point x="489" y="74" type="line"/>
+      <point x="489" y="391" type="line"/>
+      <point x="699" y="563" type="line"/>
+      <point x="857" y="435" type="line"/>
+      <point x="857" y="0" type="line"/>
+      <point x="1005" y="74" type="line"/>
+      <point x="1005" y="501" type="line"/>
+      <point x="700" y="720" type="line"/>
+      <point x="489" y="566" type="line"/>
+      <point x="489" y="720" type="line"/>
+      <point x="341" y="646" type="line"/>
+    </contour>
+  </outline>
+</glyph>

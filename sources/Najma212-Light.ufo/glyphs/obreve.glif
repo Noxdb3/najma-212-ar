@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obreve" format="2">
+  <advance width="823"/>
+  <unicode hex="014F"/>
+  <anchor x="412" y="999" name="top"/>
+  <anchor x="412" y="-70" name="bottom"/>
+  <outline>
+    <component base="o"/>
+    <component base="uni0306" xOffset="412" yOffset="-241"/>
+  </outline>
+</glyph>

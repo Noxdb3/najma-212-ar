@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dong" format="2">
+  <advance width="680"/>
+  <unicode hex="20AB"/>
+  <outline>
+    <contour>
+      <point x="550" y="993" type="line"/>
+      <point x="421" y="1079" type="line"/>
+      <point x="421" y="752" type="line"/>
+      <point x="147" y="752" type="line"/>
+      <point x="63" y="399" type="line"/>
+      <point x="301" y="157" type="line"/>
+      <point x="550" y="303" type="line"/>
+    </contour>
+    <contour>
+      <point x="421" y="645" type="line"/>
+      <point x="421" y="355" type="line"/>
+      <point x="321" y="302" type="line"/>
+      <point x="191" y="431" type="line"/>
+      <point x="250" y="645" type="line"/>
+    </contour>
+    <contour>
+      <point x="342" y="913" type="line"/>
+      <point x="342" y="841" type="line"/>
+      <point x="617" y="841" type="line"/>
+      <point x="617" y="913" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="80" type="line"/>
+      <point x="76" y="0" type="line"/>
+      <point x="602" y="0" type="line"/>
+      <point x="602" y="80" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

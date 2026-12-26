@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="obreve" format="2">
+  <advance width="680"/>
+  <unicode hex="014F"/>
+  <anchor x="340" y="1011" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="50" y="285" type="line"/>
+      <point x="340" y="-20" type="line"/>
+      <point x="630" y="285" type="line"/>
+      <point x="531" y="725" type="line"/>
+      <point x="149" y="725" type="line"/>
+    </contour>
+    <contour>
+      <point x="405" y="588" type="line"/>
+      <point x="464" y="324" type="line"/>
+      <point x="340" y="193" type="line"/>
+      <point x="215" y="324" type="line"/>
+      <point x="275" y="588" type="line"/>
+    </contour>
+    <contour>
+      <point x="221" y="775" type="line"/>
+      <point x="459" y="775" type="line"/>
+      <point x="528" y="941" type="line"/>
+      <point x="388" y="941" type="line"/>
+      <point x="353" y="883" type="line"/>
+      <point x="327" y="883" type="line"/>
+      <point x="292" y="941" type="line"/>
+      <point x="152" y="941" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Egrave" format="2">
+  <advance width="680"/>
+  <unicode hex="00C8"/>
+  <anchor x="377" y="1282" name="top"/>
+  <anchor x="348" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="571" y="93" type="line"/>
+      <point x="154" y="93" type="line"/>
+      <point x="154" y="469" type="line"/>
+      <point x="437" y="469" type="line"/>
+      <point x="470" y="535" type="line"/>
+      <point x="154" y="535" type="line"/>
+      <point x="154" y="900" type="line"/>
+      <point x="571" y="900" type="line"/>
+      <point x="618" y="993" type="line"/>
+      <point x="62" y="993" type="line"/>
+      <point x="62" y="0" type="line"/>
+      <point x="618" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="398" y="1116" type="line"/>
+      <point x="464" y="1116" type="line"/>
+      <point x="408" y="1210" type="line"/>
+      <point x="306" y="1212" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0698.fina" format="2">
+  <advance width="914"/>
+  <anchor x="614" y="940" name="top"/>
+  <anchor x="135" y="-570" name="bottom"/>
+  <outline>
+    <component base="uni0631.fina"/>
+    <component base="part.threedots" xOffset="-242" yOffset="-20"/>
+  </outline>
+</glyph>

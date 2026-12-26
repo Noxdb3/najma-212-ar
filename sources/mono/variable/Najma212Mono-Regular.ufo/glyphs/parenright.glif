@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="680"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="130" y="-65" type="line"/>
+      <point x="165" y="-106" type="line"/>
+      <point x="245" y="-106" type="line"/>
+      <point x="549" y="148" type="line"/>
+      <point x="549" y="792" type="line"/>
+      <point x="245" y="1046" type="line"/>
+      <point x="165" y="1046" type="line"/>
+      <point x="130" y="1005" type="line"/>
+      <point x="443" y="743" type="line"/>
+      <point x="443" y="197" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

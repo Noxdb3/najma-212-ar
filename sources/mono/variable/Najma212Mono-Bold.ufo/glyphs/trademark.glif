@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="680"/>
+  <unicode hex="2122"/>
+  <outline>
+    <contour>
+      <point x="99" y="916" type="line"/>
+      <point x="141" y="916" type="line"/>
+      <point x="141" y="583" type="line"/>
+      <point x="265" y="690" type="line"/>
+      <point x="265" y="916" type="line"/>
+      <point x="313" y="916" type="line"/>
+      <point x="348" y="1000" type="line"/>
+      <point x="64" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="443" y="786" type="line"/>
+      <point x="459" y="765" type="line"/>
+      <point x="475" y="786" type="line"/>
+      <point x="494" y="636" type="line"/>
+      <point x="616" y="636" type="line"/>
+      <point x="560" y="1075" type="line"/>
+      <point x="459" y="943" type="line"/>
+      <point x="358" y="1075" type="line"/>
+      <point x="302" y="636" type="line"/>
+      <point x="424" y="636" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

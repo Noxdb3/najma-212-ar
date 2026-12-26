@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef.hamzabelow" format="2">
+  <advance width="1077"/>
+  <anchor x="954" y="1060" name="top_1"/>
+  <anchor x="954" y="-60" name="bottom_1"/>
+  <anchor x="123" y="1060" name="top_2"/>
+  <anchor x="517" y="-613" name="bottom_2"/>
+  <anchor x="538" y="0" name="caret_1"/>
+  <outline>
+    <component base="lamalef"/>
+    <component base="part.hamza" xOffset="376" yOffset="-1440"/>
+  </outline>
+</glyph>

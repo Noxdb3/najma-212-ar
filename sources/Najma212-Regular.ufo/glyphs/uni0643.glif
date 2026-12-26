@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0643" format="2">
+  <advance width="1370"/>
+  <unicode hex="0643"/>
+  <anchor x="1215" y="1060" name="top"/>
+  <anchor x="733" y="-60" name="bottom"/>
+  <outline>
+    <component base="body.uni0643"/>
+    <component base="part.kafsign"/>
+  </outline>
+</glyph>

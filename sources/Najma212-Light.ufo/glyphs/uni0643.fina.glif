@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0643.fina" format="2">
+  <advance width="1443"/>
+  <anchor x="1183" y="1060" name="top"/>
+  <anchor x="808" y="-60" name="bottom"/>
+  <outline>
+    <component base="body.uni0643.fina"/>
+    <component base="part.kafsign"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

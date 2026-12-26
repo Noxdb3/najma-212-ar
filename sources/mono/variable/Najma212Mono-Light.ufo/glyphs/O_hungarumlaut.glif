@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohungarumlaut" format="2">
+  <advance width="680"/>
+  <unicode hex="0150"/>
+  <anchor x="362" y="1280" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="63" y="381" type="line"/>
+      <point x="340" y="-23" type="line"/>
+      <point x="617" y="381" type="line"/>
+      <point x="519" y="990" type="line"/>
+      <point x="161" y="990" type="line"/>
+    </contour>
+    <contour>
+      <point x="453" y="910" type="line"/>
+      <point x="535" y="403" type="line"/>
+      <point x="340" y="118" type="line"/>
+      <point x="145" y="403" type="line"/>
+      <point x="227" y="910" type="line"/>
+    </contour>
+    <contour>
+      <point x="348" y="1211" type="line"/>
+      <point x="279" y="1208" type="line"/>
+      <point x="248" y="1113" type="line"/>
+      <point x="298" y="1113" type="line"/>
+    </contour>
+    <contour>
+      <point x="469" y="1211" type="line"/>
+      <point x="400" y="1208" type="line"/>
+      <point x="368" y="1113" type="line"/>
+      <point x="419" y="1113" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

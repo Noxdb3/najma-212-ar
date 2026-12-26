@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.dotless" format="2">
+  <advance width="680"/>
+  <anchor x="332" y="790" name="top"/>
+  <anchor x="332" y="-193" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="217" y="67" type="line"/>
+      <point x="93" y="67" type="line"/>
+      <point x="63" y="-50" type="line"/>
+      <point x="589" y="-50" type="line"/>
+      <point x="618" y="67" type="line"/>
+      <point x="402" y="67" type="line"/>
+      <point x="402" y="720" type="line"/>
+      <point x="367" y="720" type="line"/>
+      <point x="263" y="656" type="line"/>
+      <point x="263" y="613" type="line"/>
+      <point x="91" y="613" type="line"/>
+      <point x="62" y="496" type="line"/>
+      <point x="263" y="496" type="line"/>
+      <point x="263" y="110" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

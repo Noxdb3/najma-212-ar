@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <unicode hex="0323"/>
+  <anchor x="-340" y="-45" name="_bottom"/>
+  <anchor x="-340" y="-245" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-301" y="-45" type="line"/>
+      <point x="-379" y="-45" type="line"/>
+      <point x="-404" y="-126" type="line"/>
+      <point x="-340" y="-175" type="line"/>
+      <point x="-276" y="-126" type="line"/>
+    </contour>
+  </outline>
+</glyph>

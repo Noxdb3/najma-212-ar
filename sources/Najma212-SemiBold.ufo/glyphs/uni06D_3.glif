@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06D3" format="2">
+  <advance width="1294"/>
+  <unicode hex="06D3"/>
+  <anchor x="901" y="1196" name="top"/>
+  <anchor x="641" y="-440" name="bottom"/>
+  <outline>
+    <component base="uni06D2"/>
+    <component base="part.hamza" xOffset="699" yOffset="-200"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

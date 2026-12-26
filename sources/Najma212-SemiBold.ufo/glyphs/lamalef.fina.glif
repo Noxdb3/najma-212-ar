@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef.fina" format="2">
+  <advance width="1275"/>
+  <anchor x="1015" y="1052" name="top_1"/>
+  <anchor x="1015" y="-60" name="bottom_1"/>
+  <anchor x="190" y="1048" name="top_2"/>
+  <anchor x="795" y="-60" name="bottom_2"/>
+  <anchor x="638" y="0" name="caret_1"/>
+  <outline>
+    <contour>
+      <point x="90" y="859" type="line"/>
+      <point x="356" y="0" type="line"/>
+      <point x="1285" y="0" type="line"/>
+      <point x="1285" y="200" type="line"/>
+      <point x="503" y="200" type="line"/>
+      <point x="259" y="988" type="line"/>
+    </contour>
+    <contour>
+      <point x="915" y="848" type="line"/>
+      <point x="915" y="40" type="line"/>
+      <point x="1115" y="40" type="line"/>
+      <point x="1115" y="1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

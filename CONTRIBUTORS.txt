@@ -1,0 +1,6 @@
+# This is the list of people who have contributed to this project,
+# and includes those not listed in AUTHORS.txt because they are not
+# copyright authors.
+
+Noxdb3, specimen images in the README (https://github.com/Noxdb3)
+EmpAhmadK, advice on the Jawi letters (https://github.com/EmpAhmadK)

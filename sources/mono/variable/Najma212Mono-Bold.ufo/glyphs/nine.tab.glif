@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine.tab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="300" y="1024" type="line"/>
+      <point x="68" y="710" type="line"/>
+      <point x="119" y="422" type="line"/>
+      <point x="423" y="422" type="line"/>
+      <point x="185" y="0" type="line"/>
+      <point x="362" y="0" type="line"/>
+      <point x="612" y="445" type="line"/>
+      <point x="554" y="822" type="line"/>
+    </contour>
+    <contour>
+      <point x="213" y="684" type="line"/>
+      <point x="331" y="836" type="line"/>
+      <point x="412" y="777" type="line"/>
+      <point x="448" y="543" type="line"/>
+      <point x="244" y="543" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

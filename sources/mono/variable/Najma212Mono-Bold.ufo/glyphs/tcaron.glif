@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="680"/>
+  <unicode hex="0165"/>
+  <outline>
+    <contour>
+      <point x="49" y="586" type="line"/>
+      <point x="205" y="586" type="line"/>
+      <point x="205" y="184" type="line"/>
+      <point x="463" y="0" type="line"/>
+      <point x="530" y="0" type="line"/>
+      <point x="645" y="157" type="line"/>
+      <point x="510" y="157" type="line"/>
+      <point x="379" y="257" type="line"/>
+      <point x="379" y="586" type="line"/>
+      <point x="530" y="586" type="line"/>
+      <point x="644" y="728" type="line"/>
+      <point x="379" y="728" type="line"/>
+      <point x="379" y="1009" type="line"/>
+      <point x="205" y="924" type="line"/>
+      <point x="205" y="728" type="line"/>
+      <point x="49" y="728" type="line"/>
+    </contour>
+    <contour>
+      <point x="472" y="808" type="line"/>
+      <point x="570" y="895" type="line"/>
+      <point x="624" y="1100" type="line"/>
+      <point x="479" y="1100" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

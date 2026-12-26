@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.tab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="67" y="0" type="line"/>
+      <point x="602" y="0" type="line"/>
+      <point x="555" y="110" type="line"/>
+      <point x="185" y="110" type="line"/>
+      <point x="184" y="118" type="line"/>
+      <point x="613" y="660" type="line"/>
+      <point x="546" y="1000" type="line"/>
+      <point x="153" y="1000" type="line"/>
+      <point x="107" y="895" type="line"/>
+      <point x="464" y="895" type="line"/>
+      <point x="503" y="689" type="line"/>
+      <point x="67" y="163" type="line"/>
+    </contour>
+  </outline>
+</glyph>

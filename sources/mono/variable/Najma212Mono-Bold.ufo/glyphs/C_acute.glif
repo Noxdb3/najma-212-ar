@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Cacute" format="2">
+  <advance width="680"/>
+  <unicode hex="0106"/>
+  <anchor x="363" y="1293" name="top"/>
+  <anchor x="339" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="55" y="391" type="line"/>
+      <point x="395" y="-30" type="line"/>
+      <point x="624" y="254" type="line"/>
+      <point x="623" y="516" type="line"/>
+      <point x="395" y="236" type="line"/>
+      <point x="232" y="439" type="line"/>
+      <point x="308" y="836" type="line"/>
+      <point x="549" y="836" type="line"/>
+      <point x="619" y="1001" type="line"/>
+      <point x="172" y="1001" type="line"/>
+    </contour>
+    <contour>
+      <point x="368" y="1063" type="line"/>
+      <point x="505" y="1224" type="line"/>
+      <point x="309" y="1220" type="line"/>
+      <point x="225" y="1063" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

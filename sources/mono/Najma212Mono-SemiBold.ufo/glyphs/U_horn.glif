@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="680"/>
+  <unicode hex="01AF"/>
+  <anchor x="283" y="1070" name="top"/>
+  <anchor x="283" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="65" y="172" type="line"/>
+      <point x="152" y="0" type="line"/>
+      <point x="415" y="0" type="line"/>
+      <point x="502" y="172" type="line"/>
+      <point x="502" y="878" type="line"/>
+      <point x="591" y="878" type="line"/>
+      <point x="615" y="1141" type="line"/>
+      <point x="538" y="1141" type="line"/>
+      <point x="489" y="1081" type="line"/>
+      <point x="482" y="999" type="line"/>
+      <point x="425" y="999" type="line"/>
+      <point x="409" y="980" type="line"/>
+      <point x="401" y="980" type="line"/>
+      <point x="401" y="970" type="line"/>
+      <point x="370" y="932" type="line"/>
+      <point x="370" y="237" type="line"/>
+      <point x="317" y="133" type="line"/>
+      <point x="250" y="133" type="line"/>
+      <point x="197" y="237" type="line"/>
+      <point x="197" y="999" type="line"/>
+      <point x="120" y="999" type="line"/>
+      <point x="65" y="932" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

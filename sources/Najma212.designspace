@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="400"/>
+  </axes>
+  <sources>
+    <source filename="Najma212-Light.ufo" name="Najma212-Light" familyname="Najma 212" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="Najma212-Regular.ufo" name="Najma212-Regular" familyname="Najma 212" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="Najma212-SemiBold.ufo" name="Najma212-SemiBold" familyname="Najma 212" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </source>
+    <source filename="Najma212-Bold.ufo" name="Najma212-Bold" familyname="Najma 212" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Najma 212 Light" familyname="Najma 212" stylename="Light" filename="instance_ufos/Najma212-Light.ufo" postscriptfontname="Najma212-Light" stylemapfamilyname="Najma 212 Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="Najma 212 Regular" familyname="Najma 212" stylename="Regular" filename="instance_ufos/Najma212-Regular.ufo" postscriptfontname="Najma212-Regular" stylemapfamilyname="Najma 212" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Najma 212 Medium" familyname="Najma 212" stylename="Medium" filename="instance_ufos/Najma212-Medium.ufo" postscriptfontname="Najma212-Medium" stylemapfamilyname="Najma 212 Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="Najma 212 SemiBold" familyname="Najma 212" stylename="SemiBold" filename="instance_ufos/Najma212-SemiBold.ufo" postscriptfontname="Najma212-SemiBold" stylemapfamilyname="Najma 212 SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="Najma 212 Bold" familyname="Najma 212" stylename="Bold" filename="instance_ufos/Najma212-Bold.ufo" postscriptfontname="Najma212-Bold" stylemapfamilyname="Najma 212" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

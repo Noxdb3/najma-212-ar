@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="S" format="2">
+  <advance width="680"/>
+  <unicode hex="0053"/>
+  <anchor x="339" y="1070" name="top"/>
+  <anchor x="339" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="394" y="135" type="line"/>
+      <point x="127" y="135" type="line"/>
+      <point x="71" y="0" type="line"/>
+      <point x="477" y="0" type="line"/>
+      <point x="614" y="179" type="line"/>
+      <point x="554" y="494" type="line"/>
+      <point x="203" y="687" type="line"/>
+      <point x="238" y="865" type="line"/>
+      <point x="536" y="865" type="line"/>
+      <point x="592" y="1000" type="line"/>
+      <point x="127" y="1000" type="line"/>
+      <point x="66" y="679" type="line"/>
+      <point x="94" y="584" type="line"/>
+      <point x="440" y="396" type="line"/>
+      <point x="470" y="231" type="line"/>
+    </contour>
+  </outline>
+</glyph>

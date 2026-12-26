@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nine" format="2">
+  <advance width="680"/>
+  <unicode hex="0039"/>
+  <outline>
+    <contour>
+      <point x="120" y="423" type="line"/>
+      <point x="423" y="423" type="line"/>
+      <point x="185" y="0" type="line"/>
+      <point x="365" y="0" type="line"/>
+      <point x="612" y="439" type="line"/>
+      <point x="551" y="832" type="line"/>
+      <point x="340" y="1000" type="line"/>
+      <point x="278" y="1000" type="line"/>
+      <point x="68" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="416" y="768" type="line"/>
+      <point x="450" y="540" type="line"/>
+      <point x="243" y="540" type="line"/>
+      <point x="213" y="678" type="line"/>
+      <point x="330" y="830" type="line"/>
+    </contour>
+  </outline>
+</glyph>

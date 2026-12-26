@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="680"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="340" y="776" type="line"/>
+      <point x="381" y="819" type="line"/>
+      <point x="368" y="877" type="line"/>
+      <point x="312" y="877" type="line"/>
+      <point x="299" y="819" type="line"/>
+    </contour>
+    <contour>
+      <point x="618" y="429" type="line"/>
+      <point x="618" y="505" type="line"/>
+      <point x="62" y="505" type="line"/>
+      <point x="62" y="429" type="line"/>
+    </contour>
+    <contour>
+      <point x="381" y="110" type="line"/>
+      <point x="368" y="168" type="line"/>
+      <point x="312" y="168" type="line"/>
+      <point x="299" y="110" type="line"/>
+      <point x="340" y="67" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="perthousand" format="2">
+  <advance width="680"/>
+  <unicode hex="2030"/>
+  <outline>
+    <contour>
+      <point x="91" y="1005" type="line"/>
+      <point x="67" y="736" type="line"/>
+      <point x="171" y="459" type="line"/>
+      <point x="274" y="736" type="line"/>
+      <point x="251" y="1005" type="line"/>
+    </contour>
+    <contour>
+      <point x="192" y="898" type="line"/>
+      <point x="149" y="898" type="line"/>
+      <point x="162" y="761" type="line"/>
+      <point x="171" y="785" type="line"/>
+      <point x="180" y="761" type="line"/>
+    </contour>
+    <contour>
+      <point x="230" y="0" type="line"/>
+      <point x="423" y="1000" type="line"/>
+      <point x="301" y="1000" type="line"/>
+      <point x="108" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="256" y="181" type="line"/>
+      <point x="360" y="-95" type="line"/>
+      <point x="463" y="181" type="line"/>
+      <point x="440" y="450" type="line"/>
+      <point x="280" y="450" type="line"/>
+    </contour>
+    <contour>
+      <point x="338" y="343" type="line"/>
+      <point x="351" y="206" type="line"/>
+      <point x="360" y="230" type="line"/>
+      <point x="369" y="206" type="line"/>
+      <point x="381" y="343" type="line"/>
+    </contour>
+    <contour>
+      <point x="589" y="450" type="line"/>
+      <point x="429" y="450" type="line"/>
+      <point x="405" y="181" type="line"/>
+      <point x="509" y="-95" type="line"/>
+      <point x="613" y="181" type="line"/>
+    </contour>
+    <contour>
+      <point x="518" y="206" type="line"/>
+      <point x="531" y="343" type="line"/>
+      <point x="487" y="343" type="line"/>
+      <point x="500" y="206" type="line"/>
+      <point x="509" y="230" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

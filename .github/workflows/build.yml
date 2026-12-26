@@ -23,11 +23,9 @@ jobs:
           sudo apt-get install --no-install-recommends -y libharfbuzz-bin
       - name: Install Python dependencies
         run: python -m pip install -r requirements.txt
-      - name: Build Latin, Arabic, and Tifinagh fonts
-        run: python build.py
-      - name: Build monospace fonts
-        run: python najma_mono.py release/Najma212-Variable.ttf
+      - name: Build fonts (main and monospace)
+        run: ./build.sh
       - name: Validate generated fonts
         run: python -m unittest discover -s tests -v
       - name: Check Arabic shaping
-        run: python testmarks.py
+        run: python sources/testmarks.py

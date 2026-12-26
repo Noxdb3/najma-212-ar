@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06C2.medi" format="2">
+  <advance width="580"/>
+  <anchor x="278" y="1126" name="top"/>
+  <anchor x="293" y="-440" name="bottom"/>
+  <outline>
+    <component base="uni0649.medi"/>
+    <component base="part.hehgoalhook.hamza" xOffset="-20"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

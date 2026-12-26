@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="-340" y="1010" name="_top"/>
+  <anchor x="-340" y="1260" name="top"/>
+  <outline>
+    <contour>
+      <point x="-429" y="1190" type="line"/>
+      <point x="-580" y="1114" type="line"/>
+      <point x="-580" y="1015" type="line"/>
+      <point x="-451" y="1070" type="line"/>
+      <point x="-241" y="1010" type="line"/>
+      <point x="-100" y="1086" type="line"/>
+      <point x="-100" y="1185" type="line"/>
+      <point x="-219" y="1130" type="line"/>
+    </contour>
+  </outline>
+</glyph>

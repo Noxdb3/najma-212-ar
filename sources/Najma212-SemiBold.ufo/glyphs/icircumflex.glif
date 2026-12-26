@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="icircumflex" format="2">
+  <advance width="520"/>
+  <unicode hex="00EE"/>
+  <anchor x="260" y="1100" name="top"/>
+  <anchor x="260" y="-70" name="bottom"/>
+  <outline>
+    <component base="dotlessi" xOffset="85"/>
+    <component base="uni0302" xOffset="260" yOffset="-225"/>
+  </outline>
+</glyph>

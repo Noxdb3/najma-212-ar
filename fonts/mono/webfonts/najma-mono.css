@@ -1,0 +1,8 @@
+@font-face{font-family:'Najma 212 Mono Variable';src:url('Najma212Mono%5Bwght%5D.woff2') format('woff2');font-weight:300 700}
+.najma-mono-variable{font-family:'Najma 212 Mono Variable',monospace}
+@font-face{font-family:'Najma 212 Mono';src:url('Najma212Mono-Light.woff2') format('woff2');font-weight:300}
+@font-face{font-family:'Najma 212 Mono';src:url('Najma212Mono-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Najma 212 Mono';src:url('Najma212Mono-Medium.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'Najma 212 Mono';src:url('Najma212Mono-SemiBold.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Najma 212 Mono';src:url('Najma212Mono-Bold.woff2') format('woff2');font-weight:700}
+.najma-mono{font-family:'Najma 212 Mono',monospace}

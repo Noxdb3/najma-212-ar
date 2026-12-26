@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edotaccent" format="2">
+  <advance width="680"/>
+  <unicode hex="0117"/>
+  <anchor x="340" y="995" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="627" y="150" type="line"/>
+      <point x="608" y="239" type="line"/>
+      <point x="382" y="143" type="line"/>
+      <point x="246" y="298" type="line"/>
+      <point x="607" y="444" type="line"/>
+      <point x="538" y="718" type="line"/>
+      <point x="160" y="718" type="line"/>
+      <point x="53" y="286" type="line"/>
+      <point x="350" y="-5" type="line"/>
+    </contour>
+    <contour>
+      <point x="485" y="481" type="line"/>
+      <point x="162" y="353" type="line"/>
+      <point x="233" y="624" type="line"/>
+      <point x="448" y="624" type="line"/>
+    </contour>
+    <contour>
+      <point x="279" y="849" type="line"/>
+      <point x="339" y="790" type="line"/>
+      <point x="400" y="849" type="line"/>
+      <point x="382" y="924" type="line"/>
+      <point x="297" y="924" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

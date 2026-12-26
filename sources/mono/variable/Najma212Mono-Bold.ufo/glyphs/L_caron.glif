@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lcaron" format="2">
+  <advance width="680"/>
+  <unicode hex="013D"/>
+  <outline>
+    <contour>
+      <point x="56" y="0" type="line"/>
+      <point x="629" y="0" type="line"/>
+      <point x="545" y="172" type="line"/>
+      <point x="229" y="172" type="line"/>
+      <point x="229" y="1036" type="line"/>
+      <point x="56" y="909" type="line"/>
+    </contour>
+    <contour>
+      <point x="268" y="769" type="line"/>
+      <point x="379" y="913" type="line"/>
+      <point x="412" y="1100" type="line"/>
+      <point x="270" y="1100" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

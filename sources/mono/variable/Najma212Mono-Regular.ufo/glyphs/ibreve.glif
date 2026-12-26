@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ibreve" format="2">
+  <advance width="680"/>
+  <unicode hex="012D"/>
+  <anchor x="332" y="1096" name="top"/>
+  <anchor x="332" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="271" y="-19" type="line"/>
+      <point x="393" y="54" type="line"/>
+      <point x="393" y="727" type="line"/>
+      <point x="271" y="654" type="line"/>
+    </contour>
+    <contour>
+      <point x="216" y="790" type="line"/>
+      <point x="447" y="790" type="line"/>
+      <point x="515" y="928" type="line"/>
+      <point x="418" y="928" type="line"/>
+      <point x="376" y="867" type="line"/>
+      <point x="287" y="867" type="line"/>
+      <point x="245" y="928" type="line"/>
+      <point x="148" y="928" type="line"/>
+    </contour>
+    <contour>
+      <point x="607" y="-39" type="line"/>
+      <point x="634" y="62" type="line"/>
+      <point x="73" y="62" type="line"/>
+      <point x="46" y="-39" type="line"/>
+    </contour>
+    <contour>
+      <point x="329" y="494" type="line"/>
+      <point x="356" y="595" type="line"/>
+      <point x="84" y="595" type="line"/>
+      <point x="57" y="494" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

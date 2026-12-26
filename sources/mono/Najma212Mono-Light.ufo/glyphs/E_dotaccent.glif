@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Edotaccent" format="2">
+  <advance width="680"/>
+  <unicode hex="0116"/>
+  <anchor x="377" y="1275" name="top"/>
+  <anchor x="348" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="569" y="88" type="line"/>
+      <point x="151" y="88" type="line"/>
+      <point x="151" y="471" type="line"/>
+      <point x="435" y="471" type="line"/>
+      <point x="466" y="532" type="line"/>
+      <point x="151" y="532" type="line"/>
+      <point x="151" y="902" type="line"/>
+      <point x="569" y="902" type="line"/>
+      <point x="614" y="991" type="line"/>
+      <point x="64" y="991" type="line"/>
+      <point x="64" y="0" type="line"/>
+      <point x="614" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="366" y="1126" type="line"/>
+      <point x="388" y="1126" type="line"/>
+      <point x="414" y="1155" type="line"/>
+      <point x="404" y="1204" type="line"/>
+      <point x="350" y="1204" type="line"/>
+      <point x="340" y="1155" type="line"/>
+    </contour>
+  </outline>
+</glyph>

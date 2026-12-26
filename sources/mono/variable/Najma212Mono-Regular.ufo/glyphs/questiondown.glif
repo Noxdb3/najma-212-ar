@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="questiondown" format="2">
+  <advance width="680"/>
+  <unicode hex="00BF"/>
+  <outline>
+    <contour>
+      <point x="201" y="4" type="line"/>
+      <point x="467" y="275" type="line"/>
+      <point x="467" y="384" type="line"/>
+      <point x="349" y="321" type="line"/>
+      <point x="64" y="38" type="line"/>
+      <point x="131" y="-266" type="line"/>
+      <point x="551" y="-266" type="line"/>
+      <point x="616" y="-143" type="line"/>
+      <point x="233" y="-143" type="line"/>
+    </contour>
+    <contour>
+      <point x="421" y="770" type="line"/>
+      <point x="344" y="697" type="line"/>
+      <point x="367" y="602" type="line"/>
+      <point x="476" y="602" type="line"/>
+      <point x="499" y="697" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

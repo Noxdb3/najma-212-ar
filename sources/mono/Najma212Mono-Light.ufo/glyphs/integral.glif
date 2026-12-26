@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="integral" format="2">
+  <advance width="680"/>
+  <unicode hex="222B"/>
+  <outline>
+    <contour>
+      <point x="616" y="915" type="line"/>
+      <point x="616" y="999" type="line"/>
+      <point x="479" y="1135" type="line"/>
+      <point x="310" y="957" type="line"/>
+      <point x="310" y="-11" type="line"/>
+      <point x="200" y="-127" type="line"/>
+      <point x="64" y="5" type="line"/>
+      <point x="64" y="-79" type="line"/>
+      <point x="201" y="-215" type="line"/>
+      <point x="370" y="-37" type="line"/>
+      <point x="370" y="931" type="line"/>
+      <point x="480" y="1047" type="line"/>
+    </contour>
+  </outline>
+</glyph>

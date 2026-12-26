@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered" format="2">
+  <advance width="680"/>
+  <unicode hex="00B7"/>
+  <outline>
+    <contour>
+      <point x="243" y="452" type="line"/>
+      <point x="340" y="377" type="line"/>
+      <point x="437" y="452" type="line"/>
+      <point x="400" y="573" type="line"/>
+      <point x="280" y="573" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

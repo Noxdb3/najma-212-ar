@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreve" format="2">
+  <advance width="810"/>
+  <unicode hex="0103"/>
+  <anchor x="455" y="1030" name="top"/>
+  <anchor x="405" y="-70" name="bottom"/>
+  <outline>
+    <component base="a"/>
+    <component base="uni0306" xOffset="455" yOffset="-225"/>
+  </outline>
+</glyph>

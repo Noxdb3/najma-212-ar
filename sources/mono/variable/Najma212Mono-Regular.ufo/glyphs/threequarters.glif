@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threequarters" format="2">
+  <advance width="680"/>
+  <unicode hex="00BE"/>
+  <outline>
+    <contour>
+      <point x="181" y="955" type="line"/>
+      <point x="95" y="802" type="line"/>
+      <point x="95" y="767" type="line"/>
+      <point x="183" y="767" type="line"/>
+      <point x="198" y="671" type="line"/>
+      <point x="155" y="599" type="line"/>
+      <point x="76" y="599" type="line"/>
+      <point x="63" y="560" type="line"/>
+      <point x="208" y="560" type="line"/>
+      <point x="272" y="665" type="line"/>
+      <point x="253" y="797" type="line"/>
+      <point x="172" y="800" type="line"/>
+      <point x="266" y="963" type="line"/>
+      <point x="271" y="998" type="line"/>
+      <point x="63" y="998" type="line"/>
+      <point x="76" y="957" type="line"/>
+    </contour>
+    <contour>
+      <point x="439" y="998" type="line"/>
+      <point x="152" y="-21" type="line"/>
+      <point x="235" y="-21" type="line"/>
+      <point x="522" y="998" type="line"/>
+    </contour>
+    <contour>
+      <point x="511" y="-78" type="line"/>
+      <point x="579" y="24" type="line"/>
+      <point x="579" y="110" type="line"/>
+      <point x="611" y="110" type="line"/>
+      <point x="617" y="145" type="line"/>
+      <point x="579" y="145" type="line"/>
+      <point x="573" y="353" type="line"/>
+      <point x="505" y="250" type="line"/>
+      <point x="505" y="145" type="line"/>
+      <point x="448" y="145" type="line"/>
+      <point x="532" y="422" type="line"/>
+      <point x="458" y="422" type="line"/>
+      <point x="384" y="174" type="line"/>
+      <point x="384" y="110" type="line"/>
+      <point x="505" y="110" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

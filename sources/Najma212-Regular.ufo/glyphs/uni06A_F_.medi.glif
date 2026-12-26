@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06AF.medi" format="2">
+  <advance width="1200"/>
+  <anchor x="556" y="1360" name="top"/>
+  <anchor x="600" y="-60" name="bottom"/>
+  <outline>
+    <component base="uni0643.medi"/>
+    <component base="part.gafbar"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

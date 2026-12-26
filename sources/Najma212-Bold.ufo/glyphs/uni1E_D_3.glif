@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ED3" format="2">
+  <advance width="824"/>
+  <unicode hex="1ED3"/>
+  <anchor x="412" y="1275" name="top"/>
+  <anchor x="412" y="-70" name="bottom"/>
+  <outline>
+    <component base="ocircumflex"/>
+    <component base="gravecomb" xOffset="412" yOffset="11"/>
+  </outline>
+</glyph>

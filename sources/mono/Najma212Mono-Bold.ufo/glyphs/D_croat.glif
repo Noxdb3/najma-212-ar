@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dcroat" format="2">
+  <advance width="680"/>
+  <unicode hex="0110"/>
+  <outline>
+    <contour>
+      <point x="71" y="555" type="line"/>
+      <point x="71" y="456" type="line"/>
+      <point x="125" y="456" type="line"/>
+      <point x="125" y="0" type="line"/>
+      <point x="399" y="0" type="line"/>
+      <point x="609" y="357" type="line"/>
+      <point x="609" y="762" type="line"/>
+      <point x="472" y="1000" type="line"/>
+      <point x="125" y="1000" type="line"/>
+      <point x="125" y="555" type="line"/>
+    </contour>
+    <contour>
+      <point x="470" y="692" type="line"/>
+      <point x="470" y="427" type="line"/>
+      <point x="300" y="144" type="line"/>
+      <point x="263" y="144" type="line"/>
+      <point x="263" y="456" type="line"/>
+      <point x="361" y="456" type="line"/>
+      <point x="361" y="555" type="line"/>
+      <point x="263" y="555" type="line"/>
+      <point x="263" y="856" type="line"/>
+      <point x="374" y="856" type="line"/>
+    </contour>
+  </outline>
+</glyph>

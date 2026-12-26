@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="part.madda" format="2">
+  <outline>
+    <contour>
+      <point x="447" y="1095" type="line"/>
+      <point x="316" y="995" type="line"/>
+      <point x="176" y="1095" type="line"/>
+      <point x="47" y="995" type="line"/>
+      <point x="47" y="905" type="line"/>
+      <point x="178" y="1005" type="line"/>
+      <point x="318" y="905" type="line"/>
+      <point x="447" y="1005" type="line"/>
+    </contour>
+  </outline>
+</glyph>

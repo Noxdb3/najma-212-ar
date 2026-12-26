@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06D2.fina" format="2">
+  <advance width="1148"/>
+  <anchor x="802" y="161" name="top"/>
+  <anchor x="616" y="-455" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="331" y="-294" type="line"/>
+      <point x="664" y="0" type="line"/>
+      <point x="1158" y="0" type="line"/>
+      <point x="1158" y="86" type="line"/>
+      <point x="632" y="86" type="line"/>
+      <point x="105" y="-380" type="line"/>
+      <point x="1119" y="-380" type="line"/>
+      <point x="1146" y="-294" type="line"/>
+    </contour>
+  </outline>
+</glyph>

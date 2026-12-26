@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="680"/>
+  <unicode hex="0060"/>
+  <outline>
+    <contour>
+      <point x="381" y="976" type="line"/>
+      <point x="161" y="978" type="line"/>
+      <point x="376" y="820" type="line"/>
+      <point x="517" y="820" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

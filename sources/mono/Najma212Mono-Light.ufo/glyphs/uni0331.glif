@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0331" format="2">
+  <unicode hex="0331"/>
+  <anchor x="-340" y="-71" name="_bottom"/>
+  <anchor x="-340" y="-219" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-136" y="-149" type="line"/>
+      <point x="-136" y="-71" type="line"/>
+      <point x="-544" y="-71" type="line"/>
+      <point x="-544" y="-149" type="line"/>
+    </contour>
+  </outline>
+</glyph>

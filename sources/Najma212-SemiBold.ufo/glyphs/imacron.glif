@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="480"/>
+  <unicode hex="012B"/>
+  <anchor x="240" y="1100" name="top"/>
+  <anchor x="240" y="-70" name="bottom"/>
+  <outline>
+    <component base="dotlessi" xOffset="65"/>
+    <component base="uni0304" xOffset="240" yOffset="-255"/>
+  </outline>
+</glyph>

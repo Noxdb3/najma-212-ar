@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wdieresis" format="2">
+  <advance width="680"/>
+  <unicode hex="1E85"/>
+  <anchor x="340" y="988" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="46" y="729" type="line"/>
+      <point x="156" y="-55" type="line"/>
+      <point x="340" y="187" type="line"/>
+      <point x="525" y="-55" type="line"/>
+      <point x="634" y="729" type="line"/>
+      <point x="475" y="729" type="line"/>
+      <point x="423" y="342" type="line"/>
+      <point x="340" y="455" type="line"/>
+      <point x="257" y="342" type="line"/>
+      <point x="205" y="729" type="line"/>
+    </contour>
+    <contour>
+      <point x="272" y="712" type="line"/>
+      <point x="352" y="820" type="line"/>
+      <point x="335" y="919" type="line"/>
+      <point x="209" y="919" type="line"/>
+      <point x="191" y="820" type="line"/>
+    </contour>
+    <contour>
+      <point x="408" y="712" type="line"/>
+      <point x="489" y="820" type="line"/>
+      <point x="471" y="919" type="line"/>
+      <point x="345" y="919" type="line"/>
+      <point x="328" y="820" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

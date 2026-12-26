@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="680"/>
+  <unicode hex="017F"/>
+  <outline>
+    <contour>
+      <point x="160" y="0" type="line"/>
+      <point x="268" y="54" type="line"/>
+      <point x="268" y="866" type="line"/>
+      <point x="332" y="919" type="line"/>
+      <point x="466" y="919" type="line"/>
+      <point x="531" y="1016" type="line"/>
+      <point x="306" y="1016" type="line"/>
+      <point x="160" y="892" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

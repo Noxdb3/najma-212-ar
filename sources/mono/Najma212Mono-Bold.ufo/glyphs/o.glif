@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o" format="2">
+  <advance width="680"/>
+  <unicode hex="006F"/>
+  <anchor x="340" y="790" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <anchor x="454" y="607" name="horn"/>
+  <outline>
+    <contour>
+      <point x="313" y="0" type="line"/>
+      <point x="367" y="0" type="line"/>
+      <point x="618" y="275" type="line"/>
+      <point x="522" y="720" type="line"/>
+      <point x="158" y="720" type="line"/>
+      <point x="62" y="275" type="line"/>
+    </contour>
+    <contour>
+      <point x="467" y="321" type="line"/>
+      <point x="340" y="181" type="line"/>
+      <point x="212" y="321" type="line"/>
+      <point x="271" y="593" type="line"/>
+      <point x="409" y="593" type="line"/>
+    </contour>
+  </outline>
+</glyph>

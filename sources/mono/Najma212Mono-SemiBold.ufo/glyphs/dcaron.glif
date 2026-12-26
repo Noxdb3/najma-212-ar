@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcaron" format="2">
+  <advance width="680"/>
+  <unicode hex="010F"/>
+  <outline>
+    <contour>
+      <point x="65" y="283" type="line"/>
+      <point x="253" y="0" type="line"/>
+      <point x="317" y="0" type="line"/>
+      <point x="504" y="161" type="line"/>
+      <point x="504" y="847" type="line"/>
+      <point x="560" y="847" type="line"/>
+      <point x="592" y="908" type="line"/>
+      <point x="615" y="1099" type="line"/>
+      <point x="500" y="1099" type="line"/>
+      <point x="500" y="1044" type="line"/>
+      <point x="441" y="1100" type="line"/>
+      <point x="378" y="1100" type="line"/>
+      <point x="378" y="718" type="line"/>
+      <point x="135" y="718" type="line"/>
+    </contour>
+    <contour>
+      <point x="378" y="220" type="line"/>
+      <point x="300" y="157" type="line"/>
+      <point x="188" y="321" type="line"/>
+      <point x="244" y="617" type="line"/>
+      <point x="378" y="617" type="line"/>
+    </contour>
+  </outline>
+</glyph>

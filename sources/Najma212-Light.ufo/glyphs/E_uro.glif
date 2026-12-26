@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Euro" format="2">
+  <advance width="1030"/>
+  <unicode hex="20AC"/>
+  <outline>
+    <contour>
+      <point x="336" y="1000" type="line"/>
+      <point x="145" y="382" type="line"/>
+      <point x="645" y="0" type="line"/>
+      <point x="975" y="252" type="line"/>
+      <point x="975" y="403" type="line"/>
+      <point x="645" y="151" type="line"/>
+      <point x="283" y="428" type="line"/>
+      <point x="421" y="876" type="line"/>
+      <point x="869" y="876" type="line"/>
+      <point x="954" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="705" y="667" type="line"/>
+      <point x="55" y="667" type="line"/>
+      <point x="55" y="574" type="line"/>
+      <point x="705" y="574" type="line"/>
+    </contour>
+    <contour>
+      <point x="645" y="475" type="line"/>
+      <point x="55" y="475" type="line"/>
+      <point x="55" y="382" type="line"/>
+      <point x="645" y="382" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

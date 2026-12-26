@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omacron" format="2">
+  <advance width="680"/>
+  <unicode hex="014C"/>
+  <anchor x="362" y="1218" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="63" y="382" type="line"/>
+      <point x="340" y="-24" type="line"/>
+      <point x="617" y="382" type="line"/>
+      <point x="519" y="993" type="line"/>
+      <point x="161" y="993" type="line"/>
+    </contour>
+    <contour>
+      <point x="453" y="913" type="line"/>
+      <point x="535" y="404" type="line"/>
+      <point x="340" y="119" type="line"/>
+      <point x="145" y="404" type="line"/>
+      <point x="227" y="913" type="line"/>
+    </contour>
+    <contour>
+      <point x="244" y="1148" type="line"/>
+      <point x="244" y="1117" type="line"/>
+      <point x="480" y="1117" type="line"/>
+      <point x="480" y="1148" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="R.long" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="196" y="1000" type="line"/>
+      <point x="64" y="-417" type="line"/>
+      <point x="146" y="-417" type="line"/>
+      <point x="190" y="-305" type="line"/>
+      <point x="302" y="889" type="line"/>
+      <point x="360" y="889" type="line"/>
+      <point x="403" y="425" type="line"/>
+      <point x="263" y="70" type="line"/>
+      <point x="534" y="-618" type="line"/>
+      <point x="616" y="-618" type="line"/>
+      <point x="599" y="-438" type="line"/>
+      <point x="399" y="70" type="line"/>
+      <point x="522" y="383" type="line"/>
+      <point x="465" y="1000" type="line"/>
+    </contour>
+  </outline>
+</glyph>

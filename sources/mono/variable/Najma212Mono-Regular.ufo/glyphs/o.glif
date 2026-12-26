@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o" format="2">
+  <advance width="680"/>
+  <unicode hex="006F"/>
+  <anchor x="340" y="790" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <anchor x="470" y="626" name="horn"/>
+  <outline>
+    <contour>
+      <point x="50" y="280" type="line"/>
+      <point x="340" y="-11" type="line"/>
+      <point x="630" y="280" type="line"/>
+      <point x="526" y="720" type="line"/>
+      <point x="154" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="444" y="628" type="line"/>
+      <point x="519" y="307" type="line"/>
+      <point x="340" y="127" type="line"/>
+      <point x="161" y="307" type="line"/>
+      <point x="236" y="628" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

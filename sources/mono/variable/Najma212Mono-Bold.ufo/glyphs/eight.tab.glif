@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eight.tab" format="2">
+  <advance width="680"/>
+  <outline>
+    <contour>
+      <point x="72" y="328" type="line"/>
+      <point x="129" y="0" type="line"/>
+      <point x="551" y="0" type="line"/>
+      <point x="608" y="328" type="line"/>
+      <point x="462" y="521" type="line"/>
+      <point x="589" y="693" type="line"/>
+      <point x="532" y="1000" type="line"/>
+      <point x="142" y="1000" type="line"/>
+      <point x="85" y="694" type="line"/>
+      <point x="219" y="522" type="line"/>
+    </contour>
+    <contour>
+      <point x="339" y="577" type="line"/>
+      <point x="229" y="715" type="line"/>
+      <point x="259" y="885" type="line"/>
+      <point x="415" y="885" type="line"/>
+      <point x="444" y="716" type="line"/>
+    </contour>
+    <contour>
+      <point x="433" y="115" type="line"/>
+      <point x="246" y="115" type="line"/>
+      <point x="217" y="284" type="line"/>
+      <point x="340" y="444" type="line"/>
+      <point x="463" y="284" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

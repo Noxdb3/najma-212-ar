@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wdieresis" format="2">
+  <advance width="680"/>
+  <unicode hex="1E84"/>
+  <anchor x="340" y="1255" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="65" y="1000" type="line"/>
+      <point x="158" y="0" type="line"/>
+      <point x="216" y="0" type="line"/>
+      <point x="340" y="215" type="line"/>
+      <point x="463" y="0" type="line"/>
+      <point x="522" y="0" type="line"/>
+      <point x="615" y="1000" type="line"/>
+      <point x="500" y="1000" type="line"/>
+      <point x="436" y="309" type="line"/>
+      <point x="368" y="428" type="line"/>
+      <point x="312" y="428" type="line"/>
+      <point x="244" y="309" type="line"/>
+      <point x="180" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="332" y="1184" type="line"/>
+      <point x="239" y="1184" type="line"/>
+      <point x="228" y="1099" type="line"/>
+      <point x="257" y="1047" type="line"/>
+      <point x="313" y="1047" type="line"/>
+      <point x="340" y="1094" type="line"/>
+      <point x="366" y="1047" type="line"/>
+      <point x="422" y="1047" type="line"/>
+      <point x="451" y="1099" type="line"/>
+      <point x="440" y="1184" type="line"/>
+      <point x="348" y="1184" type="line"/>
+      <point x="340" y="1123" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef.madda" format="2">
+  <advance width="1198"/>
+  <anchor x="1075" y="1060" name="top_1"/>
+  <anchor x="1075" y="-60" name="bottom_1"/>
+  <anchor x="244" y="1174" name="top_2"/>
+  <anchor x="749" y="-60" name="bottom_2"/>
+  <anchor x="599" y="0" name="caret_1"/>
+  <outline>
+    <contour>
+      <point x="501" y="116" type="line"/>
+      <point x="285" y="817" type="line"/>
+      <point x="186" y="743" type="line"/>
+      <point x="416" y="0" type="line"/>
+      <point x="1133" y="0" type="line"/>
+      <point x="1133" y="1000" type="line"/>
+      <point x="1017" y="912" type="line"/>
+      <point x="1017" y="116" type="line"/>
+    </contour>
+    <contour>
+      <point x="435" y="1046" type="line"/>
+      <point x="435" y="1114" type="line"/>
+      <point x="304" y="1013" type="line"/>
+      <point x="164" y="1113" type="line"/>
+      <point x="35" y="1014" type="line"/>
+      <point x="35" y="946" type="line"/>
+      <point x="166" y="1047" type="line"/>
+      <point x="306" y="947" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Aring" format="2">
+  <advance width="987"/>
+  <unicode hex="00C5"/>
+  <anchor x="486" y="1375" name="top"/>
+  <anchor x="486" y="-70" name="bottom"/>
+  <outline>
+    <component base="A"/>
+    <component base="uni030A" xOffset="486" yOffset="88"/>
+  </outline>
+</glyph>

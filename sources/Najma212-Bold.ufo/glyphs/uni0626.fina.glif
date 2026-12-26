@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0626.fina" format="2">
+  <advance width="1589"/>
+  <anchor x="1153" y="894" name="top"/>
+  <anchor x="831" y="-639" name="bottom"/>
+  <outline>
+    <component base="uni0649.fina"/>
+    <component base="part.hamza" xOffset="940" yOffset="-514"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

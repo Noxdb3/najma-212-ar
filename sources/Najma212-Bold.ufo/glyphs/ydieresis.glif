@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ydieresis" format="2">
+  <advance width="819"/>
+  <unicode hex="00FF"/>
+  <anchor x="410" y="1050" name="top"/>
+  <anchor x="410" y="-410" name="bottom"/>
+  <outline>
+    <component base="y"/>
+    <component base="uni0308" xOffset="409" yOffset="-215"/>
+  </outline>
+</glyph>

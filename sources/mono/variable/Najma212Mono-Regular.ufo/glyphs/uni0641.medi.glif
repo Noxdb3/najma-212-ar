@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0641.medi" format="2">
+  <advance width="880"/>
+  <anchor x="440" y="1144" name="top"/>
+  <anchor x="440" y="-64" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-10" y="0" type="line"/>
+      <point x="890" y="0" type="line"/>
+      <point x="890" y="108" type="line"/>
+      <point x="-10" y="108" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="337" type="line"/>
+      <point x="440" y="81" type="line"/>
+      <point x="775" y="337" type="line"/>
+      <point x="647" y="752" type="line"/>
+      <point x="233" y="752" type="line"/>
+    </contour>
+    <contour>
+      <point x="578" y="658" type="line"/>
+      <point x="666" y="373" type="line"/>
+      <point x="440" y="199" type="line"/>
+      <point x="214" y="373" type="line"/>
+      <point x="302" y="658" type="line"/>
+    </contour>
+    <contour>
+      <point x="357" y="976" type="line"/>
+      <point x="440" y="913" type="line"/>
+      <point x="523" y="976" type="line"/>
+      <point x="491" y="1080" type="line"/>
+      <point x="389" y="1080" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

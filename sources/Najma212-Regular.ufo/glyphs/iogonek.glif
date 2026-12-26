@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek" format="2">
+  <advance width="358"/>
+  <unicode hex="012F"/>
+  <anchor x="202" y="1098" name="top"/>
+  <anchor x="202" y="-205" name="bottom"/>
+  <outline>
+    <component base="i" xOffset="46"/>
+    <component base="uni0328.alt" xOffset="166" yOffset="102"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0644.medi" format="2">
+  <advance width="500"/>
+  <anchor x="250" y="1060" name="top"/>
+  <anchor x="250" y="-60" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="308" y="116" type="line"/>
+      <point x="308" y="1000" type="line"/>
+      <point x="192" y="912" type="line"/>
+      <point x="192" y="116" type="line"/>
+      <point x="-10" y="116" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="510" y="0" type="line"/>
+      <point x="510" y="116" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

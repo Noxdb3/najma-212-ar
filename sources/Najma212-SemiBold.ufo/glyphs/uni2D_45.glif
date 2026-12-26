@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2D45" format="2">
+  <advance width="1150"/>
+  <unicode hex="2D45"/>
+  <outline>
+    <contour>
+      <point x="665" y="1000" type="line"/>
+      <point x="485" y="1000" type="line"/>
+      <point x="485" y="715" type="line"/>
+      <point x="295" y="1000" type="line"/>
+      <point x="55" y="1000" type="line"/>
+      <point x="455" y="420" type="line"/>
+      <point x="125" y="0" type="line"/>
+      <point x="375" y="0" type="line"/>
+      <point x="575" y="280" type="line"/>
+      <point x="775" y="0" type="line"/>
+      <point x="1025" y="0" type="line"/>
+      <point x="695" y="420" type="line"/>
+      <point x="1095" y="1000" type="line"/>
+      <point x="855" y="1000" type="line"/>
+      <point x="665" y="715" type="line"/>
+    </contour>
+  </outline>
+</glyph>

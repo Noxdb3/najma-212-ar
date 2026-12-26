@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="680"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="191" y="-118" type="line"/>
+      <point x="265" y="-276" type="line"/>
+      <point x="489" y="-276" type="line"/>
+      <point x="489" y="-195" type="line"/>
+      <point x="343" y="-195" type="line"/>
+      <point x="306" y="-134" type="line"/>
+      <point x="436" y="-24" type="line"/>
+      <point x="322" y="-25" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

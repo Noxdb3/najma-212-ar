@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0641.medi" format="2">
+  <advance width="880"/>
+  <anchor x="440" y="1148" name="top"/>
+  <anchor x="440" y="-60" name="bottom"/>
+  <outline>
+    <component base="uni06A1.medi"/>
+    <component base="part.dot.init" xOffset="60" yOffset="1260"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

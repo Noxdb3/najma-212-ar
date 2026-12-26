@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Itilde" format="2">
+  <advance width="523"/>
+  <unicode hex="0128"/>
+  <anchor x="261" y="1322" name="top"/>
+  <anchor x="261" y="-70" name="bottom"/>
+  <outline>
+    <component base="I" xOffset="107"/>
+    <component base="tildecomb" xOffset="261" yOffset="61"/>
+  </outline>
+</glyph>

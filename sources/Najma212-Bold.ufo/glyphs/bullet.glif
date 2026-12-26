@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="444"/>
+  <unicode hex="2022"/>
+  <outline>
+    <contour>
+      <point x="119" y="626" type="line"/>
+      <point x="55" y="421" type="line"/>
+      <point x="222" y="294" type="line"/>
+      <point x="389" y="421" type="line"/>
+      <point x="325" y="626" type="line"/>
+    </contour>
+  </outline>
+</glyph>

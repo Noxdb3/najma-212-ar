@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="questiondown" format="2">
+  <advance width="680"/>
+  <unicode hex="00BF"/>
+  <outline>
+    <contour>
+      <point x="421" y="391" type="line"/>
+      <point x="326" y="335" type="line"/>
+      <point x="62" y="53" type="line"/>
+      <point x="129" y="-268" type="line"/>
+      <point x="543" y="-268" type="line"/>
+      <point x="618" y="-114" type="line"/>
+      <point x="261" y="-114" type="line"/>
+      <point x="237" y="0" type="line"/>
+      <point x="473" y="258" type="line"/>
+      <point x="473" y="391" type="line"/>
+    </contour>
+    <contour>
+      <point x="338" y="569" type="line"/>
+      <point x="479" y="569" type="line"/>
+      <point x="506" y="692" type="line"/>
+      <point x="434" y="768" type="line"/>
+      <point x="382" y="768" type="line"/>
+      <point x="310" y="692" type="line"/>
+    </contour>
+  </outline>
+</glyph>

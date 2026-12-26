@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0623.fina" format="2">
+  <advance width="515"/>
+  <anchor x="187" y="1386" name="top"/>
+  <anchor x="321" y="-60" name="bottom"/>
+  <outline>
+    <component base="body.uni0623.fina"/>
+    <component base="part.hamza"/>
+  </outline>
+</glyph>

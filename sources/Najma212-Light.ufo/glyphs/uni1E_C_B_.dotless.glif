@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.dotless" format="2">
+  <advance width="279"/>
+  <anchor x="140" y="790" name="top"/>
+  <anchor x="140" y="-255" name="bottom"/>
+  <outline>
+    <component base="dotlessi" xOffset="-5"/>
+    <component base="dotbelowcomb" xOffset="139" yOffset="-18"/>
+  </outline>
+</glyph>

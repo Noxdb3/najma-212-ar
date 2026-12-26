@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot" format="2">
+  <advance width="680"/>
+  <unicode hex="0140"/>
+  <outline>
+    <contour>
+      <point x="359" y="43" type="line"/>
+      <point x="359" y="1110" type="line"/>
+      <point x="273" y="1052" type="line"/>
+      <point x="273" y="-15" type="line"/>
+    </contour>
+    <contour>
+      <point x="560" y="427" type="line"/>
+      <point x="623" y="493" type="line"/>
+      <point x="603" y="580" type="line"/>
+      <point x="517" y="580" type="line"/>
+      <point x="497" y="493" type="line"/>
+    </contour>
+    <contour>
+      <point x="574" y="-31" type="line"/>
+      <point x="591" y="41" type="line"/>
+      <point x="73" y="41" type="line"/>
+      <point x="56" y="-31" type="line"/>
+    </contour>
+    <contour>
+      <point x="314" y="939" type="line"/>
+      <point x="331" y="1011" type="line"/>
+      <point x="92" y="1011" type="line"/>
+      <point x="75" y="939" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

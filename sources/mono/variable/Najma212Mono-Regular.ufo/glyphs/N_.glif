@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="N" format="2">
+  <advance width="680"/>
+  <unicode hex="004E"/>
+  <anchor x="340" y="1070" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="170" y="67" type="line"/>
+      <point x="165" y="777" type="line"/>
+      <point x="502" y="-4" type="line"/>
+      <point x="614" y="-4" type="line"/>
+      <point x="614" y="1019" type="line"/>
+      <point x="510" y="933" type="line"/>
+      <point x="515" y="223" type="line"/>
+      <point x="178" y="1004" type="line"/>
+      <point x="66" y="1004" type="line"/>
+      <point x="66" y="-19" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Thorn" format="2">
+  <advance width="860"/>
+  <unicode hex="00DE"/>
+  <outline>
+    <contour>
+      <point x="475" y="210" type="line"/>
+      <point x="805" y="460" type="line"/>
+      <point x="675" y="850" type="line"/>
+      <point x="265" y="850" type="line"/>
+      <point x="265" y="1000" type="line"/>
+      <point x="55" y="895" type="line"/>
+      <point x="55" y="0" type="line"/>
+      <point x="265" y="105" type="line"/>
+      <point x="265" y="210" type="line"/>
+    </contour>
+    <contour>
+      <point x="575" y="530" type="line"/>
+      <point x="405" y="400" type="line"/>
+      <point x="265" y="400" type="line"/>
+      <point x="265" y="660" type="line"/>
+      <point x="535" y="660" type="line"/>
+    </contour>
+  </outline>
+</glyph>

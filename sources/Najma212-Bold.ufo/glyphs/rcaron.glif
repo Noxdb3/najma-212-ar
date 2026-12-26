@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rcaron" format="2">
+  <advance width="868"/>
+  <unicode hex="0159"/>
+  <anchor x="588" y="1047" name="top"/>
+  <anchor x="384" y="-70" name="bottom"/>
+  <outline>
+    <component base="r"/>
+    <component base="uni030C" xOffset="588" yOffset="-216"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

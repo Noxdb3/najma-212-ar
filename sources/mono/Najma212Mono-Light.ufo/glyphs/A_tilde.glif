@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Atilde" format="2">
+  <advance width="680"/>
+  <unicode hex="00C3"/>
+  <anchor x="340" y="1307" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="67" y="0" type="line"/>
+      <point x="151" y="0" type="line"/>
+      <point x="200" y="274" type="line"/>
+      <point x="480" y="274" type="line"/>
+      <point x="529" y="0" type="line"/>
+      <point x="613" y="0" type="line"/>
+      <point x="431" y="990" type="line"/>
+      <point x="249" y="990" type="line"/>
+    </contour>
+    <contour>
+      <point x="223" y="340" type="line"/>
+      <point x="318" y="912" type="line"/>
+      <point x="362" y="912" type="line"/>
+      <point x="457" y="340" type="line"/>
+    </contour>
+    <contour>
+      <point x="274" y="1177" type="line"/>
+      <point x="382" y="1124" type="line"/>
+      <point x="413" y="1124" type="line"/>
+      <point x="481" y="1186" type="line"/>
+      <point x="481" y="1215" type="line"/>
+      <point x="453" y="1215" type="line"/>
+      <point x="412" y="1183" type="line"/>
+      <point x="304" y="1236" type="line"/>
+      <point x="272" y="1236" type="line"/>
+      <point x="199" y="1173" type="line"/>
+      <point x="199" y="1142" type="line"/>
+      <point x="227" y="1142" type="line"/>
+    </contour>
+  </outline>
+</glyph>

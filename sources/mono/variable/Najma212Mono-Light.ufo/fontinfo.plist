@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>1330</integer>
+    <key>capHeight</key>
+    <integer>1000</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Najma 212 Project Authors (https://github.com/artpumpkin/najma-212)</string>
+    <key>descender</key>
+    <integer>-370</integer>
+    <key>familyName</key>
+    <string>Najma 212 Mono</string>
+    <key>italicAngle</key>
+    <integer>0</integer>
+    <key>openTypeHheaAscender</key>
+    <integer>1330</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-370</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>A monospaced Latin and Tifinagh companion to Najma 212, with proportional Arabic. Original MOROCCO lettering (M, O, R and C) by Fahim Islam.</string>
+    <key>openTypeNameDesigner</key>
+    <string>Salah Eddine Lachkar</string>
+    <key>openTypeNameDesignerURL</key>
+    <string>https://github.com/artpumpkin</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Salah Eddine Lachkar</string>
+    <key>openTypeNameManufacturerURL</key>
+    <string>https://najma.lachkar.me</string>
+    <key>openTypeOS2Panose</key>
+    <array>
+      <integer>2</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>9</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+      <integer>0</integer>
+    </array>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+      <integer>8</integer>
+    </array>
+    <key>openTypeOS2StrikeoutPosition</key>
+    <integer>460</integer>
+    <key>openTypeOS2StrikeoutSize</key>
+    <integer>94</integer>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>1330</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-370</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>NONE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>300</integer>
+    <key>openTypeOS2WidthClass</key>
+    <integer>5</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1600</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>773</integer>
+    <key>postscriptFontName</key>
+    <string>Najma212Mono-Light</string>
+    <key>postscriptIsFixedPitch</key>
+    <true/>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-220</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>92</integer>
+    <key>styleMapFamilyName</key>
+    <string>Najma 212 Mono Light</string>
+    <key>styleMapStyleName</key>
+    <string>regular</string>
+    <key>styleName</key>
+    <string>Light</string>
+    <key>unitsPerEm</key>
+    <integer>1360</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>201</integer>
+    <key>xHeight</key>
+    <integer>720</integer>
+  </dict>
+</plist>

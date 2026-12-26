@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="part.smalltah" format="2">
+  <outline>
+    <contour>
+      <point x="595" y="398" type="line"/>
+      <point x="925" y="398" type="line"/>
+      <point x="995" y="618" type="line"/>
+      <point x="835" y="618" type="line"/>
+    </contour>
+    <contour>
+      <point x="739" y="454" type="line"/>
+      <point x="857" y="562" type="line"/>
+      <point x="918" y="562" type="line"/>
+      <point x="884" y="454" type="line"/>
+    </contour>
+    <contour>
+      <point x="595" y="732" type="line"/>
+      <point x="595" y="398" type="line"/>
+      <point x="663" y="398" type="line"/>
+      <point x="663" y="783" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

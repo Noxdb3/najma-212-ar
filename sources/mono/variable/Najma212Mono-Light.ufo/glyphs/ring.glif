@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ring" format="2">
+  <advance width="680"/>
+  <unicode hex="02DA"/>
+  <outline>
+    <contour>
+      <point x="340" y="782" type="line"/>
+      <point x="471" y="873" type="line"/>
+      <point x="421" y="1018" type="line"/>
+      <point x="259" y="1018" type="line"/>
+      <point x="209" y="873" type="line"/>
+    </contour>
+    <contour>
+      <point x="420" y="880" type="line"/>
+      <point x="340" y="829" type="line"/>
+      <point x="260" y="880" type="line"/>
+      <point x="292" y="965" type="line"/>
+      <point x="388" y="965" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

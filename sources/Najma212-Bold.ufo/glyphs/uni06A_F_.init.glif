@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06AF.init" format="2">
+  <advance width="1352"/>
+  <anchor x="556" y="1379" name="top"/>
+  <anchor x="621" y="-60" name="bottom"/>
+  <outline>
+    <component base="uni0643.init"/>
+    <component base="part.gafbar"/>
+  </outline>
+</glyph>

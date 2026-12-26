@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06A0.fina" format="2">
+  <advance width="1038"/>
+  <anchor x="548" y="1336" name="top"/>
+  <anchor x="614" y="-749" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="448" y="0" type="line"/>
+      <point x="748" y="0" type="line"/>
+      <point x="998" y="760" type="line"/>
+      <point x="138" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="792" y="610" type="line"/>
+      <point x="640" y="150" type="line"/>
+      <point x="549" y="150" type="line"/>
+      <point x="361" y="610" type="line"/>
+    </contour>
+    <contour>
+      <point x="498" y="0" type="line"/>
+      <point x="1048" y="0" type="line"/>
+      <point x="1048" y="150" type="line"/>
+      <point x="498" y="150" type="line"/>
+    </contour>
+    <contour>
+      <point x="553" y="150" type="line"/>
+      <point x="75" y="-215" type="line"/>
+      <point x="695" y="-689" type="line"/>
+      <point x="742" y="-537" type="line"/>
+      <point x="322" y="-215" type="line"/>
+      <point x="604" y="0" type="line"/>
+      <point x="1048" y="0" type="line"/>
+      <point x="1048" y="150" type="line"/>
+    </contour>
+    <contour>
+      <point x="314" y="956" type="line"/>
+      <point x="415" y="880" type="line"/>
+      <point x="514" y="956" type="line"/>
+      <point x="476" y="1080" type="line"/>
+      <point x="352" y="1080" type="line"/>
+    </contour>
+    <contour>
+      <point x="582" y="956" type="line"/>
+      <point x="683" y="880" type="line"/>
+      <point x="783" y="956" type="line"/>
+      <point x="745" y="1080" type="line"/>
+      <point x="620" y="1080" type="line"/>
+    </contour>
+    <contour>
+      <point x="448" y="1153" type="line"/>
+      <point x="549" y="1076" type="line"/>
+      <point x="649" y="1153" type="line"/>
+      <point x="610" y="1276" type="line"/>
+      <point x="486" y="1276" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron" format="2">
+  <advance width="680"/>
+  <unicode hex="013E"/>
+  <outline>
+    <contour>
+      <point x="273" y="-17" type="line"/>
+      <point x="390" y="53" type="line"/>
+      <point x="390" y="1102" type="line"/>
+      <point x="273" y="1031" type="line"/>
+    </contour>
+    <contour>
+      <point x="464" y="823" type="line"/>
+      <point x="532" y="904" type="line"/>
+      <point x="570" y="1092" type="line"/>
+      <point x="468" y="1092" type="line"/>
+    </contour>
+    <contour>
+      <point x="606" y="-39" type="line"/>
+      <point x="631" y="58" type="line"/>
+      <point x="74" y="58" type="line"/>
+      <point x="49" y="-39" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="898" type="line"/>
+      <point x="354" y="994" type="line"/>
+      <point x="85" y="994" type="line"/>
+      <point x="59" y="898" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

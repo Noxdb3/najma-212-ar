@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yen" format="2">
+  <advance width="1077"/>
+  <unicode hex="00A5"/>
+  <outline>
+    <contour>
+      <point x="55" y="1000" type="line"/>
+      <point x="451" y="444" type="line"/>
+      <point x="451" y="0" type="line"/>
+      <point x="626" y="88" type="line"/>
+      <point x="626" y="444" type="line"/>
+      <point x="1022" y="1000" type="line"/>
+      <point x="804" y="1000" type="line"/>
+      <point x="538" y="625" type="line"/>
+      <point x="273" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="878" y="424" type="line"/>
+      <point x="198" y="424" type="line"/>
+      <point x="198" y="336" type="line"/>
+      <point x="878" y="336" type="line"/>
+    </contour>
+    <contour>
+      <point x="878" y="234" type="line"/>
+      <point x="198" y="234" type="line"/>
+      <point x="198" y="146" type="line"/>
+      <point x="878" y="146" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

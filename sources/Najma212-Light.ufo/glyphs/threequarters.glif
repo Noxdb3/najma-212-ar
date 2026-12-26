@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="threequarters" format="2">
+  <advance width="1184"/>
+  <unicode hex="00BE"/>
+  <outline>
+    <contour>
+      <point x="101" y="932" type="line"/>
+      <point x="287" y="932" type="line"/>
+      <point x="135" y="807" type="line"/>
+      <point x="135" y="748" type="line"/>
+      <point x="320" y="748" type="line"/>
+      <point x="343" y="677" type="line"/>
+      <point x="259" y="611" type="line"/>
+      <point x="101" y="611" type="line"/>
+      <point x="55" y="547" type="line"/>
+      <point x="280" y="547" type="line"/>
+      <point x="415" y="652" type="line"/>
+      <point x="370" y="804" type="line"/>
+      <point x="232" y="804" type="line"/>
+      <point x="397" y="936" type="line"/>
+      <point x="416" y="998" type="line"/>
+      <point x="55" y="998" type="line"/>
+    </contour>
+    <contour>
+      <point x="940" y="998" type="line"/>
+      <point x="848" y="998" type="line"/>
+      <point x="241" y="-16" type="line"/>
+      <point x="332" y="-16" type="line"/>
+    </contour>
+    <contour>
+      <point x="980" y="111" type="line"/>
+      <point x="980" y="-21" type="line"/>
+      <point x="1044" y="28" type="line"/>
+      <point x="1044" y="111" type="line"/>
+      <point x="1108" y="111" type="line"/>
+      <point x="1129" y="171" type="line"/>
+      <point x="1044" y="171" type="line"/>
+      <point x="1044" y="322" type="line"/>
+      <point x="980" y="273" type="line"/>
+      <point x="980" y="171" type="line"/>
+      <point x="788" y="171" type="line"/>
+      <point x="960" y="440" type="line"/>
+      <point x="888" y="440" type="line"/>
+      <point x="731" y="194" type="line"/>
+      <point x="731" y="111" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="thorn" format="2">
+  <advance width="680"/>
+  <unicode hex="00FE"/>
+  <outline>
+    <contour>
+      <point x="59" y="1055" type="line"/>
+      <point x="59" y="-348" type="line"/>
+      <point x="141" y="-295" type="line"/>
+      <point x="140" y="214" type="line"/>
+      <point x="348" y="3" type="line"/>
+      <point x="622" y="290" type="line"/>
+      <point x="518" y="715" type="line"/>
+      <point x="141" y="715" type="line"/>
+      <point x="141" y="1108" type="line"/>
+    </contour>
+    <contour>
+      <point x="454" y="651" type="line"/>
+      <point x="549" y="311" type="line"/>
+      <point x="349" y="113" type="line"/>
+      <point x="141" y="312" type="line"/>
+      <point x="141" y="651" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

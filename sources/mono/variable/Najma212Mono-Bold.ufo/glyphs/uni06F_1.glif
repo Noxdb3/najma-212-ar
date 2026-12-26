@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06F1" format="2">
+  <advance width="444"/>
+  <unicode hex="06F1"/>
+  <outline>
+    <contour>
+      <point x="203" y="0" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="227" y="995" type="line"/>
+      <point x="90" y="891" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

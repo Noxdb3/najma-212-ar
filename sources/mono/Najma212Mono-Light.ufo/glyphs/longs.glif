@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="680"/>
+  <unicode hex="017F"/>
+  <outline>
+    <contour>
+      <point x="313" y="1016" type="line"/>
+      <point x="189" y="895" type="line"/>
+      <point x="189" y="0" type="line"/>
+      <point x="263" y="43" type="line"/>
+      <point x="263" y="880" type="line"/>
+      <point x="329" y="942" type="line"/>
+      <point x="448" y="942" type="line"/>
+      <point x="491" y="1016" type="line"/>
+    </contour>
+  </outline>
+</glyph>

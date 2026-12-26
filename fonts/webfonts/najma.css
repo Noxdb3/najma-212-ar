@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "Najma 212";
+  src: url("./Najma212%5Bwght%5D.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+.najma {
+  font-family: "Najma 212", sans-serif;
+  font-weight: 400;
+  font-kerning: normal;
+  font-synthesis: none;
+  line-height: 1.24;
+}
+/* Use the signature class on a single word, MOROCCO. */
+.najma.signature {
+  font-variant-ligatures: discretionary-ligatures;
+  letter-spacing: normal;
+}
+/* The long R, M and W of version 1.0. */
+.najma.long { font-feature-settings: "ss02" 1; }
+.najma.figures { font-variant-numeric: tabular-nums slashed-zero; }

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft" format="2">
+  <advance width="448"/>
+  <unicode hex="0028"/>
+  <outline>
+    <contour>
+      <point x="55" y="470" type="line"/>
+      <point x="268" y="-106" type="line"/>
+      <point x="393" y="-106" type="line"/>
+      <point x="181" y="470" type="line"/>
+      <point x="393" y="1046" type="line"/>
+      <point x="268" y="1046" type="line"/>
+    </contour>
+  </outline>
+</glyph>

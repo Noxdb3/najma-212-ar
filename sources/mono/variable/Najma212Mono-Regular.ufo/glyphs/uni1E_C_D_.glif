@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECD" format="2">
+  <advance width="680"/>
+  <unicode hex="1ECD"/>
+  <anchor x="340" y="790" name="top"/>
+  <anchor x="340" y="-255" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="49" y="280" type="line"/>
+      <point x="340" y="-11" type="line"/>
+      <point x="631" y="280" type="line"/>
+      <point x="527" y="720" type="line"/>
+      <point x="153" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="443" y="625" type="line"/>
+      <point x="518" y="308" type="line"/>
+      <point x="340" y="130" type="line"/>
+      <point x="162" y="308" type="line"/>
+      <point x="237" y="625" type="line"/>
+    </contour>
+    <contour>
+      <point x="282" y="-136" type="line"/>
+      <point x="340" y="-196" type="line"/>
+      <point x="397" y="-136" type="line"/>
+      <point x="382" y="-70" type="line"/>
+      <point x="297" y="-70" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>
