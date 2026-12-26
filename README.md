@@ -27,7 +27,7 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 ## Weights
 
-<img width="10240" height="6400" alt="najma-1 1-02-weights" src="02-weights.png" />
+<img width="10240" height="6400" alt="najma-1 1-02-weights" src="docs/02-weights.png" />
 
 
 <img width="2560" height="1600" alt="06-arabic-weights" src="docs/06-arabic-weights.png" />
