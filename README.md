@@ -1,7 +1,7 @@
 
 # Najma 212
 
-<img width="2560" height="1280" alt="01-banner" src="docs/01-banner.png" />
+<img width="10240" height="5120" alt="najma-1 1-01-banner" src="docs/01-banner.png" />
 
 <img width="2560" height="1280" alt="05-arabic-banner" src="docs/05-arabic-banner.png" />
 
@@ -27,7 +27,8 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights" src="docs/02-weights.png" />
+<img width="10240" height="6400" alt="najma-1 1-02-weights" src="02-weights.png" />
+
 
 <img width="2560" height="1600" alt="06-arabic-weights" src="docs/06-arabic-weights.png" />
 
@@ -36,7 +37,7 @@ Updating will change how existing designs look, because letter shapes, weights a
 
 ### Latin
 
-<img width="2560" height="1600" alt="03-latin" src="docs/03-latin.png" />
+<img width="10240" height="6400" alt="najma-1 1-03-alphabet" src="docs/03-latin.png" />
 
 
 ### Arabic
