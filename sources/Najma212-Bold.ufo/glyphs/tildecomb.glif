@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <outline>
+    <contour>
+      <point x="-259" y="1125" type="line"/>
+      <point x="-259" y="987" type="line"/>
+      <point x="-109" y="1050" type="line"/>
+      <point x="101" y="991" type="line"/>
+      <point x="259" y="1074" type="line"/>
+      <point x="259" y="1213" type="line"/>
+      <point x="119" y="1149" type="line"/>
+      <point x="-91" y="1209" type="line"/>
+    </contour>
+  </outline>
+</glyph>

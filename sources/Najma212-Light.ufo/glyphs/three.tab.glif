@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="three.tab" format="2">
+  <advance width="1020"/>
+  <outline>
+    <contour>
+      <point x="86" y="1000" type="line"/>
+      <point x="188" y="858" type="line"/>
+      <point x="643" y="858" type="line"/>
+      <point x="272" y="574" type="line"/>
+      <point x="272" y="450" type="line"/>
+      <point x="713" y="450" type="line"/>
+      <point x="772" y="287" type="line"/>
+      <point x="566" y="137" type="line"/>
+      <point x="188" y="137" type="line"/>
+      <point x="86" y="0" type="line"/>
+      <point x="612" y="0" type="line"/>
+      <point x="933" y="235" type="line"/>
+      <point x="826" y="567" type="line"/>
+      <point x="487" y="567" type="line"/>
+      <point x="890" y="866" type="line"/>
+      <point x="934" y="1000" type="line"/>
+    </contour>
+  </outline>
+</glyph>

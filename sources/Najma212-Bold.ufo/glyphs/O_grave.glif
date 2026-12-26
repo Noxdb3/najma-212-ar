@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ograve" format="2">
+  <advance width="1080"/>
+  <unicode hex="00D2"/>
+  <outline>
+    <contour>
+      <point x="231" y="1000" type="line"/>
+      <point x="40" y="382" type="line"/>
+      <point x="540" y="0" type="line"/>
+      <point x="1040" y="382" type="line"/>
+      <point x="849" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="739" type="line"/>
+      <point x="670" y="739" type="line"/>
+      <point x="750" y="479" type="line"/>
+      <point x="540" y="318" type="line"/>
+      <point x="330" y="479" type="line"/>
+    </contour>
+    <contour>
+      <point x="795" y="1070" type="line"/>
+      <point x="630" y="1257" type="line"/>
+      <point x="365" y="1255" type="line"/>
+      <point x="613" y="1070" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0679" format="2">
+  <advance width="1506"/>
+  <unicode hex="0679"/>
+  <outline>
+    <contour>
+      <point x="1325" y="516" type="line"/>
+      <point x="1325" y="305" type="line"/>
+      <point x="1130" y="116" type="line"/>
+      <point x="376" y="116" type="line"/>
+      <point x="181" y="305" type="line"/>
+      <point x="181" y="604" type="line"/>
+      <point x="65" y="516" type="line"/>
+      <point x="65" y="255" type="line"/>
+      <point x="330" y="0" type="line"/>
+      <point x="1176" y="0" type="line"/>
+      <point x="1441" y="255" type="line"/>
+      <point x="1441" y="604" type="line"/>
+    </contour>
+    <contour>
+      <point x="563" y="412" type="line"/>
+      <point x="893" y="412" type="line"/>
+      <point x="963" y="632" type="line"/>
+      <point x="803" y="632" type="line"/>
+    </contour>
+    <contour>
+      <point x="681" y="458" type="line"/>
+      <point x="821" y="586" type="line"/>
+      <point x="900" y="586" type="line"/>
+      <point x="859" y="458" type="line"/>
+    </contour>
+    <contour>
+      <point x="563" y="752" type="line"/>
+      <point x="563" y="412" type="line"/>
+      <point x="617" y="412" type="line"/>
+      <point x="617" y="793" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

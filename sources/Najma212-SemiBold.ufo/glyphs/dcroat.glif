@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="960"/>
+  <unicode hex="0111"/>
+  <outline>
+    <contour>
+      <point x="795" y="160" type="line"/>
+      <point x="795" y="1010" type="line"/>
+      <point x="615" y="1100" type="line"/>
+      <point x="615" y="720" type="line"/>
+      <point x="195" y="720" type="line"/>
+      <point x="55" y="280" type="line"/>
+      <point x="425" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="325" y="560" type="line"/>
+      <point x="615" y="560" type="line"/>
+      <point x="615" y="260" type="line"/>
+      <point x="445" y="190" type="line"/>
+      <point x="245" y="340" type="line"/>
+    </contour>
+    <contour>
+      <point x="905" y="920" type="line"/>
+      <point x="485" y="920" type="line"/>
+      <point x="485" y="825" type="line"/>
+      <point x="905" y="825" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

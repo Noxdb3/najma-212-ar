@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06AD.fina" format="2">
+  <advance width="1443"/>
+  <outline>
+    <contour>
+      <point x="1125" y="912" type="line"/>
+      <point x="1125" y="116" type="line"/>
+      <point x="376" y="116" type="line"/>
+      <point x="181" y="305" type="line"/>
+      <point x="181" y="604" type="line"/>
+      <point x="65" y="516" type="line"/>
+      <point x="65" y="255" type="line"/>
+      <point x="330" y="0" type="line"/>
+      <point x="1241" y="0" type="line"/>
+      <point x="1241" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="1123" y="116" type="line"/>
+      <point x="1123" y="0" type="line"/>
+      <point x="1453" y="0" type="line"/>
+      <point x="1453" y="116" type="line"/>
+    </contour>
+    <contour>
+      <point x="748" y="780" type="line"/>
+      <point x="612" y="780" type="line"/>
+      <point x="568" y="635" type="line"/>
+      <point x="678" y="553" type="line"/>
+      <point x="556" y="461" type="line"/>
+      <point x="525" y="362" type="line"/>
+      <point x="779" y="553" type="line"/>
+      <point x="638" y="658" type="line"/>
+      <point x="657" y="720" type="line"/>
+      <point x="748" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="410" y="1128" type="line"/>
+      <point x="376" y="1019" type="line"/>
+      <point x="464" y="952" type="line"/>
+      <point x="552" y="1019" type="line"/>
+      <point x="518" y="1128" type="line"/>
+    </contour>
+    <contour>
+      <point x="648" y="1128" type="line"/>
+      <point x="614" y="1019" type="line"/>
+      <point x="702" y="952" type="line"/>
+      <point x="790" y="1019" type="line"/>
+      <point x="756" y="1128" type="line"/>
+    </contour>
+    <contour>
+      <point x="529" y="1299" type="line"/>
+      <point x="496" y="1191" type="line"/>
+      <point x="583" y="1124" type="line"/>
+      <point x="670" y="1191" type="line"/>
+      <point x="637" y="1299" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

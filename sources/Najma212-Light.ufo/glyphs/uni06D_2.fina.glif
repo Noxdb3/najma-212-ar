@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06D2.fina" format="2">
+  <advance width="1148"/>
+  <outline>
+    <contour>
+      <point x="1158" y="116" type="line"/>
+      <point x="626" y="116" type="line"/>
+      <point x="65" y="-380" type="line"/>
+      <point x="1130" y="-380" type="line"/>
+      <point x="1166" y="-264" type="line"/>
+      <point x="371" y="-264" type="line"/>
+      <point x="670" y="0" type="line"/>
+      <point x="1158" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

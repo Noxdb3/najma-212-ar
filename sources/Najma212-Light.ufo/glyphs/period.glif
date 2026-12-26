@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="348"/>
+  <unicode hex="002E"/>
+  <outline>
+    <contour>
+      <point x="116" y="191" type="line"/>
+      <point x="80" y="79" type="line"/>
+      <point x="174" y="9" type="line"/>
+      <point x="268" y="79" type="line"/>
+      <point x="232" y="191" type="line"/>
+    </contour>
+  </outline>
+</glyph>

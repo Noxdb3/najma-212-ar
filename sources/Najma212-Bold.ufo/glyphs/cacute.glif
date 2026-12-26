@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cacute" format="2">
+  <advance width="689"/>
+  <unicode hex="0107"/>
+  <outline>
+    <contour>
+      <point x="181" y="720" type="line"/>
+      <point x="40" y="275" type="line"/>
+      <point x="409" y="0" type="line"/>
+      <point x="633" y="167" type="line"/>
+      <point x="633" y="415" type="line"/>
+      <point x="409" y="247" type="line"/>
+      <point x="270" y="350" type="line"/>
+      <point x="323" y="518" type="line"/>
+      <point x="507" y="518" type="line"/>
+      <point x="649" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="129" y="790" type="line"/>
+      <point x="312" y="790" type="line"/>
+      <point x="560" y="975" type="line"/>
+      <point x="295" y="977" type="line"/>
+    </contour>
+  </outline>
+</glyph>

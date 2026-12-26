@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni06BA.init" format="2">
+  <advance width="646"/>
+  <outline>
+    <contour>
+      <point x="294" y="464" type="line"/>
+      <point x="294" y="252" type="line"/>
+      <point x="-10" y="252" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="546" y="0" type="line"/>
+      <point x="546" y="656" type="line"/>
+    </contour>
+  </outline>
+</glyph>

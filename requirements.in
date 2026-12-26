@@ -1,0 +1,7 @@
+# Everything needed to draw the sources and build the fonts
+fonttools
+brotli
+shapely==2.2.0
+numpy==2.5.5
+ufoLib2
+gftools

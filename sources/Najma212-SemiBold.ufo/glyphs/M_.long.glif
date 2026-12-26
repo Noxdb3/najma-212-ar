@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="M.long" format="2">
+  <advance width="1698"/>
+  <outline>
+    <contour>
+      <point x="40" y="-210" type="line"/>
+      <point x="317" y="2" type="line"/>
+      <point x="520" y="659" type="line"/>
+      <point x="849" y="408" type="line"/>
+      <point x="1178" y="659" type="line"/>
+      <point x="1381" y="2" type="line"/>
+      <point x="1658" y="-210" type="line"/>
+      <point x="1284" y="1000" type="line"/>
+      <point x="849" y="668" type="line"/>
+      <point x="414" y="1000" type="line"/>
+    </contour>
+  </outline>
+</glyph>

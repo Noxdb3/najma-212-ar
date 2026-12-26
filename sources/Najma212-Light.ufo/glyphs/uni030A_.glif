@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030A" format="2">
+  <unicode hex="030A"/>
+  <outline>
+    <contour>
+      <point x="-131" y="1073" type="line"/>
+      <point x="0" y="982" type="line"/>
+      <point x="131" y="1073" type="line"/>
+      <point x="81" y="1218" type="line"/>
+      <point x="-81" y="1218" type="line"/>
+    </contour>
+    <contour>
+      <point x="48" y="1165" type="line"/>
+      <point x="80" y="1080" type="line"/>
+      <point x="0" y="1029" type="line"/>
+      <point x="-80" y="1080" type="line"/>
+      <point x="-48" y="1165" type="line"/>
+    </contour>
+  </outline>
+</glyph>

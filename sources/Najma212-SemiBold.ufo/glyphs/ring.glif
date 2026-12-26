@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ring" format="2">
+  <advance width="410"/>
+  <unicode hex="02DA"/>
+  <outline>
+    <contour>
+      <point x="55" y="868" type="line"/>
+      <point x="205" y="765" type="line"/>
+      <point x="355" y="868" type="line"/>
+      <point x="298" y="1035" type="line"/>
+      <point x="112" y="1035" type="line"/>
+    </contour>
+    <contour>
+      <point x="242" y="950" type="line"/>
+      <point x="265" y="888" type="line"/>
+      <point x="205" y="850" type="line"/>
+      <point x="145" y="888" type="line"/>
+      <point x="168" y="950" type="line"/>
+    </contour>
+  </outline>
+</glyph>

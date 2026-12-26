@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef" format="2">
+  <advance width="1205"/>
+  <anchor x="602" y="0" name="caret_1"/>
+  <outline>
+    <contour>
+      <point x="90" y="859" type="line"/>
+      <point x="356" y="0" type="line"/>
+      <point x="1115" y="0" type="line"/>
+      <point x="1115" y="1000" type="line"/>
+      <point x="915" y="848" type="line"/>
+      <point x="915" y="200" type="line"/>
+      <point x="503" y="200" type="line"/>
+      <point x="259" y="988" type="line"/>
+    </contour>
+  </outline>
+</glyph>

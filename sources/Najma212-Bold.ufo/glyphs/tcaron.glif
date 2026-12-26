@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcaron" format="2">
+  <advance width="693"/>
+  <unicode hex="0165"/>
+  <outline>
+    <contour>
+      <point x="55" y="720" type="line"/>
+      <point x="55" y="528" type="line"/>
+      <point x="184" y="528" type="line"/>
+      <point x="184" y="178" type="line"/>
+      <point x="416" y="0" type="line"/>
+      <point x="496" y="0" type="line"/>
+      <point x="633" y="197" type="line"/>
+      <point x="475" y="197" type="line"/>
+      <point x="386" y="272" type="line"/>
+      <point x="386" y="528" type="line"/>
+      <point x="496" y="528" type="line"/>
+      <point x="634" y="720" type="line"/>
+      <point x="386" y="720" type="line"/>
+      <point x="386" y="1000" type="line"/>
+      <point x="184" y="899" type="line"/>
+      <point x="184" y="720" type="line"/>
+    </contour>
+    <contour>
+      <point x="469" y="1105" type="line"/>
+      <point x="461" y="835" type="line"/>
+      <point x="578" y="921" type="line"/>
+      <point x="638" y="1105" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="MOROCCO.logo" format="2">
+  <advance width="7545"/>
+  <anchor x="1545" y="0" name="caret_1"/>
+  <anchor x="2545" y="0" name="caret_2"/>
+  <anchor x="3545" y="0" name="caret_3"/>
+  <anchor x="4545" y="0" name="caret_4"/>
+  <anchor x="5545" y="0" name="caret_5"/>
+  <anchor x="6545" y="0" name="caret_6"/>
+  <outline>
+    <contour>
+      <point x="55" y="-210" type="line"/>
+      <point x="332" y="2" type="line"/>
+      <point x="535" y="659" type="line"/>
+      <point x="864" y="408" type="line"/>
+      <point x="1193" y="659" type="line"/>
+      <point x="1396" y="2" type="line"/>
+      <point x="1673" y="-210" type="line"/>
+      <point x="1299" y="1000" type="line"/>
+      <point x="864" y="668" type="line"/>
+      <point x="429" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="1681" y="1000" type="line"/>
+      <point x="1490" y="382" type="line"/>
+      <point x="1990" y="0" type="line"/>
+      <point x="2490" y="382" type="line"/>
+      <point x="2299" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="1827" y="787" type="line"/>
+      <point x="2153" y="787" type="line"/>
+      <point x="2254" y="461" type="line"/>
+      <point x="1990" y="260" type="line"/>
+      <point x="1726" y="461" type="line"/>
+    </contour>
+    <contour>
+      <point x="2286" y="-278" type="line"/>
+      <point x="2564" y="-66" type="line"/>
+      <point x="2827" y="787" type="line"/>
+      <point x="3153" y="787" type="line"/>
+      <point x="3254" y="461" type="line"/>
+      <point x="2820" y="130" type="line"/>
+      <point x="3799" y="-618" type="line"/>
+      <point x="3694" y="-278" type="line"/>
+      <point x="3160" y="130" type="line"/>
+      <point x="3490" y="382" type="line"/>
+      <point x="3299" y="1000" type="line"/>
+      <point x="2681" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="3681" y="1000" type="line"/>
+      <point x="3490" y="382" type="line"/>
+      <point x="3990" y="0" type="line"/>
+      <point x="4490" y="382" type="line"/>
+      <point x="4299" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="3827" y="787" type="line"/>
+      <point x="4153" y="787" type="line"/>
+      <point x="4254" y="461" type="line"/>
+      <point x="3990" y="260" type="line"/>
+      <point x="3726" y="461" type="line"/>
+    </contour>
+    <contour>
+      <point x="4681" y="1000" type="line"/>
+      <point x="4490" y="382" type="line"/>
+      <point x="4990" y="0" type="line"/>
+      <point x="5490" y="382" type="line"/>
+      <point x="5254" y="461" type="line"/>
+      <point x="4990" y="260" type="line"/>
+      <point x="4726" y="461" type="line"/>
+      <point x="4827" y="787" type="line"/>
+      <point x="5153" y="787" type="line"/>
+      <point x="5299" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="5681" y="1000" type="line"/>
+      <point x="5490" y="382" type="line"/>
+      <point x="5990" y="0" type="line"/>
+      <point x="6490" y="382" type="line"/>
+      <point x="6254" y="461" type="line"/>
+      <point x="5990" y="260" type="line"/>
+      <point x="5727" y="461" type="line"/>
+      <point x="5827" y="787" type="line"/>
+      <point x="6153" y="787" type="line"/>
+      <point x="6299" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="6681" y="1000" type="line"/>
+      <point x="6490" y="382" type="line"/>
+      <point x="6990" y="0" type="line"/>
+      <point x="7490" y="382" type="line"/>
+      <point x="7299" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="6827" y="787" type="line"/>
+      <point x="7153" y="787" type="line"/>
+      <point x="7254" y="461" type="line"/>
+      <point x="6990" y="260" type="line"/>
+      <point x="6727" y="461" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

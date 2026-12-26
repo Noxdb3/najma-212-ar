@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni063A.medi" format="2">
+  <advance width="940"/>
+  <outline>
+    <contour>
+      <point x="60" y="760" type="line"/>
+      <point x="370" y="0" type="line"/>
+      <point x="670" y="0" type="line"/>
+      <point x="920" y="760" type="line"/>
+    </contour>
+    <contour>
+      <point x="350" y="565" type="line"/>
+      <point x="651" y="565" type="line"/>
+      <point x="529" y="195" type="line"/>
+      <point x="501" y="195" type="line"/>
+    </contour>
+    <contour>
+      <point x="-10" y="252" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="950" y="0" type="line"/>
+      <point x="950" y="252" type="line"/>
+    </contour>
+    <contour>
+      <point x="387" y="1177" type="line"/>
+      <point x="335" y="1010" type="line"/>
+      <point x="470" y="907" type="line"/>
+      <point x="605" y="1010" type="line"/>
+      <point x="553" y="1177" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

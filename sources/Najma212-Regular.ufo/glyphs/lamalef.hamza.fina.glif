@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lamalef.hamza.fina" format="2">
+  <advance width="1295"/>
+  <anchor x="648" y="0" name="caret_1"/>
+  <outline>
+    <contour>
+      <point x="129" y="730" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="1305" y="0" type="line"/>
+      <point x="1305" y="156" type="line"/>
+      <point x="470" y="156" type="line"/>
+      <point x="261" y="830" type="line"/>
+    </contour>
+    <contour>
+      <point x="957" y="881" type="line"/>
+      <point x="957" y="40" type="line"/>
+      <point x="1113" y="40" type="line"/>
+      <point x="1113" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="285" y="1346" type="line"/>
+      <point x="139" y="1346" type="line"/>
+      <point x="89" y="1186" type="line"/>
+      <point x="205" y="1100" type="line"/>
+      <point x="83" y="1008" type="line"/>
+      <point x="47" y="892" type="line"/>
+      <point x="325" y="1100" type="line"/>
+      <point x="173" y="1214" type="line"/>
+      <point x="192" y="1274" type="line"/>
+      <point x="285" y="1274" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

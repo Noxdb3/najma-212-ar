@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni062E.init" format="2">
+  <advance width="1589"/>
+  <outline>
+    <contour>
+      <point x="48" y="534" type="line"/>
+      <point x="377" y="534" type="line"/>
+      <point x="745" y="252" type="line"/>
+      <point x="-10" y="252" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="1489" y="0" type="line"/>
+      <point x="463" y="786" type="line"/>
+      <point x="192" y="786" type="line"/>
+    </contour>
+    <contour>
+      <point x="397" y="1160" type="line"/>
+      <point x="345" y="993" type="line"/>
+      <point x="480" y="890" type="line"/>
+      <point x="615" y="993" type="line"/>
+      <point x="563" y="1160" type="line"/>
+    </contour>
+  </outline>
+</glyph>

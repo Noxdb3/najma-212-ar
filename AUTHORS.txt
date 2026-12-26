@@ -1,0 +1,6 @@
+# This is the official list of project authors for copyright purposes.
+# This file is distinct from the CONTRIBUTORS.txt file.
+# See the latter for an explanation.
+
+Salah Eddine Lachkar (https://github.com/artpumpkin)
+Fahim Islam, original MOROCCO lettering: M, O, R and C (https://www.instagram.com/fah1m_visuals/)

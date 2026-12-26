@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iogonek" format="2">
+  <advance width="426"/>
+  <unicode hex="012E"/>
+  <outline>
+    <contour>
+      <point x="146" y="895" type="line"/>
+      <point x="146" y="0" type="line"/>
+      <point x="356" y="105" type="line"/>
+      <point x="356" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="160" y="120" type="line"/>
+      <point x="20" y="20" type="line"/>
+      <point x="100" y="-150" type="line"/>
+      <point x="340" y="-150" type="line"/>
+      <point x="340" y="-50" type="line"/>
+      <point x="190" y="-50" type="line"/>
+      <point x="160" y="0" type="line"/>
+      <point x="300" y="120" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

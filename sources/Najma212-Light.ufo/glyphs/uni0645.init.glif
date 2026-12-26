@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0645.init" format="2">
+  <advance width="975"/>
+  <outline>
+    <contour>
+      <point x="311" y="515" type="line"/>
+      <point x="170" y="58" type="line"/>
+      <point x="540" y="-225" type="line"/>
+      <point x="910" y="58" type="line"/>
+      <point x="769" y="515" type="line"/>
+    </contour>
+    <contour>
+      <point x="388" y="411" type="line"/>
+      <point x="692" y="411" type="line"/>
+      <point x="789" y="97" type="line"/>
+      <point x="540" y="-93" type="line"/>
+      <point x="291" y="97" type="line"/>
+    </contour>
+    <contour>
+      <point x="-10" y="116" type="line"/>
+      <point x="-10" y="0" type="line"/>
+      <point x="248" y="0" type="line"/>
+      <point x="248" y="116" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

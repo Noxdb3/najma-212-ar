@@ -1,9 +1,9 @@
 
 # Najma 212
 
-<img width="2560" height="1280" alt="01-banner" src="docs/01-banner.png" />
+<img width="2560" height="1280" alt="01-banner" src="documentation/01-banner.png" />
 
-<img width="2560" height="1280" alt="05-arabic-banner" src="docs/05-arabic-banner.png" />
+<img width="2560" height="1280" alt="05-arabic-banner" src="documentation/05-arabic-banner.png" />
 
 
 **One star. Four letters. A whole typeface.**
@@ -14,6 +14,21 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## New in version 1.2
+
+- Five letters for Malay in Arabic script (Jawi): ڠ ݢ ۏ ڽ ٴ
+- Letters for Hausa, Fulah, Yoruba, Bambara, Dyula and Akan (Twi and Fanti): Ɓɓ Ɗɗ Ƙƙ Ƴƴ Ɲɲ Ɔɔ Ǹǹ ʼ and the mark ◌̩
+- Accents now stack correctly on letters that already carry one, such as ẹ́ and ą̃.
+- Released under the SIL Open Font License, with editable UFO sources.
+- Vietnamese: every letter, including ơ ư ả ế ộ ữ.
+- Urdu: ٹ ڈ ڑ ں ھ ہ ۂ ۃ ے ۓ and the full stop ۔
+- Persian and Urdu digits: ۰۱۲۳۴۵۶۷۸۹
+- Naira, cedi and dong signs: ₦ ₵ ₫
+- The Arabic letter ى now joins to a letter after it.
+- 816 characters. The letters, widths and line height from version 1.1 have not changed, so existing layouts stay the same.
+
+**Updating from version 1.1:** remove the old fonts first. The variable font used to appear in menus as "Najma 212 Variable" and is now "Najma 212", so choose it again in documents that used the old name. Font files moved from `release/` to `fonts/`. Links to the old files still work with the `v1.1` tag in place of `main`.
+
 ## New in version 1.1
 
 - Arabic: all letter forms, tachkil (vowel marks), numbers and punctuation, plus پ چ ژ ڤ ڨ ڭ گ.
@@ -21,48 +36,46 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 - A lighter Regular for everyday text, and a new SemiBold at about the weight of the old Regular.
 - Every letter redrawn to sit on the same lines.
 - 34 new symbols, including ₿ ₹ № √ ∑ π ↔ ✓ ♥ and ۞.
-- 682 characters. Nothing from version 1.0 was removed.
 
-Updating will change how existing designs look, because letter shapes, weights and spacing are different.
+Updating from version 1.0 will change how existing designs look, because letter shapes, weights and spacing are different.
 
 ## Weights
 
-<img width="2560" height="1600" alt="02-weights" src="docs/02-weights.png" />
+<img width="2560" height="1600" alt="02-weights" src="documentation/02-weights.png" />
 
-<img width="2560" height="1600" alt="06-arabic-weights" src="docs/06-arabic-weights.png" />
+<img width="2560" height="1600" alt="06-arabic-weights" src="documentation/06-arabic-weights.png" />
 
 
 ## Characters
 
 ### Latin
 
-<img width="2560" height="1600" alt="03-latin" src="docs/03-latin.png" />
+<img width="2560" height="1600" alt="03-latin" src="documentation/03-latin.png" />
 
 
 ### Arabic
 
-<img width="2560" height="1600" alt="07-arabic-alphabet" src="docs/07-arabic-alphabet.png" />
+<img width="2560" height="1600" alt="07-arabic-alphabet" src="documentation/07-arabic-alphabet.png" />
 
 
-<img width="2560" height="1600" alt="08-arabic-harakat" src="docs/08-arabic-harakat.png" />
+<img width="2560" height="1600" alt="08-arabic-harakat" src="documentation/08-arabic-harakat.png" />
 
 
 
 ### Tifinagh
 
-<img width="2560" height="1600" alt="04-tifinagh" src="docs/04-tifinagh.png" />
+<img width="2560" height="1600" alt="04-tifinagh" src="documentation/04-tifinagh.png" />
 
 ## Install
 
-[Download the variable TTF](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/release/Najma212-Variable.ttf) and open it in your system font manager. Choose **Najma 212 Variable** in your application. The [release directory](release/) also includes static Light, Regular, SemiBold and Bold fonts.
+[Download the variable font](https://github.com/artpumpkin/najma-212/raw/refs/heads/main/fonts/variable/Najma212%5Bwght%5D.ttf) and open it in your system font manager, then choose **Najma 212**. Static Light, Regular, Medium, SemiBold and Bold fonts are in [fonts/ttf](fonts/ttf). Install either the variable font or the static ones, not both.
 
-## Web specimen
+## Use on the web
 
-Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212-Variable.woff2). Load the stylesheet and apply the `najma` class. The `signature` class activates the joined MOROCCO lettering.
+Keep [najma.css](fonts/webfonts/najma.css) beside the variable WOFF2 in [fonts/webfonts](fonts/webfonts), load the stylesheet and apply the `najma` class. The `signature` class activates the joined MOROCCO lettering, and `long` gives the long R, M and W.
 
-### Najma 212:
 ```html
-<link rel="stylesheet" href="release/najma.css">
+<link rel="stylesheet" href="fonts/webfonts/najma.css">
 <h1 class="najma signature">MOROCCO</h1>
 <p class="najma" lang="zgh">ⵜⴰⵎⴰⵣⵉⵖⵜ</p>
 <p class="najma" lang="ar" dir="rtl">مرحبا بكم</p>
@@ -70,10 +83,25 @@ Keep [najma.css](release/najma.css) beside [the variable WOFF2](release/Najma212
 
 ## Build from source
 
-Use Python 3.13 in a virtual environment. Run `python -m pip install -r requirements.txt` followed by `python build.py` in this directory. The build writes the variable and static fonts to `release/`, the masters to `masters/` and generates the designspace at the repository root. To check Arabic shaping and mark placement, install the HarfBuzz command-line tools (including `hb-shape`) and run `python testmarks.py`; mark-overlap findings are reported for review.
+With Python 3.13:
 
-## Credits and use
+```sh
+python3 -m venv venv
+. venv/bin/activate
+pip install -r requirements.txt
+./build.sh
+```
 
-Original MOROCCO lettering (M, O, R and C) by [Fahim Islam](https://x.com/Fah1m_1slam). Typeface extension and motion by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
+The letters are drawn in Python, in `sources/drawing/`. The script writes one UFO per weight and a designspace to `sources/`, then [gftools builder](https://github.com/googlefonts/gftools) makes the fonts in `fonts/`. To build only from the UFOs, run `gftools builder sources/config.yaml`.
 
-Najma 212 is **free for personal and commercial use**, including logos, merchandise and web embedding. No credit is required. Please link to this repository instead of sharing the files. See the [Najma 212 Free Use License](LICENSE.txt) for restrictions on resale, redistribution and modification of the fonts.
+To check Arabic vowel marks, install HarfBuzz (`hb-shape`) and run `python sources/testmarks.py`. It lists marks that touch, for review.
+
+## Credits
+
+Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Original MOROCCO lettering (M, O, R and C) by Fahim Islam ([Instagram](https://www.instagram.com/fah1m_visuals/), [TikTok](https://www.tiktok.com/@fah1m_visuals)). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh).
+
+AI tools were used to help build this font.
+
+## License
+
+Najma 212 is free to use, study, change and share under the [SIL Open Font License, Version 1.1](OFL.txt).

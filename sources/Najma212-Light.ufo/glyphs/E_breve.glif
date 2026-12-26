@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ebreve" format="2">
+  <advance width="936"/>
+  <unicode hex="0114"/>
+  <outline>
+    <contour>
+      <point x="70" y="1000" type="line"/>
+      <point x="70" y="0" type="line"/>
+      <point x="881" y="0" type="line"/>
+      <point x="780" y="137" type="line"/>
+      <point x="212" y="137" type="line"/>
+      <point x="212" y="450" type="line"/>
+      <point x="594" y="450" type="line"/>
+      <point x="675" y="561" type="line"/>
+      <point x="212" y="561" type="line"/>
+      <point x="212" y="863" type="line"/>
+      <point x="780" y="863" type="line"/>
+      <point x="881" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="308" y="1209" type="line"/>
+      <point x="390" y="1070" type="line"/>
+      <point x="641" y="1070" type="line"/>
+      <point x="722" y="1209" type="line"/>
+      <point x="628" y="1209" type="line"/>
+      <point x="578" y="1148" type="line"/>
+      <point x="453" y="1148" type="line"/>
+      <point x="403" y="1209" type="line"/>
+    </contour>
+  </outline>
+</glyph>

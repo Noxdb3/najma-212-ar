@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="germandbls" format="2">
+  <advance width="874"/>
+  <unicode hex="00DF"/>
+  <outline>
+    <contour>
+      <point x="55" y="860" type="line"/>
+      <point x="55" y="0" type="line"/>
+      <point x="203" y="74" type="line"/>
+      <point x="203" y="796" type="line"/>
+      <point x="289" y="870" type="line"/>
+      <point x="490" y="870" type="line"/>
+      <point x="531" y="734" type="line"/>
+      <point x="370" y="628" type="line"/>
+      <point x="370" y="511" type="line"/>
+      <point x="619" y="324" type="line"/>
+      <point x="656" y="198" type="line"/>
+      <point x="556" y="122" type="line"/>
+      <point x="338" y="122" type="line"/>
+      <point x="338" y="0" type="line"/>
+      <point x="605" y="0" type="line"/>
+      <point x="819" y="150" type="line"/>
+      <point x="741" y="404" type="line"/>
+      <point x="515" y="575" type="line"/>
+      <point x="693" y="720" type="line"/>
+      <point x="607" y="1000" type="line"/>
+      <point x="230" y="1000" type="line"/>
+    </contour>
+  </outline>
+</glyph>

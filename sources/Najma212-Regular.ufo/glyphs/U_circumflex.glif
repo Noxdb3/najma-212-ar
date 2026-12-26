@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ucircumflex" format="2">
+  <advance width="1020"/>
+  <unicode hex="00DB"/>
+  <outline>
+    <contour>
+      <point x="70" y="915" type="line"/>
+      <point x="70" y="167" type="line"/>
+      <point x="298" y="0" type="line"/>
+      <point x="722" y="0" type="line"/>
+      <point x="950" y="167" type="line"/>
+      <point x="950" y="1000" type="line"/>
+      <point x="780" y="915" type="line"/>
+      <point x="780" y="254" type="line"/>
+      <point x="668" y="170" type="line"/>
+      <point x="352" y="170" type="line"/>
+      <point x="240" y="254" type="line"/>
+      <point x="240" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="289" y="1070" type="line"/>
+      <point x="427" y="1070" type="line"/>
+      <point x="510" y="1143" type="line"/>
+      <point x="593" y="1070" type="line"/>
+      <point x="731" y="1070" type="line"/>
+      <point x="586" y="1224" type="line"/>
+      <point x="434" y="1224" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="six.tab" format="2">
+  <advance width="1020"/>
+  <outline>
+    <contour>
+      <point x="188" y="169" type="line"/>
+      <point x="565" y="0" type="line"/>
+      <point x="941" y="286" type="line"/>
+      <point x="846" y="588" type="line"/>
+      <point x="341" y="588" type="line"/>
+      <point x="754" y="1000" type="line"/>
+      <point x="516" y="1000" type="line"/>
+      <point x="79" y="563" type="line"/>
+    </contour>
+    <contour>
+      <point x="724" y="449" type="line"/>
+      <point x="769" y="331" type="line"/>
+      <point x="541" y="164" type="line"/>
+      <point x="335" y="248" type="line"/>
+      <point x="281" y="449" type="line"/>
+    </contour>
+  </outline>
+</glyph>

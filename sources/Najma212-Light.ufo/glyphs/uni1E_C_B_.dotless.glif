@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ECB.dotless" format="2">
+  <advance width="279"/>
+  <outline>
+    <contour>
+      <point x="80" y="0" type="line"/>
+      <point x="200" y="60" type="line"/>
+      <point x="200" y="720" type="line"/>
+      <point x="80" y="660" type="line"/>
+    </contour>
+    <contour>
+      <point x="105" y="-70" type="line"/>
+      <point x="83" y="-141" type="line"/>
+      <point x="140" y="-185" type="line"/>
+      <point x="196" y="-141" type="line"/>
+      <point x="174" y="-70" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordmasculine" format="2">
+  <advance width="552"/>
+  <unicode hex="00BA"/>
+  <outline>
+    <contour>
+      <point x="140" y="997" type="line"/>
+      <point x="55" y="697" type="line"/>
+      <point x="276" y="512" type="line"/>
+      <point x="497" y="697" type="line"/>
+      <point x="412" y="997" type="line"/>
+    </contour>
+    <contour>
+      <point x="174" y="940" type="line"/>
+      <point x="378" y="940" type="line"/>
+      <point x="440" y="718" type="line"/>
+      <point x="276" y="581" type="line"/>
+      <point x="112" y="718" type="line"/>
+    </contour>
+  </outline>
+</glyph>

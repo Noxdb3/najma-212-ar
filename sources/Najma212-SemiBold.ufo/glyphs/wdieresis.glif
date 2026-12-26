@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wdieresis" format="2">
+  <advance width="1038"/>
+  <unicode hex="1E85"/>
+  <outline>
+    <contour>
+      <point x="218" y="720" type="line"/>
+      <point x="40" y="720" type="line"/>
+      <point x="222" y="0" type="line"/>
+      <point x="519" y="225" type="line"/>
+      <point x="816" y="0" type="line"/>
+      <point x="998" y="720" type="line"/>
+      <point x="820" y="720" type="line"/>
+      <point x="712" y="296" type="line"/>
+      <point x="519" y="443" type="line"/>
+      <point x="326" y="296" type="line"/>
+    </contour>
+    <contour>
+      <point x="309" y="835" type="line"/>
+      <point x="394" y="770" type="line"/>
+      <point x="479" y="835" type="line"/>
+      <point x="447" y="940" type="line"/>
+      <point x="342" y="940" type="line"/>
+    </contour>
+    <contour>
+      <point x="559" y="835" type="line"/>
+      <point x="644" y="770" type="line"/>
+      <point x="729" y="835" type="line"/>
+      <point x="697" y="940" type="line"/>
+      <point x="592" y="940" type="line"/>
+    </contour>
+  </outline>
+</glyph>

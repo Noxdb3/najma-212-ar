@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2078" format="2">
+  <advance width="497"/>
+  <unicode hex="2078"/>
+  <outline>
+    <contour>
+      <point x="161" y="770" type="line"/>
+      <point x="55" y="685" type="line"/>
+      <point x="103" y="521" type="line"/>
+      <point x="394" y="521" type="line"/>
+      <point x="442" y="685" type="line"/>
+      <point x="336" y="770" type="line"/>
+      <point x="428" y="845" type="line"/>
+      <point x="380" y="999" type="line"/>
+      <point x="113" y="999" type="line"/>
+      <point x="65" y="845" type="line"/>
+    </contour>
+    <contour>
+      <point x="343" y="866" type="line"/>
+      <point x="249" y="790" type="line"/>
+      <point x="150" y="866" type="line"/>
+      <point x="169" y="932" type="line"/>
+      <point x="324" y="932" type="line"/>
+    </contour>
+    <contour>
+      <point x="357" y="654" type="line"/>
+      <point x="338" y="588" type="line"/>
+      <point x="159" y="588" type="line"/>
+      <point x="140" y="654" type="line"/>
+      <point x="249" y="740" type="line"/>
+    </contour>
+  </outline>
+</glyph>

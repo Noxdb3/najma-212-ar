@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gcaron" format="2">
+  <advance width="1079"/>
+  <unicode hex="01E6"/>
+  <outline>
+    <contour>
+      <point x="232" y="1000" type="line"/>
+      <point x="40" y="382" type="line"/>
+      <point x="545" y="0" type="line"/>
+      <point x="1039" y="379" type="line"/>
+      <point x="984" y="641" type="line"/>
+      <point x="628" y="641" type="line"/>
+      <point x="479" y="434" type="line"/>
+      <point x="727" y="434" type="line"/>
+      <point x="545" y="305" type="line"/>
+      <point x="322" y="474" type="line"/>
+      <point x="407" y="752" type="line"/>
+      <point x="738" y="752" type="line"/>
+      <point x="915" y="1000" type="line"/>
+    </contour>
+    <contour>
+      <point x="319" y="1257" type="line"/>
+      <point x="495" y="1070" type="line"/>
+      <point x="663" y="1070" type="line"/>
+      <point x="840" y="1257" type="line"/>
+      <point x="656" y="1257" type="line"/>
+      <point x="579" y="1191" type="line"/>
+      <point x="503" y="1257" type="line"/>
+    </contour>
+  </outline>
+</glyph>
