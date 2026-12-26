@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="part.hehgoalhook.hamza" format="2">
+  <outline>
+    <contour>
+      <point x="210" y="-240" type="line"/>
+      <point x="287" y="-240" type="line"/>
+      <point x="194" y="-380" type="line"/>
+      <point x="326" y="-380" type="line"/>
+      <point x="493" y="-130" type="line"/>
+      <point x="210" y="-130" type="line"/>
+    </contour>
+    <contour>
+      <point x="400" y="1066" type="line"/>
+      <point x="246" y="1066" type="line"/>
+      <point x="192" y="893" type="line"/>
+      <point x="303" y="810" type="line"/>
+      <point x="203" y="735" type="line"/>
+      <point x="157" y="585" type="line"/>
+      <point x="457" y="810" type="line"/>
+      <point x="300" y="927" type="line"/>
+      <point x="314" y="974" type="line"/>
+      <point x="400" y="974" type="line"/>
+    </contour>
+  </outline>
+</glyph>

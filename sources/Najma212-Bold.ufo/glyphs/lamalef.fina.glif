@@ -1,6 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lamalef.fina" format="2">
   <advance width="1307"/>
+  <anchor x="1047" y="1033" name="top_1"/>
+  <anchor x="1047" y="-60" name="bottom_1"/>
+  <anchor x="226" y="1045" name="top_2"/>
+  <anchor x="811" y="-60" name="bottom_2"/>
   <anchor x="654" y="0" name="caret_1"/>
   <outline>
     <contour>

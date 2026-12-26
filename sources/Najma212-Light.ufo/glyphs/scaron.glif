@@ -2,32 +2,10 @@
 <glyph name="scaron" format="2">
   <advance width="734"/>
   <unicode hex="0161"/>
+  <anchor x="367" y="999" name="top"/>
+  <anchor x="367" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="121" y="720" type="line"/>
-      <point x="40" y="487" type="line"/>
-      <point x="78" y="418" type="line"/>
-      <point x="532" y="284" type="line"/>
-      <point x="570" y="168" type="line"/>
-      <point x="473" y="102" type="line"/>
-      <point x="122" y="102" type="line"/>
-      <point x="45" y="0" type="line"/>
-      <point x="511" y="0" type="line"/>
-      <point x="694" y="130" type="line"/>
-      <point x="614" y="358" type="line"/>
-      <point x="156" y="495" type="line"/>
-      <point x="200" y="618" type="line"/>
-      <point x="590" y="618" type="line"/>
-      <point x="667" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="163" y="929" type="line"/>
-      <point x="294" y="790" type="line"/>
-      <point x="440" y="790" type="line"/>
-      <point x="571" y="929" type="line"/>
-      <point x="453" y="929" type="line"/>
-      <point x="367" y="853" type="line"/>
-      <point x="281" y="929" type="line"/>
-    </contour>
+    <component base="s"/>
+    <component base="uni030C" xOffset="367" yOffset="-240"/>
   </outline>
 </glyph>

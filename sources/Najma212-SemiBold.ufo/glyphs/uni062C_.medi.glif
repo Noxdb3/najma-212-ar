@@ -1,28 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni062C.medi" format="2">
   <advance width="1411"/>
+  <anchor x="374" y="820" name="top"/>
+  <anchor x="580" y="-438" name="bottom"/>
   <outline>
-    <contour>
-      <point x="63" y="560" type="line"/>
-      <point x="386" y="560" type="line"/>
-      <point x="1117" y="0" type="line"/>
-      <point x="1446" y="0" type="line"/>
-      <point x="454" y="760" type="line"/>
-      <point x="177" y="760" type="line"/>
-    </contour>
-    <contour>
-      <point x="-10" y="200" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="1421" y="0" type="line"/>
-      <point x="1421" y="200" type="line"/>
-    </contour>
-    <contour>
-      <point x="507" y="-142" type="line"/>
-      <point x="462" y="-288" type="line"/>
-      <point x="580" y="-378" type="line"/>
-      <point x="698" y="-288" type="line"/>
-      <point x="653" y="-142" type="line"/>
-    </contour>
+    <component base="uni062D.medi"/>
+    <component base="part.dot.init" xOffset="200"/>
   </outline>
   <lib>
     <dict>

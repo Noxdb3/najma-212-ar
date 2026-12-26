@@ -1,34 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06C2.init" format="2">
   <advance width="543"/>
+  <anchor x="349" y="1107" name="top"/>
+  <anchor x="350" y="-440" name="bottom"/>
   <outline>
-    <contour>
-      <point x="362" y="516" type="line"/>
-      <point x="362" y="116" type="line"/>
-      <point x="-10" y="116" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="478" y="0" type="line"/>
-      <point x="478" y="604" type="line"/>
-    </contour>
-    <contour>
-      <point x="252" y="-198" type="line"/>
-      <point x="372" y="-198" type="line"/>
-      <point x="262" y="-380" type="line"/>
-      <point x="342" y="-380" type="line"/>
-      <point x="492" y="-130" type="line"/>
-      <point x="252" y="-130" type="line"/>
-    </contour>
-    <contour>
-      <point x="442" y="1047" type="line"/>
-      <point x="302" y="1047" type="line"/>
-      <point x="257" y="900" type="line"/>
-      <point x="377" y="810" type="line"/>
-      <point x="235" y="703" type="line"/>
-      <point x="209" y="617" type="line"/>
-      <point x="467" y="810" type="line"/>
-      <point x="319" y="920" type="line"/>
-      <point x="342" y="993" type="line"/>
-      <point x="442" y="993" type="line"/>
-    </contour>
+    <component base="uni0649.init"/>
+    <component base="part.hehgoalhook.hamza"/>
   </outline>
 </glyph>

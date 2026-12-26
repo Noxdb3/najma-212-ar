@@ -2,32 +2,10 @@
 <glyph name="Atilde" format="2">
   <advance width="1011"/>
   <unicode hex="00C3"/>
+  <anchor x="498" y="1367" name="top"/>
+  <anchor x="498" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="258" y="0" type="line"/>
-      <point x="339" y="260" type="line"/>
-      <point x="657" y="260" type="line"/>
-      <point x="738" y="0" type="line"/>
-      <point x="971" y="0" type="line"/>
-      <point x="664" y="1000" type="line"/>
-      <point x="331" y="1000" type="line"/>
-      <point x="25" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="478" y="775" type="line"/>
-      <point x="518" y="775" type="line"/>
-      <point x="603" y="477" type="line"/>
-      <point x="393" y="477" type="line"/>
-    </contour>
-    <contour>
-      <point x="239" y="1209" type="line"/>
-      <point x="239" y="1070" type="line"/>
-      <point x="388" y="1134" type="line"/>
-      <point x="599" y="1074" type="line"/>
-      <point x="757" y="1158" type="line"/>
-      <point x="757" y="1297" type="line"/>
-      <point x="617" y="1233" type="line"/>
-      <point x="407" y="1292" type="line"/>
-    </contour>
+    <component base="A"/>
+    <component base="tildecomb" xOffset="498" yOffset="83"/>
   </outline>
 </glyph>

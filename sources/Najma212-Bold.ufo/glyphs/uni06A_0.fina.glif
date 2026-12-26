@@ -1,56 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06A0.fina" format="2">
   <advance width="1147"/>
+  <anchor x="657" y="1502" name="top"/>
+  <anchor x="708" y="-750" name="bottom"/>
   <outline>
-    <contour>
-      <point x="247" y="760" type="line"/>
-      <point x="557" y="0" type="line"/>
-      <point x="857" y="0" type="line"/>
-      <point x="1107" y="760" type="line"/>
-    </contour>
-    <contour>
-      <point x="538" y="565" type="line"/>
-      <point x="838" y="565" type="line"/>
-      <point x="716" y="195" type="line"/>
-      <point x="689" y="195" type="line"/>
-    </contour>
-    <contour>
-      <point x="607" y="252" type="line"/>
-      <point x="607" y="0" type="line"/>
-      <point x="1157" y="0" type="line"/>
-      <point x="1157" y="252" type="line"/>
-    </contour>
-    <contour>
-      <point x="1157" y="252" type="line"/>
-      <point x="645" y="252" type="line"/>
-      <point x="100" y="-164" type="line"/>
-      <point x="788" y="-690" type="line"/>
-      <point x="867" y="-434" type="line"/>
-      <point x="515" y="-164" type="line"/>
-      <point x="730" y="0" type="line"/>
-      <point x="1157" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="398" y="1177" type="line"/>
-      <point x="346" y="1010" type="line"/>
-      <point x="481" y="907" type="line"/>
-      <point x="616" y="1010" type="line"/>
-      <point x="565" y="1177" type="line"/>
-    </contour>
-    <contour>
-      <point x="750" y="1177" type="line"/>
-      <point x="698" y="1010" type="line"/>
-      <point x="833" y="907" type="line"/>
-      <point x="968" y="1010" type="line"/>
-      <point x="917" y="1177" type="line"/>
-    </contour>
-    <contour>
-      <point x="574" y="1442" type="line"/>
-      <point x="522" y="1275" type="line"/>
-      <point x="657" y="1172" type="line"/>
-      <point x="792" y="1275" type="line"/>
-      <point x="741" y="1442" type="line"/>
-    </contour>
+    <component base="uni0639.fina"/>
+    <component base="part.threedots.hah" xOffset="-31"/>
   </outline>
   <lib>
     <dict>

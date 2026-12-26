@@ -1,35 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0698.fina" format="2">
   <advance width="914"/>
+  <anchor x="614" y="940" name="top"/>
+  <anchor x="135" y="-570" name="bottom"/>
   <outline>
-    <contour>
-      <point x="924" y="252" type="line"/>
-      <point x="612" y="252" type="line"/>
-      <point x="159" y="-94" type="line"/>
-      <point x="30" y="-510" type="line"/>
-      <point x="697" y="0" type="line"/>
-      <point x="924" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="355" y="615" type="line"/>
-      <point x="303" y="448" type="line"/>
-      <point x="438" y="345" type="line"/>
-      <point x="573" y="448" type="line"/>
-      <point x="522" y="615" type="line"/>
-    </contour>
-    <contour>
-      <point x="707" y="615" type="line"/>
-      <point x="655" y="448" type="line"/>
-      <point x="790" y="345" type="line"/>
-      <point x="925" y="448" type="line"/>
-      <point x="874" y="615" type="line"/>
-    </contour>
-    <contour>
-      <point x="531" y="880" type="line"/>
-      <point x="479" y="713" type="line"/>
-      <point x="614" y="610" type="line"/>
-      <point x="749" y="713" type="line"/>
-      <point x="698" y="880" type="line"/>
-    </contour>
+    <component base="uni0631.fina"/>
+    <component base="part.threedots" xOffset="-242" yOffset="-20"/>
   </outline>
 </glyph>

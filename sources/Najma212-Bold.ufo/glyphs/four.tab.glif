@@ -2,22 +2,6 @@
 <glyph name="four.tab" format="2">
   <advance width="1020"/>
   <outline>
-    <contour>
-      <point x="50" y="489" type="line"/>
-      <point x="50" y="252" type="line"/>
-      <point x="533" y="252" type="line"/>
-      <point x="533" y="0" type="line"/>
-      <point x="780" y="123" type="line"/>
-      <point x="780" y="252" type="line"/>
-      <point x="887" y="252" type="line"/>
-      <point x="970" y="487" type="line"/>
-      <point x="780" y="487" type="line"/>
-      <point x="780" y="839" type="line"/>
-      <point x="533" y="653" type="line"/>
-      <point x="533" y="487" type="line"/>
-      <point x="336" y="487" type="line"/>
-      <point x="667" y="1000" type="line"/>
-      <point x="383" y="1000" type="line"/>
-    </contour>
+    <component base="four" xOffset="10"/>
   </outline>
 </glyph>

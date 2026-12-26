@@ -2,26 +2,10 @@
 <glyph name="Idieresis" format="2">
   <advance width="460"/>
   <unicode hex="00CF"/>
+  <anchor x="230" y="1310" name="top"/>
+  <anchor x="230" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="125" y="895" type="line"/>
-      <point x="125" y="0" type="line"/>
-      <point x="335" y="105" type="line"/>
-      <point x="335" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="20" y="1135" type="line"/>
-      <point x="105" y="1070" type="line"/>
-      <point x="190" y="1135" type="line"/>
-      <point x="158" y="1240" type="line"/>
-      <point x="52" y="1240" type="line"/>
-    </contour>
-    <contour>
-      <point x="270" y="1135" type="line"/>
-      <point x="355" y="1070" type="line"/>
-      <point x="440" y="1135" type="line"/>
-      <point x="408" y="1240" type="line"/>
-      <point x="302" y="1240" type="line"/>
-    </contour>
+    <component base="I" xOffset="55"/>
+    <component base="uni0308" xOffset="230" yOffset="55"/>
   </outline>
 </glyph>

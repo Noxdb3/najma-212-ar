@@ -2,35 +2,10 @@
 <glyph name="gcircumflex" format="2">
   <advance width="799"/>
   <unicode hex="011D"/>
+  <anchor x="399" y="999" name="top"/>
+  <anchor x="399" y="-410" name="bottom"/>
   <outline>
-    <contour>
-      <point x="402" y="0" type="line"/>
-      <point x="638" y="199" type="line"/>
-      <point x="638" y="-64" type="line"/>
-      <point x="426" y="-222" type="line"/>
-      <point x="190" y="-222" type="line"/>
-      <point x="116" y="-340" type="line"/>
-      <point x="465" y="-340" type="line"/>
-      <point x="759" y="-101" type="line"/>
-      <point x="759" y="720" type="line"/>
-      <point x="177" y="720" type="line"/>
-      <point x="40" y="299" type="line"/>
-    </contour>
-    <contour>
-      <point x="252" y="622" type="line"/>
-      <point x="638" y="622" type="line"/>
-      <point x="638" y="319" type="line"/>
-      <point x="401" y="153" type="line"/>
-      <point x="158" y="336" type="line"/>
-    </contour>
-    <contour>
-      <point x="195" y="790" type="line"/>
-      <point x="313" y="790" type="line"/>
-      <point x="399" y="866" type="line"/>
-      <point x="485" y="790" type="line"/>
-      <point x="603" y="790" type="line"/>
-      <point x="472" y="929" type="line"/>
-      <point x="326" y="929" type="line"/>
-    </contour>
+    <component base="g"/>
+    <component base="uni0302" xOffset="399" yOffset="-240"/>
   </outline>
 </glyph>

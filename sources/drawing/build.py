@@ -9,6 +9,7 @@ import info
 import shapely as sh
 dst=Path(__file__).resolve().parents[1]      # the UFOs and the designspace go to sources/
 import arabic as ar
+import parts,groups
 family='Najma 212'
 stem='Najma212'
 sty={300:'Light',400:'Regular',600:'SemiBold',700:'Bold'}
@@ -24,30 +25,9 @@ def blank(s=None):
                 for v in xy[1:]:pen.lineTo(v)
                 pen.closePath()
     return pen.glyph()
-def kernfeature(k):
-    R,L={},{}
-    code=[]
-    for axis,tf,label in ((0,R,'R'),(1,L,'L')):
-        rules=defaultdict(list)
-        for ab,y in k.items():rules[ab[axis]].append((ab[1-axis],y))
-        group=defaultdict(list)
-        for c,v in rules.items():group[tuple(v)].append(c)
-        for i,gl in enumerate(group.values()):
-            nm='@'+label+str(i)
-            code.append(nm+' = ['+' '.join(nam(c) for c in gl)+'];')
-            for c in gl:tf[c]=nm
-    done=set()
-    pairs=defaultdict(list)
-    for (a,b),v in k.items():
-        pair=(R[a],L[b])
-        if pair not in done:
-            pairs[pair[0]].append((pair[1],v));done.add(pair)
-    code.append('feature kern { lookupflag IgnoreMarks;')
-    for i,(a,items) in enumerate(pairs.items()):
-        if i and i%45==0:code.append('subtable;')
-        for b,v in items:code.append(f'pos {a} {b} {v};')
-    code.append('} kern;')
-    return '\n'.join(code)
+def kind(c):
+    """letters of one script, digits and signs are kerned in groups of their own"""
+    return 'tifinagh' if c[0] in TIF+'ⵯ' else 'letter' if c[0].isalpha() and c!='ʼ' else 'digit' if c[0].isdigit() else 'sign'
 def arblank(parts,merge):
     """contours: outer clockwise, counters the other way. merge=True removes the overlaps (static fonts)."""
     from shapely.ops import unary_union
@@ -67,8 +47,9 @@ def edge(parts,up,x0,adv):
     s=unary_union(parts);l,t,r,b=s.bounds
     z=s.intersection(box(-400,t,900,t+16) if up else box(-400,b-16,900,b)).bounds
     return (z[0]+z[2])/2,(t if up else b)
-DOTTED=(0,0,0)      # middle, top and foot of the dotted circle
-def arfeat(w,pl):
+GAP=60      # room between an Arabic letter and its vowel
+def arfeat(w,pl,anc):
+    """Arabic joining, and the anchors of the letters and vowel marks (added to anc)"""
     forms=defaultdict(dict)
     for n,(ps,a,c,f,k) in pl.items():forms[c][f]=n
     L=['lookup arinit {','lookup armedi {','lookup arfina {']
@@ -87,8 +68,8 @@ def arfeat(w,pl):
     from shapely.ops import unary_union
     for n,(ch,ps) in mk.items():
         l,t,r,b=unary_union(ps).bounds;low=n in ar.BELOW
-        code.append(f"markClass uni{ord(ch):04X} <anchor 0 {round(-10*(t-6) if low else -10*(b+6))}> @{'arlow' if low else 'arup'};")
-    code.append('feature mark { script arab;')
+        u=f'uni{ord(ch):04X}'      # any mark can stand on the one before it, so two never share a place
+        anc[u]+=[('_bottom',0,-10*t),('bottom',0,-10*b-GAP)] if low else [('_top',0,-10*b),('top',0,-10*t+GAP)]
     for n,(ps,a,c,f,k) in pl.items():
         if c in '،؛؟'+ar.DIGITS:continue
         x,y=edge(ps[:1] if len(c)==2 else ps,True,0,a)
@@ -98,19 +79,8 @@ def arfeat(w,pl):
         if c in 'بپتثٹ' and f in('fina','isol'):x=(min(q.bounds[0] for q in ps[k:])+max(q.bounds[2] for q in ps[k:]))/2      # over the middle of the bowl, where the dots are
         if len(c)==2:      # lam-alef: the lam (right stroke) and the alef (left stroke) each carry their own marks
             q=ps[0] if f=='isol' else ps[1];lx=q.bounds[2]-ar.W[w]*.5;ly=unary_union(ps[:k]).intersection(box(lx-9,-200,lx+9,60)).bounds[1]
-            au=lambda x,y,s:f'<anchor {round(10*x)} {round(1000-10*y)}> mark @{s}'
-            code.append(f"pos ligature {n} {au(lx,ly,'arup')} {au(lx,100,'arlow')} ligComponent {au(x,y,'arup')} {au(u,v,'arlow')};");continue
-        code.append(f'pos base {n} <anchor {round(10*x)} {round(1000-10*y)}> mark @arup <anchor {round(10*u)} {round(1000-10*v)}> mark @arlow;')
-    code.append(f'pos base {nam("◌")} <anchor {DOTTED[0]} {DOTTED[1]}> mark @arup <anchor {DOTTED[0]} {DOTTED[2]}> mark @arlow;')
-    code.append('} mark;\nfeature mkmk { script arab;')
-    for low in (False,True):      # any mark can stand on the one before it, so two never share a place
-        for n,(ch,ps) in mk.items():
-            if (n in ar.BELOW)!=low:continue
-            l,t,r,b=unary_union(ps).bounds
-            code.append(f"pos mark uni{ord(ch):04X} <anchor 0 {round(-10*(b if low else t))}> mark @{'arlow' if low else 'arup'};")
-    code.append('} mkmk;')
-    # the dotted circle also carries Arabic marks in text that is not tagged as Arabic
-    code.append(f'feature mark {{ lookup circle {{ pos base {nam("◌")} <anchor {DOTTED[0]} {DOTTED[1]}> mark @arup <anchor {DOTTED[0]} {DOTTED[2]}> mark @arlow; }} circle; }} mark;')
+            anc[n]+=[('top_1',10*lx,1000-10*ly+GAP),('bottom_1',10*lx,-GAP),('top_2',10*x,1000-10*y+GAP),('bottom_2',10*u,1000-10*v-GAP)];continue
+        anc[n]+=[('top',10*x,1000-10*y+GAP),('bottom',10*u,1000-10*v-GAP)]
     return '\n'.join(code)
 def arkern(pls):
     """space between letters that do not join. a sits left of b on the page, b is typed first."""
@@ -127,17 +97,9 @@ def arkern(pls):
             if base[a][2]=='ء' and base[b][2] in 'يىئ':x+=7      # room between the hamza and the bowl
             x=round(x)
             if abs(x)>=3:k[b,a]=int(x*10)
-    rows=defaultdict(list)
-    for (b,a),v in k.items():rows[b].append((a,v))
-    code=[];n=0;rg=defaultdict(list)
-    for b,r in rows.items():rg[tuple(r)].append(b)
-    for r,bs in rg.items():
-        byv=defaultdict(list)
-        for a,v in r:byv[v].append(a)
-        for v,aa in byv.items():code.append(f"  enum pos [{' '.join(bs)}] [{' '.join(aa)}] <{v} 0 {v} 0>;")
     # أُكِّد أُلِّف: a damma on an alef needs room before a shadda
     al=' '.join(n for n in right if base[n][2] in 'اأإآٱ' or len(base[n][2])==2);nx=' '.join(left)
-    return 'feature kern { script arab; lookupflag RightToLeft IgnoreMarks;\n  pos space <0 0 110 0>;\n'+'\n'.join(code)+f'\n  lookup uzz {{ lookupflag RightToLeft; pos [{al}]\' <70 0 70 0> [uni064C uni064F] [{nx}] uni0651; }} uzz;\n}} kern;',len(k)
+    return 'feature kern { script arab; lookupflag RightToLeft IgnoreMarks;\n  pos space <0 0 110 0>;\n'+f'  lookup uzz {{ lookupflag RightToLeft; pos [{al}]\' <70 0 70 0> [uni064C uni064F] [{nx}] uni0651; }} uzz;\n}} kern;',k
 DOTLESS={'iogonek.dotless':'į','uni1ECB.dotless':'ị'}
 def dotless(data):
     """į and ị without their dot, for a second accent"""
@@ -146,7 +108,8 @@ def dotless(data):
         q=sorted(get_parts(g[c]),key=lambda z:z.bounds[3])      # the dot of the i is the part that ends highest
         g[n]=MultiPolygon(q[1:]);adv[n]=adv[c];ofs[n]=ofs[c]
     return data
-def feat(data,kern):
+def feat(data,anc):
+    """Latin features, and the anchors of the letters and accents (added to anc)"""
     g,adv,ofs=data
     lines=['languagesystem DFLT dflt;','languagesystem latn dflt;','languagesystem tfng dflt;','languagesystem arab dflt;']
     lines+=['''feature dlig {
@@ -169,32 +132,26 @@ feature tnum {
 ''']
     for c in string.digits:lines.append(f'sub {nam(c)} by {nam(c+".tab")};')
     lines+=['} tnum;']
-    acc=[m for m in marks if m!=HORN];a=g[HORN].bounds;lines.append(f'markClass {nam(HORN)} <anchor {round(10*a[0])} {round(1000-10*a[3])}> @horn;')
+    acc=[m for m in marks if m!=HORN];a=g[HORN].bounds;anc[nam(HORN)].append(('_horn',10*a[0],1000-10*a[3]))
     for m in acc:
         a=g[m].bounds
-        center=round((a[0]+a[2])*5)
-        y=round(1000-10*(a[1] if m in bottom else a[3]))
-        cls='below' if m in bottom else 'above'
-        lines.append(f'markClass {nam(m)} <anchor {center} {y}> @{cls};')
-    lines.append('feature mark {')
+        x=(a[0]+a[2])*5      # accents stack away from the letter
+        anc[nam(m)]+=[('_bottom',x,1000-10*a[1]),('bottom',x,1000-10*(a[3]+7))] if m in bottom else [('_top',x,1000-10*a[3]),('top',x,1000-10*(a[1]-7))]
+    def put(n,x1,y1,x2,y2):anc[n]+=[('top',10*x1,1000-10*y1),('bottom',10*x2,1000-10*y2)]
     for c in string.ascii_letters+'ẞØıȷŁłÆæœŒ◌ɛƐɔƆŋŊɲƝɓƁɗƊƙƘƴƳɣƔ':
         x1,y1=anchor(c,g[c]);x2,y2=anchor(c,g[c],True)
-        lines.append(f'pos base {nam(c)} <anchor {round(10*x1)} {round(1000-10*y1)}> mark @above <anchor {round(10*x2)} {round(1000-10*y2)}> mark @below;')
+        put(nam(c),x1,y1,x2,y2)
     for c,(root,mk) in mapping.items():      # a second accent on a letter that already has one: ẹ́ ą̃ ū́
         dx=ofs[c]-ofs[root];b=g[c].bounds
         x1,y1=anchor(root,g[root]);x2,y2=anchor(root,g[root],True)
         if mk!=HORN:y1=min(y1,b[1]-7)
         y2=max(y2,b[3]+7) if mk in bottom else y2
-        lines.append(f'pos base {nam(c)} <anchor {round(10*(x1+dx))} {round(1000-10*y1)}> mark @above <anchor {round(10*(x2+dx))} {round(1000-10*y2)}> mark @below;')
-    for c,h in zip('OUou','ƠƯơư'):q=get_parts(g[h])[-1].bounds;lines.append(f'pos base {nam(c)} <anchor {round(10*(q[0]-ofs[h]+ofs[c]))} {round(1000-10*q[3])}> mark @horn;')
+        put(nam(c),x1+dx,y1,x2+dx,y2)
+    for c,h in zip('OUou','ƠƯơư'):q=get_parts(g[h])[-1].bounds;anc[nam(c)].append(('horn',10*(q[0]-ofs[h]+ofs[c]),1000-10*q[3]))
+    b=g['◌'].bounds;anc[nam('◌')].append(('horn',10*b[2]-60,1000-10*b[1]-100))
     for n,c in DOTLESS.items():
         x1,y1=anchor('ı',g['ı']);x2,y2=anchor('ı',g['ı'],True);dx=g[n].bounds[0]-g['ı'].bounds[0] if c=='ị' else ofs[c]-ofs['ı']
-        lines.append(f'pos base {n} <anchor {round(10*(x1+dx))} {round(1000-10*y1)}> mark @above <anchor {round(10*(x2+dx))} {round(1000-10*(g[n].bounds[3]+7))}> mark @below;')
-    lines.append('} mark;\nfeature mkmk {')
-    for m in acc:      # accents stack away from the letter
-        a=g[m].bounds;low=m in bottom
-        lines.append(f"pos mark {nam(m)} <anchor {round((a[0]+a[2])*5)} {round(1000-10*(a[3]+7 if low else a[1]-7))}> mark @{'below' if low else 'above'};")
-    lines.append('} mkmk;')
+        put(n,x1+dx,y1,x2+dx,g[n].bounds[3]+7)
     # i and j lose their dot under another accent
     up=' '.join(nam(m) for m in acc if m not in bottom);lo=' '.join(nam(m) for m in acc if m in bottom)
     lines.append(f'''lookup dotless {{ sub i by dotlessi; sub j by {nam('ȷ')}; }} dotless;
@@ -204,18 +161,10 @@ feature ccmp {{
   sub [i j]' lookup dotless [{lo}] [{up}];
   sub [{nam('į')} {nam('ị')}]' lookup dotlessbelow [{up}];
 }} ccmp;''')
-    lines.append(kern)
     return '\n'.join(lines)
-def overlaps(gl):
-    """do two filled contours of this glyph share ink?"""
-    v,ends=list(gl.coordinates),list(gl.endPtsOfContours) if gl.numberOfContours>0 else []
-    q=[Polygon(v[i:j+1]) for i,j in zip([0]+[e+1 for e in ends],ends)]
-    ink=[z for z in q if not z.exterior.is_ccw]
-    return any(not z.is_valid for z in q) or any(a.intersection(b).area>0 for i,a in enumerate(ink) for b in ink[:i]) if len(ink)>1 else False
-def writeufo(w,data,kern,pl,akern):
-    """one weight as a UFO: outlines, metrics, characters and OpenType features"""
+def glyphset(w,data,pl):
+    """everything one weight draws: contours, widths, characters and the names of the marks"""
     g,adv,ofs=data
-    style=sty[w]
     glyphs={'.notdef':blank(g['.notdef']),**{n:blank() for n in space}}
     met={'.notdef':adv['.notdef'],**space}
     cm=defaultdict(list)
@@ -226,14 +175,48 @@ def writeufo(w,data,kern,pl,akern):
     for n,(ps,a,c,f,k) in pl.items():
         glyphs[n]=arblank(ps,False);met[n]=round(a*10)
         if f=='isol' and len(c)==1:cm[n].append(ord(c))
-    zero=[nam(m) for m in marks]
+    zero=[nam(m) for m in (*marks,*sorted(ALT))]
     for n,(ch,ps) in ar.marks(w).items():
         u='uni%04X'%ord(ch);glyphs[u]=arblank([mv(q,0,100) for q in ps],False);met[u]=0;cm[u].append(ord(ch));zero.append(u)
+    return {n:parts.rings(q) for n,q in glyphs.items()},met,cm,zero
+DOTS={'أ.isol':'hamza','آ.isol':'madda','ب.isol':'dot','ب.init':'dot.init','پ.isol':'threedotsdown','پ.init':'threedotsdown.init','ت.isol':'twodots','ت.init':'twodots.init','ث.isol':'threedots','ث.init':'threedots.init','چ.isol':'threedotsdown.jeem','خ.isol':'dot.hah','ك.isol':'kafsign','ڭ.isol':'kafsign.threedots','گ.init':'gafbar','ڠ.isol':'threedots.hah','ٹ.isol':'smalltah','ٱ.isol':'wasla','ہ.init':'hehgoalhook','ۂ.init':'hehgoalhook.hamza'}
+def composites(G,pl):
+    """which glyphs are built from parts: {glyph: (parts and offsets, contours left as they are)}, names of the parts that exist only for this"""
+    made={};todo={}
+    for c,(root,mk) in mapping.items():
+        base={'i':'ı','j':'ȷ'}.get(root,root) if mk not in bottom else root
+        m={'ģ':'uni0326.alt','į':'uni0328.alt'}[c] if c in 'ģį' else '\u0326' if mk=='\u0327' and root in 'GKLNRklnr' else mk
+        todo[nam(c)]=[nam(base)] if mk==HORN else [nam(base),nam(m)]
+    for c,b in zip('ďľťĽ','dltL'):todo[nam(c)]=[nam(b),'uni030C.alt']
+    for n,c in DOTLESS.items():todo[n]=['dotlessi',todo[nam(c)][1]]
+    for c,m in spacing.items():todo[nam(c)]=[nam(m)]
+    for c in string.digits:todo[nam(c+'.tab')]=[nam(c)]
+    todo['zero.slashtab']=['zero.slash'];todo[nam('Ĳ')]=['I','J'];todo[nam('ĳ')]=['i','j']
+    for n,names in todo.items():
+        z=parts.split(G,n,names);keep=len(names)==1 and n in map(nam,'ƠơƯư')
+        assert z and (keep or not z[1]),f'{n} is not made of {names}'
+        made[n]=z
+    names={}
+    for n,(ps,a,c,f,k) in pl.items():
+        if c+'.'+f in DOTS:names[n]='part.'+DOTS[c+'.'+f]
+    m,new=parts.arabic(G,pl,names);made.update(m)
+    return made,new
+def writeufo(w,data,kern,pl,akern,drawn,made,new,cross):
+    """one weight as a UFO: parts, outlines, anchors, metrics, kerning and OpenType features"""
+    C,met,cm,zero=drawn
+    style=sty[w];anc=defaultdict(list)
+    code=feat(data,anc)+'\n'+arfeat(w,pl,anc)+'\nfeature kern {\n    # Automatic Code\n} kern;\n'+akern+'\n'
     ufo=ufoLib2.Font()
-    for n,gl in glyphs.items():
-        q=ufo.newGlyph(n);q.width=met[n];q.unicodes=sorted(cm.get(n,[]))
-        gl.draw(ReverseContourPen(q.getPen()),None)      # UFO outlines run the other way round
-        if overlaps(gl):q.lib['public.truetype.overlap']=True      # variable fonts keep crossing strokes apart
+    for n,rs in C.items():
+        q=ufo.newGlyph(n);q.width=met.get(n,0);q.unicodes=sorted(cm.get(n,[]))
+        ps,left=made.get(n,([],len(rs)))
+        for r in rs[len(rs)-left:]:      # UFO outlines run the other way round
+            pen=ReverseContourPen(q.getPen());pen.moveTo(r[0])
+            for v in r[1:]:pen.lineTo(v)
+            pen.closePath()
+        for p,o in ps:q.getPen().addComponent(p,(1,0,0,1,*o[w]))
+        if n in cross:q.lib['public.truetype.overlap']=True      # variable fonts keep crossing strokes apart
+        for a,x,y in anc.get(n,[]):q.appendAnchor(dict(name=a,x=round(x),y=round(y)))
         if n.startswith('lamalef'):q.appendAnchor(dict(name='caret_1',x=round(met[n]/2),y=0))
         if n=='MOROCCO.logo':
             for k in range(1,7):q.appendAnchor(dict(name=f'caret_{k}',x=round(met[n]-10*(7-k)*100),y=0))
@@ -242,23 +225,36 @@ def writeufo(w,data,kern,pl,akern):
     ufo.info.styleMapFamilyName=family if w in(400,700) else family+' '+style
     ufo.info.styleMapStyleName='bold' if w==700 else 'regular'
     ufo.info.postscriptFontName=stem+'-'+style
-    ufo.lib['public.glyphOrder']=list(glyphs)
-    ufo.lib['public.openTypeCategories']={**{n:'mark' for n in zero},**{n:'ligature' for n in glyphs if n=='MOROCCO.logo' or n.startswith('lamalef')}}
-    global DOTTED;l,t,r,b=g['◌'].bounds;DOTTED=(round(5*(l+r)),round(1000-10*t),round(1000-10*b))
-    ufo.features.text=feat(data,kern)+'\n'+arfeat(w,pl)+'\n'+akern+'\n'
+    ufo.lib['public.glyphOrder']=list(C)
+    ufo.lib['public.skipExportGlyphs']=new+sorted(ALT)
+    lig={n for n in C if n=='MOROCCO.logo' or n.startswith('lamalef')}
+    ufo.lib['public.openTypeCategories']={n:'mark' if n in zero else 'ligature' if n in lig else 'base' for n in C if n in zero or n in lig or n in anc}
+    # parts that run into the letter (ç ą) become one outline in the static fonts
+    ufo.lib['com.github.googlei18n.ufo2ft.filters']=[dict(name='decomposeComponents',pre=True,include=sorted(n for n in cross if n in made))]
+    # one kerning table for Latin, Tifinagh and signs, so apps that do not split a line by script still kern all of it
+    ufo.lib['com.github.googlei18n.ufo2ft.featureWriters']=[dict(module='ufo2ft.featureWriters.kernFeatureWriter2',**{'class':'KernFeatureWriter'}),*(dict(**{'class':c}) for c in('MarkFeatureWriter','GdefFeatureWriter'))]
+    ufo.groups.update(kern[0]);ufo.kerning.update(kern[1])
+    ufo.features.text=code
     return ufo
+def crossing(rs):
+    """do two filled contours of this glyph share ink?"""
+    q=[Polygon(r) for r in rs]
+    ink=[z for z in q if not z.exterior.is_ccw]
+    return any(not z.is_valid for z in q) or any(a.intersection(b).area>0 for i,a in enumerate(ink) for b in ink[:i]) if len(ink)>1 else False
 def build():
     data={w:place(g) for w,g in fullversions().items()}
-    kf=kernfeature(kerning(data))
+    k=kerning(data)
     for d in data.values():dotless(d)
-    pls={w:ar.place(w) for w in data};akern,nk=arkern(pls)
-    ufos={w:writeufo(w,d,kf,pls[w],akern) for w,d in data.items()}
+    pls={w:ar.place(w) for w in data};akern,ak=arkern(pls)
+    base=pls[400]
+    kern=[{**a,**b} for a,b in zip(groups.group(k,nam,kind),groups.group(ak,str,lambda n:'letter' if base[n][2][0].isalpha() else 'sign'))]
+    drawn={w:glyphset(w,d,pls[w]) for w,d in data.items()};G={w:z[0] for w,z in drawn.items()}
     # every weight must have the same points and the same overlap flag, or the variable font drops the glyph's weights without a word
-    key='public.truetype.overlap'
-    for n in ufos[400].keys():
-        z=[u[n] for u in ufos.values()];assert len({str([len(c) for c in q]) for q in z})==1,f'{n} does not blend between weights'
-        if any(key in q.lib for q in z):
-            for q in z:q.lib[key]=True
+    for n in G[400]:assert len({str([len(r) for r in g[n]]) for g in G.values()})==1,f'{n} does not blend between weights'
+    made,new=composites(G,pls[400])
+    cross={n for g in G.values() for n,r in g.items() if crossing(r)}
+    print(len(G[400]),'glyphs,',len(made),'built from parts;',len(kern[0]),'kerning groups,',len(kern[1]),'pairs')
+    ufos={w:writeufo(w,d,kern,pls[w],akern,drawn[w],made,new,cross) for w,d in data.items()}
     ds=DesignSpaceDocument()
     ax=AxisDescriptor()
     ax.name='Weight';ax.tag='wght';ax.minimum=300;ax.default=400;ax.maximum=700

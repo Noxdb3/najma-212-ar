@@ -2,34 +2,10 @@
 <glyph name="uni0629" format="2">
   <advance width="1040"/>
   <unicode hex="0629"/>
+  <anchor x="520" y="1298" name="top"/>
+  <anchor x="520" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="254" y="860" type="line"/>
-      <point x="90" y="328" type="line"/>
-      <point x="520" y="0" type="line"/>
-      <point x="950" y="328" type="line"/>
-      <point x="786" y="860" type="line"/>
-    </contour>
-    <contour>
-      <point x="387" y="680" type="line"/>
-      <point x="653" y="680" type="line"/>
-      <point x="741" y="395" type="line"/>
-      <point x="520" y="227" type="line"/>
-      <point x="299" y="395" type="line"/>
-    </contour>
-    <contour>
-      <point x="292" y="1238" type="line"/>
-      <point x="248" y="1092" type="line"/>
-      <point x="365" y="1002" type="line"/>
-      <point x="482" y="1092" type="line"/>
-      <point x="438" y="1238" type="line"/>
-    </contour>
-    <contour>
-      <point x="602" y="1238" type="line"/>
-      <point x="558" y="1092" type="line"/>
-      <point x="675" y="1002" type="line"/>
-      <point x="792" y="1092" type="line"/>
-      <point x="748" y="1238" type="line"/>
-    </contour>
+    <component base="uni0647"/>
+    <component base="part.twodots" xOffset="-300" yOffset="620"/>
   </outline>
 </glyph>

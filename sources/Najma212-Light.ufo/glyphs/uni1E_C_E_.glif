@@ -2,32 +2,10 @@
 <glyph name="uni1ECE" format="2">
   <advance width="1080"/>
   <unicode hex="1ECE"/>
+  <anchor x="580" y="1400" name="top"/>
+  <anchor x="540" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="316" y="876" type="line"/>
-      <point x="764" y="876" type="line"/>
-      <point x="902" y="428" type="line"/>
-      <point x="540" y="151" type="line"/>
-      <point x="178" y="428" type="line"/>
-    </contour>
-    <contour>
-      <point x="470" y="1272" type="line"/>
-      <point x="599" y="1272" type="line"/>
-      <point x="620" y="1213" type="line"/>
-      <point x="531" y="1162" type="line"/>
-      <point x="531" y="1070" type="line"/>
-      <point x="589" y="1070" type="line"/>
-      <point x="589" y="1128" type="line"/>
-      <point x="690" y="1187" type="line"/>
-      <point x="641" y="1330" type="line"/>
-      <point x="470" y="1330" type="line"/>
-    </contour>
+    <component base="O"/>
+    <component base="hookabovecomb" xOffset="580" yOffset="100"/>
   </outline>
 </glyph>

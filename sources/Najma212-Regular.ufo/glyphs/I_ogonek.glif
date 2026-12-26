@@ -2,23 +2,11 @@
 <glyph name="Iogonek" format="2">
   <advance width="366"/>
   <unicode hex="012E"/>
+  <anchor x="211" y="1070" name="top"/>
+  <anchor x="211" y="-205" name="bottom"/>
   <outline>
-    <contour>
-      <point x="126" y="915" type="line"/>
-      <point x="126" y="0" type="line"/>
-      <point x="296" y="85" type="line"/>
-      <point x="296" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="152" y="119" type="line"/>
-      <point x="20" y="24" type="line"/>
-      <point x="95" y="-135" type="line"/>
-      <point x="321" y="-135" type="line"/>
-      <point x="321" y="-52" type="line"/>
-      <point x="174" y="-52" type="line"/>
-      <point x="138" y="9" type="line"/>
-      <point x="270" y="120" type="line"/>
-    </contour>
+    <component base="I" xOffset="56"/>
+    <component base="uni0328" xOffset="170" yOffset="102"/>
   </outline>
   <lib>
     <dict>

@@ -2,25 +2,10 @@
 <glyph name="Cdotaccent" format="2">
   <advance width="889"/>
   <unicode hex="010A"/>
+  <anchor x="485" y="1330" name="top"/>
+  <anchor x="445" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="810" y="206" type="line"/>
-      <point x="810" y="525" type="line"/>
-      <point x="540" y="318" type="line"/>
-      <point x="330" y="479" type="line"/>
-      <point x="410" y="739" type="line"/>
-      <point x="670" y="739" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="425" y="1260" type="line"/>
-      <point x="389" y="1143" type="line"/>
-      <point x="485" y="1070" type="line"/>
-      <point x="580" y="1143" type="line"/>
-      <point x="544" y="1260" type="line"/>
-    </contour>
+    <component base="C"/>
+    <component base="uni0307" xOffset="484" yOffset="65"/>
   </outline>
 </glyph>

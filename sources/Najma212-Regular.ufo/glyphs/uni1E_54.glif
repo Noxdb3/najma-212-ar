@@ -2,28 +2,10 @@
 <glyph name="uni1E54" format="2">
   <advance width="890"/>
   <unicode hex="1E54"/>
+  <anchor x="485" y="1295" name="top"/>
+  <anchor x="170" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="40" y="1000" type="line"/>
-      <point x="40" y="0" type="line"/>
-      <point x="210" y="85" type="line"/>
-      <point x="210" y="290" type="line"/>
-      <point x="510" y="290" type="line"/>
-      <point x="850" y="560" type="line"/>
-      <point x="660" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="210" y="840" type="line"/>
-      <point x="555" y="840" type="line"/>
-      <point x="655" y="609" type="line"/>
-      <point x="454" y="450" type="line"/>
-      <point x="210" y="450" type="line"/>
-    </contour>
-    <contour>
-      <point x="309" y="1070" type="line"/>
-      <point x="448" y="1070" type="line"/>
-      <point x="661" y="1225" type="line"/>
-      <point x="444" y="1223" type="line"/>
-    </contour>
+    <component base="P"/>
+    <component base="acutecomb" xOffset="485" yOffset="48"/>
   </outline>
 </glyph>

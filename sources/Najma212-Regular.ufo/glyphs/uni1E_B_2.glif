@@ -2,44 +2,10 @@
 <glyph name="uni1EB2" format="2">
   <advance width="995"/>
   <unicode hex="1EB2"/>
+  <anchor x="490" y="1593" name="top"/>
+  <anchor x="490" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="200" y="0" type="line"/>
-      <point x="281" y="260" type="line"/>
-      <point x="698" y="260" type="line"/>
-      <point x="780" y="0" type="line"/>
-      <point x="955" y="0" type="line"/>
-      <point x="641" y="1000" type="line"/>
-      <point x="338" y="1000" type="line"/>
-      <point x="25" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="452" y="837" type="line"/>
-      <point x="527" y="837" type="line"/>
-      <point x="649" y="413" type="line"/>
-      <point x="331" y="413" type="line"/>
-    </contour>
-    <contour>
-      <point x="270" y="1223" type="line"/>
-      <point x="360" y="1070" type="line"/>
-      <point x="620" y="1070" type="line"/>
-      <point x="710" y="1223" type="line"/>
-      <point x="599" y="1223" type="line"/>
-      <point x="549" y="1163" type="line"/>
-      <point x="431" y="1163" type="line"/>
-      <point x="381" y="1223" type="line"/>
-    </contour>
-    <contour>
-      <point x="375" y="1450" type="line"/>
-      <point x="500" y="1450" type="line"/>
-      <point x="514" y="1409" type="line"/>
-      <point x="428" y="1360" type="line"/>
-      <point x="428" y="1263" type="line"/>
-      <point x="501" y="1263" type="line"/>
-      <point x="501" y="1317" type="line"/>
-      <point x="605" y="1377" type="line"/>
-      <point x="550" y="1523" type="line"/>
-      <point x="375" y="1523" type="line"/>
-    </contour>
+    <component base="Abreve"/>
+    <component base="hookabovecomb" xOffset="490" yOffset="293"/>
   </outline>
 </glyph>

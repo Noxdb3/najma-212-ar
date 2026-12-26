@@ -1,40 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni067E.medi" format="2">
   <advance width="720"/>
+  <anchor x="381" y="716" name="top"/>
+  <anchor x="360" y="-720" name="bottom"/>
   <outline>
-    <contour>
-      <point x="-10" y="252" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="730" y="0" type="line"/>
-      <point x="730" y="252" type="line"/>
-    </contour>
-    <contour>
-      <point x="234" y="464" type="line"/>
-      <point x="234" y="0" type="line"/>
-      <point x="486" y="0" type="line"/>
-      <point x="486" y="656" type="line"/>
-    </contour>
-    <contour>
-      <point x="101" y="-125" type="line"/>
-      <point x="49" y="-292" type="line"/>
-      <point x="184" y="-395" type="line"/>
-      <point x="319" y="-292" type="line"/>
-      <point x="267" y="-125" type="line"/>
-    </contour>
-    <contour>
-      <point x="453" y="-125" type="line"/>
-      <point x="401" y="-292" type="line"/>
-      <point x="536" y="-395" type="line"/>
-      <point x="671" y="-292" type="line"/>
-      <point x="619" y="-125" type="line"/>
-    </contour>
-    <contour>
-      <point x="277" y="-390" type="line"/>
-      <point x="225" y="-556" type="line"/>
-      <point x="360" y="-660" type="line"/>
-      <point x="495" y="-556" type="line"/>
-      <point x="443" y="-390" type="line"/>
-    </contour>
+    <component base="body.uni067E.medi"/>
+    <component base="part.threedotsdown.init" xOffset="-40"/>
   </outline>
   <lib>
     <dict>

@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dotbelowcomb" format="2">
   <unicode hex="0323"/>
+  <anchor x="0" y="-44" name="_bottom"/>
+  <anchor x="0" y="-246" name="bottom"/>
   <outline>
     <contour>
       <point x="-40" y="-44" type="line"/>

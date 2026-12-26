@@ -14,6 +14,13 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## New in version 1.2.1
+
+- Cleaner sources. Accented and dotted letters are built from shared parts, so a change to one letter reaches every version of it. Kerning is in groups.
+- The variable font is 41% smaller: 239 KB instead of 406 KB.
+- Arabic vowel marks attach to a lone tatweel (ـَ), and marks above a letter no longer overlap when one below comes between them.
+- The letters are the same as in version 1.2, and spacing between two letters differs by 10 units at most (0.6% of the letter size).
+
 ## New in version 1.2
 
 - Five letters for Malay in Arabic script (Jawi): ڠ ݢ ۏ ڽ ٴ
@@ -92,7 +99,7 @@ pip install -r requirements.txt
 ./build.sh
 ```
 
-The letters are drawn in Python, in `sources/drawing/`. The script writes one UFO per weight and a designspace to `sources/`, then [gftools builder](https://github.com/googlefonts/gftools) makes the fonts in `fonts/`. To build only from the UFOs, run `gftools builder sources/config.yaml`.
+The letters are drawn in Python, in `sources/drawing/`. The script writes one UFO per weight and a designspace to `sources/`, then [gftools builder](https://github.com/googlefonts/gftools) makes the fonts in `fonts/`. In the UFOs, accented and dotted letters are components with anchors, and kerning is in groups. To build only from the UFOs, run `gftools builder sources/config.yaml`.
 
 To check Arabic vowel marks, install HarfBuzz (`hb-shape`) and run `python sources/testmarks.py`. It lists marks that touch, for review.
 

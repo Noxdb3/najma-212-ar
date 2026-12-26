@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0635.fina" format="2">
   <advance width="2212"/>
+  <anchor x="1220" y="760" name="top"/>
+  <anchor x="552" y="-395" name="bottom"/>
   <outline>
     <contour>
       <point x="786" y="502" type="line"/>

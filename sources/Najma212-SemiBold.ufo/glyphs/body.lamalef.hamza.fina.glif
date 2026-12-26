@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="body.lamalef.hamza.fina" format="2">
+  <outline>
+    <contour>
+      <point x="128" y="715" type="line"/>
+      <point x="350" y="0" type="line"/>
+      <point x="1323" y="0" type="line"/>
+      <point x="1323" y="200" type="line"/>
+      <point x="497" y="200" type="line"/>
+      <point x="298" y="845" type="line"/>
+    </contour>
+    <contour>
+      <point x="953" y="848" type="line"/>
+      <point x="953" y="40" type="line"/>
+      <point x="1153" y="40" type="line"/>
+      <point x="1153" y="1000" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.overlap</key>
+      <true/>
+    </dict>
+  </lib>
+</glyph>

@@ -2,30 +2,10 @@
 <glyph name="obreve" format="2">
   <advance width="824"/>
   <unicode hex="014F"/>
+  <anchor x="412" y="1013" name="top"/>
+  <anchor x="412" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="182" y="720" type="line"/>
-      <point x="40" y="275" type="line"/>
-      <point x="412" y="0" type="line"/>
-      <point x="784" y="275" type="line"/>
-      <point x="642" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="273" y="593" type="line"/>
-      <point x="551" y="593" type="line"/>
-      <point x="637" y="322" type="line"/>
-      <point x="412" y="155" type="line"/>
-      <point x="186" y="322" type="line"/>
-    </contour>
-    <contour>
-      <point x="192" y="943" type="line"/>
-      <point x="282" y="790" type="line"/>
-      <point x="542" y="790" type="line"/>
-      <point x="632" y="943" type="line"/>
-      <point x="521" y="943" type="line"/>
-      <point x="471" y="883" type="line"/>
-      <point x="353" y="883" type="line"/>
-      <point x="303" y="943" type="line"/>
-    </contour>
+    <component base="o"/>
+    <component base="uni0306" xOffset="412" yOffset="-233"/>
   </outline>
 </glyph>

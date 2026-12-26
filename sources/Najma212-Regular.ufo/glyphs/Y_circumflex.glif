@@ -2,26 +2,10 @@
 <glyph name="Ycircumflex" format="2">
   <advance width="1017"/>
   <unicode hex="0176"/>
+  <anchor x="508" y="1294" name="top"/>
+  <anchor x="508" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="25" y="1000" type="line"/>
-      <point x="421" y="444" type="line"/>
-      <point x="421" y="0" type="line"/>
-      <point x="596" y="88" type="line"/>
-      <point x="596" y="444" type="line"/>
-      <point x="992" y="1000" type="line"/>
-      <point x="774" y="1000" type="line"/>
-      <point x="508" y="625" type="line"/>
-      <point x="243" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="288" y="1070" type="line"/>
-      <point x="425" y="1070" type="line"/>
-      <point x="508" y="1143" type="line"/>
-      <point x="592" y="1070" type="line"/>
-      <point x="729" y="1070" type="line"/>
-      <point x="585" y="1224" type="line"/>
-      <point x="432" y="1224" type="line"/>
-    </contour>
+    <component base="Y"/>
+    <component base="uni0302" xOffset="509" yOffset="47"/>
   </outline>
 </glyph>

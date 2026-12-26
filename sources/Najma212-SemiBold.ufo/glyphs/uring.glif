@@ -2,34 +2,10 @@
 <glyph name="uring" format="2">
   <advance width="820"/>
   <unicode hex="016F"/>
+  <anchor x="410" y="1130" name="top"/>
+  <anchor x="410" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="630" type="line"/>
-      <point x="70" y="240" type="line"/>
-      <point x="410" y="0" type="line"/>
-      <point x="570" y="110" type="line"/>
-      <point x="570" y="0" type="line"/>
-      <point x="750" y="0" type="line"/>
-      <point x="750" y="720" type="line"/>
-      <point x="570" y="630" type="line"/>
-      <point x="570" y="310" type="line"/>
-      <point x="410" y="190" type="line"/>
-      <point x="250" y="310" type="line"/>
-      <point x="250" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="260" y="893" type="line"/>
-      <point x="410" y="790" type="line"/>
-      <point x="560" y="893" type="line"/>
-      <point x="503" y="1060" type="line"/>
-      <point x="317" y="1060" type="line"/>
-    </contour>
-    <contour>
-      <point x="447" y="975" type="line"/>
-      <point x="470" y="913" type="line"/>
-      <point x="410" y="875" type="line"/>
-      <point x="350" y="913" type="line"/>
-      <point x="373" y="975" type="line"/>
-    </contour>
+    <component base="u"/>
+    <component base="uni030A" xOffset="410" yOffset="-175"/>
   </outline>
 </glyph>

@@ -2,35 +2,11 @@
 <glyph name="uni1EEB" format="2">
   <advance width="1019"/>
   <unicode hex="1EEB"/>
+  <anchor x="534" y="1015" name="top"/>
+  <anchor x="534" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="646" type="line"/>
-      <point x="70" y="248" type="line"/>
-      <point x="407" y="0" type="line"/>
-      <point x="596" y="139" type="line"/>
-      <point x="596" y="0" type="line"/>
-      <point x="744" y="0" type="line"/>
-      <point x="744" y="720" type="line"/>
-      <point x="596" y="646" type="line"/>
-      <point x="596" y="303" type="line"/>
-      <point x="407" y="156" type="line"/>
-      <point x="218" y="303" type="line"/>
-      <point x="218" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="678" y="584" type="line"/>
-      <point x="947" y="584" type="line"/>
-      <point x="999" y="845" type="line"/>
-      <point x="868" y="780" type="line"/>
-      <point x="852" y="699" type="line"/>
-      <point x="678" y="699" type="line"/>
-    </contour>
-    <contour>
-      <point x="583" y="790" type="line"/>
-      <point x="448" y="943" type="line"/>
-      <point x="232" y="945" type="line"/>
-      <point x="445" y="790" type="line"/>
-    </contour>
+    <component base="uhorn"/>
+    <component base="gravecomb" xOffset="408" yOffset="-232"/>
   </outline>
   <lib>
     <dict>

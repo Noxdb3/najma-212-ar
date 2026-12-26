@@ -3,15 +3,6 @@
   <advance width="610"/>
   <unicode hex="02DC"/>
   <outline>
-    <contour>
-      <point x="55" y="920" type="line"/>
-      <point x="55" y="800" type="line"/>
-      <point x="195" y="860" type="line"/>
-      <point x="405" y="800" type="line"/>
-      <point x="555" y="880" type="line"/>
-      <point x="555" y="1000" type="line"/>
-      <point x="425" y="940" type="line"/>
-      <point x="215" y="1000" type="line"/>
-    </contour>
+    <component base="tildecomb" xOffset="305" yOffset="-200"/>
   </outline>
 </glyph>

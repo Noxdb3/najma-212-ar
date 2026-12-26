@@ -1,27 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06C1.medi" format="2">
   <advance width="580"/>
+  <anchor x="290" y="696" name="top"/>
+  <anchor x="293" y="-440" name="bottom"/>
   <outline>
-    <contour>
-      <point x="-10" y="200" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="590" y="0" type="line"/>
-      <point x="590" y="200" type="line"/>
-    </contour>
-    <contour>
-      <point x="190" y="484" type="line"/>
-      <point x="190" y="0" type="line"/>
-      <point x="390" y="0" type="line"/>
-      <point x="390" y="636" type="line"/>
-    </contour>
-    <contour>
-      <point x="190" y="-240" type="line"/>
-      <point x="267" y="-240" type="line"/>
-      <point x="174" y="-380" type="line"/>
-      <point x="306" y="-380" type="line"/>
-      <point x="473" y="-130" type="line"/>
-      <point x="190" y="-130" type="line"/>
-    </contour>
+    <component base="uni0649.medi"/>
+    <component base="part.hehgoalhook" xOffset="-20"/>
   </outline>
   <lib>
     <dict>

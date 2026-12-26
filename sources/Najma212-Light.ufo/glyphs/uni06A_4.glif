@@ -2,52 +2,11 @@
 <glyph name="uni06A4" format="2">
   <advance width="1888"/>
   <unicode hex="06A4"/>
+  <anchor x="1483" y="1239" name="top"/>
+  <anchor x="928" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="1393" y="116" type="line"/>
-      <point x="376" y="116" type="line"/>
-      <point x="181" y="305" type="line"/>
-      <point x="181" y="604" type="line"/>
-      <point x="65" y="516" type="line"/>
-      <point x="65" y="255" type="line"/>
-      <point x="330" y="0" type="line"/>
-      <point x="1483" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="1273" y="680" type="line"/>
-      <point x="1143" y="260" type="line"/>
-      <point x="1483" y="0" type="line"/>
-      <point x="1823" y="260" type="line"/>
-      <point x="1693" y="680" type="line"/>
-    </contour>
-    <contour>
-      <point x="1348" y="578" type="line"/>
-      <point x="1618" y="578" type="line"/>
-      <point x="1704" y="298" type="line"/>
-      <point x="1483" y="128" type="line"/>
-      <point x="1262" y="298" type="line"/>
-    </contour>
-    <contour>
-      <point x="1310" y="1008" type="line"/>
-      <point x="1276" y="899" type="line"/>
-      <point x="1364" y="832" type="line"/>
-      <point x="1452" y="899" type="line"/>
-      <point x="1418" y="1008" type="line"/>
-    </contour>
-    <contour>
-      <point x="1548" y="1008" type="line"/>
-      <point x="1515" y="899" type="line"/>
-      <point x="1602" y="832" type="line"/>
-      <point x="1690" y="899" type="line"/>
-      <point x="1656" y="1008" type="line"/>
-    </contour>
-    <contour>
-      <point x="1429" y="1179" type="line"/>
-      <point x="1396" y="1071" type="line"/>
-      <point x="1483" y="1004" type="line"/>
-      <point x="1570" y="1071" type="line"/>
-      <point x="1537" y="1179" type="line"/>
-    </contour>
+    <component base="uni06A1"/>
+    <component base="part.threedots" xOffset="730" yOffset="420"/>
   </outline>
   <lib>
     <dict>

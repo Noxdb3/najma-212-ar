@@ -2,6 +2,9 @@
 <glyph name="uni25CC" format="2">
   <advance width="860"/>
   <unicode hex="25CC"/>
+  <anchor x="430" y="829" name="top"/>
+  <anchor x="430" y="-29" name="bottom"/>
+  <anchor x="745" y="659" name="horn"/>
   <outline>
     <contour>
       <point x="732" y="445" type="line"/>

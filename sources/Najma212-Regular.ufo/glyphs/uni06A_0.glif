@@ -2,41 +2,10 @@
 <glyph name="uni06A0" format="2">
   <advance width="947"/>
   <unicode hex="06A0"/>
+  <anchor x="586" y="1343" name="top"/>
+  <anchor x="661" y="-765" name="bottom"/>
   <outline>
-    <contour>
-      <point x="870" y="758" type="line"/>
-      <point x="338" y="758" type="line"/>
-      <point x="225" y="391" type="line"/>
-      <point x="537" y="153" type="line"/>
-      <point x="77" y="-198" type="line"/>
-      <point x="741" y="-705" type="line"/>
-      <point x="790" y="-547" type="line"/>
-      <point x="334" y="-198" type="line"/>
-      <point x="794" y="153" type="line"/>
-      <point x="406" y="449" type="line"/>
-      <point x="453" y="602" type="line"/>
-      <point x="781" y="602" type="line"/>
-    </contour>
-    <contour>
-      <point x="385" y="1082" type="line"/>
-      <point x="346" y="956" type="line"/>
-      <point x="449" y="878" type="line"/>
-      <point x="551" y="956" type="line"/>
-      <point x="512" y="1082" type="line"/>
-    </contour>
-    <contour>
-      <point x="659" y="1082" type="line"/>
-      <point x="620" y="956" type="line"/>
-      <point x="723" y="878" type="line"/>
-      <point x="825" y="956" type="line"/>
-      <point x="786" y="1082" type="line"/>
-    </contour>
-    <contour>
-      <point x="522" y="1283" type="line"/>
-      <point x="483" y="1157" type="line"/>
-      <point x="586" y="1078" type="line"/>
-      <point x="688" y="1157" type="line"/>
-      <point x="649" y="1283" type="line"/>
-    </contour>
+    <component base="uni0639"/>
+    <component base="part.threedots.hah"/>
   </outline>
 </glyph>

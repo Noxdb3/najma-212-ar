@@ -2,24 +2,10 @@
 <glyph name="Nacute" format="2">
   <advance width="1008"/>
   <unicode hex="0143"/>
+  <anchor x="504" y="1327" name="top"/>
+  <anchor x="504" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="0" type="line"/>
-      <point x="315" y="123" type="line"/>
-      <point x="315" y="566" type="line"/>
-      <point x="711" y="0" type="line"/>
-      <point x="938" y="0" type="line"/>
-      <point x="938" y="1000" type="line"/>
-      <point x="692" y="877" type="line"/>
-      <point x="692" y="434" type="line"/>
-      <point x="297" y="1000" type="line"/>
-      <point x="70" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="288" y="1070" type="line"/>
-      <point x="471" y="1070" type="line"/>
-      <point x="719" y="1255" type="line"/>
-      <point x="454" y="1257" type="line"/>
-    </contour>
+    <component base="N"/>
+    <component base="acutecomb" xOffset="503" yOffset="64"/>
   </outline>
 </glyph>

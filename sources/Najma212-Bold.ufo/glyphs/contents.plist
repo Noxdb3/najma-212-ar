@@ -316,6 +316,26 @@
     <string>backslash.glif</string>
     <key>bar</key>
     <string>bar.glif</string>
+    <key>body.lamalef.hamza</key>
+    <string>body.lamalef.hamza.glif</string>
+    <key>body.lamalef.hamza.fina</key>
+    <string>body.lamalef.hamza.fina.glif</string>
+    <key>body.uni0623</key>
+    <string>body.uni0623.glif</string>
+    <key>body.uni0623.fina</key>
+    <string>body.uni0623.fina.glif</string>
+    <key>body.uni062C.fina</key>
+    <string>body.uni062C_.fina.glif</string>
+    <key>body.uni0643</key>
+    <string>body.uni0643.glif</string>
+    <key>body.uni0643.fina</key>
+    <string>body.uni0643.fina.glif</string>
+    <key>body.uni067E.init</key>
+    <string>body.uni067E_.init.glif</string>
+    <key>body.uni067E.medi</key>
+    <string>body.uni067E_.medi.glif</string>
+    <key>body.uni0686.fina</key>
+    <string>body.uni0686.fina.glif</string>
     <key>braceleft</key>
     <string>braceleft.glif</string>
     <key>braceright</key>
@@ -640,6 +660,46 @@
     <string>parenleft.glif</string>
     <key>parenright</key>
     <string>parenright.glif</string>
+    <key>part.dot</key>
+    <string>part.dot.glif</string>
+    <key>part.dot.hah</key>
+    <string>part.dot.hah.glif</string>
+    <key>part.dot.init</key>
+    <string>part.dot.init.glif</string>
+    <key>part.gafbar</key>
+    <string>part.gafbar.glif</string>
+    <key>part.hamza</key>
+    <string>part.hamza.glif</string>
+    <key>part.hehgoalhook</key>
+    <string>part.hehgoalhook.glif</string>
+    <key>part.hehgoalhook.hamza</key>
+    <string>part.hehgoalhook.hamza.glif</string>
+    <key>part.kafsign</key>
+    <string>part.kafsign.glif</string>
+    <key>part.kafsign.threedots</key>
+    <string>part.kafsign.threedots.glif</string>
+    <key>part.madda</key>
+    <string>part.madda.glif</string>
+    <key>part.smalltah</key>
+    <string>part.smalltah.glif</string>
+    <key>part.threedots</key>
+    <string>part.threedots.glif</string>
+    <key>part.threedots.hah</key>
+    <string>part.threedots.hah.glif</string>
+    <key>part.threedots.init</key>
+    <string>part.threedots.init.glif</string>
+    <key>part.threedotsdown</key>
+    <string>part.threedotsdown.glif</string>
+    <key>part.threedotsdown.init</key>
+    <string>part.threedotsdown.init.glif</string>
+    <key>part.threedotsdown.jeem</key>
+    <string>part.threedotsdown.jeem.glif</string>
+    <key>part.twodots</key>
+    <string>part.twodots.glif</string>
+    <key>part.twodots.init</key>
+    <string>part.twodots.init.glif</string>
+    <key>part.wasla</key>
+    <string>part.wasla.glif</string>
     <key>partialdiff</key>
     <string>partialdiff.glif</string>
     <key>percent</key>
@@ -890,14 +950,20 @@
     <string>uni030B_.glif</string>
     <key>uni030C</key>
     <string>uni030C_.glif</string>
+    <key>uni030C.alt</key>
+    <string>uni030C_.alt.glif</string>
     <key>uni031B</key>
     <string>uni031B_.glif</string>
     <key>uni0326</key>
     <string>uni0326.glif</string>
+    <key>uni0326.alt</key>
+    <string>uni0326.alt.glif</string>
     <key>uni0327</key>
     <string>uni0327.glif</string>
     <key>uni0328</key>
     <string>uni0328.glif</string>
+    <key>uni0328.alt</key>
+    <string>uni0328.alt.glif</string>
     <key>uni0329</key>
     <string>uni0329.glif</string>
     <key>uni0331</key>

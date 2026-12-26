@@ -2,34 +2,10 @@
 <glyph name="Udieresis" format="2">
   <advance width="1020"/>
   <unicode hex="00DC"/>
+  <anchor x="510" y="1275" name="top"/>
+  <anchor x="510" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="933" type="line"/>
-      <point x="70" y="174" type="line"/>
-      <point x="283" y="0" type="line"/>
-      <point x="737" y="0" type="line"/>
-      <point x="950" y="174" type="line"/>
-      <point x="950" y="1000" type="line"/>
-      <point x="816" y="933" type="line"/>
-      <point x="816" y="238" type="line"/>
-      <point x="689" y="134" type="line"/>
-      <point x="331" y="134" type="line"/>
-      <point x="204" y="238" type="line"/>
-      <point x="204" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="319" y="1121" type="line"/>
-      <point x="385" y="1070" type="line"/>
-      <point x="451" y="1121" type="line"/>
-      <point x="426" y="1205" type="line"/>
-      <point x="344" y="1205" type="line"/>
-    </contour>
-    <contour>
-      <point x="569" y="1121" type="line"/>
-      <point x="635" y="1070" type="line"/>
-      <point x="701" y="1121" type="line"/>
-      <point x="676" y="1205" type="line"/>
-      <point x="594" y="1205" type="line"/>
-    </contour>
+    <component base="U"/>
+    <component base="uni0308" xOffset="510" yOffset="37"/>
   </outline>
 </glyph>

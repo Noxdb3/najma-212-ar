@@ -2,23 +2,6 @@
 <glyph name="three.tab" format="2">
   <advance width="1020"/>
   <outline>
-    <contour>
-      <point x="69" y="1000" type="line"/>
-      <point x="241" y="756" type="line"/>
-      <point x="486" y="756" type="line"/>
-      <point x="276" y="598" type="line"/>
-      <point x="276" y="390" type="line"/>
-      <point x="643" y="390" type="line"/>
-      <point x="661" y="336" type="line"/>
-      <point x="550" y="247" type="line"/>
-      <point x="241" y="247" type="line"/>
-      <point x="69" y="0" type="line"/>
-      <point x="631" y="0" type="line"/>
-      <point x="937" y="243" type="line"/>
-      <point x="826" y="617" type="line"/>
-      <point x="659" y="617" type="line"/>
-      <point x="884" y="782" type="line"/>
-      <point x="951" y="1000" type="line"/>
-    </contour>
+    <component base="three" xOffset="29"/>
   </outline>
 </glyph>

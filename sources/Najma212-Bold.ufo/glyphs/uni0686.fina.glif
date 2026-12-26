@@ -1,46 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0686.fina" format="2">
   <advance width="1582"/>
+  <anchor x="428" y="806" name="top"/>
+  <anchor x="953" y="-782" name="bottom"/>
   <outline>
-    <contour>
-      <point x="100" y="494" type="line"/>
-      <point x="409" y="494" type="line"/>
-      <point x="894" y="122" type="line"/>
-      <point x="429" y="-261" type="line"/>
-      <point x="1032" y="-722" type="line"/>
-      <point x="1112" y="-466" type="line"/>
-      <point x="835" y="-253" type="line"/>
-      <point x="1299" y="130" type="line"/>
-      <point x="495" y="746" type="line"/>
-      <point x="244" y="746" type="line"/>
-    </contour>
-    <contour>
-      <point x="932" y="252" type="line"/>
-      <point x="932" y="0" type="line"/>
-      <point x="1592" y="0" type="line"/>
-      <point x="1592" y="252" type="line"/>
-    </contour>
-    <contour>
-      <point x="1146" y="-53" type="line"/>
-      <point x="1109" y="-173" type="line"/>
-      <point x="1206" y="-247" type="line"/>
-      <point x="1304" y="-173" type="line"/>
-      <point x="1267" y="-53" type="line"/>
-    </contour>
-    <contour>
-      <point x="1387" y="-53" type="line"/>
-      <point x="1350" y="-173" type="line"/>
-      <point x="1448" y="-247" type="line"/>
-      <point x="1545" y="-173" type="line"/>
-      <point x="1508" y="-53" type="line"/>
-    </contour>
-    <contour>
-      <point x="1267" y="-247" type="line"/>
-      <point x="1230" y="-367" type="line"/>
-      <point x="1327" y="-442" type="line"/>
-      <point x="1424" y="-367" type="line"/>
-      <point x="1387" y="-247" type="line"/>
-    </contour>
+    <component base="body.uni0686.fina"/>
+    <component base="part.threedotsdown.jeem" xOffset="115" yOffset="-340"/>
   </outline>
   <lib>
     <dict>

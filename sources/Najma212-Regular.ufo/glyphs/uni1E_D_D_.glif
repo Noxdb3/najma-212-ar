@@ -2,35 +2,11 @@
 <glyph name="uni1EDD" format="2">
   <advance width="917"/>
   <unicode hex="1EDD"/>
+  <anchor x="469" y="1015" name="top"/>
+  <anchor x="469" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="182" y="720" type="line"/>
-      <point x="40" y="275" type="line"/>
-      <point x="412" y="0" type="line"/>
-      <point x="784" y="275" type="line"/>
-      <point x="642" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="273" y="593" type="line"/>
-      <point x="551" y="593" type="line"/>
-      <point x="637" y="322" type="line"/>
-      <point x="412" y="155" type="line"/>
-      <point x="186" y="322" type="line"/>
-    </contour>
-    <contour>
-      <point x="575" y="604" type="line"/>
-      <point x="844" y="604" type="line"/>
-      <point x="897" y="846" type="line"/>
-      <point x="764" y="779" type="line"/>
-      <point x="751" y="720" type="line"/>
-      <point x="575" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="588" y="790" type="line"/>
-      <point x="453" y="943" type="line"/>
-      <point x="236" y="945" type="line"/>
-      <point x="449" y="790" type="line"/>
-    </contour>
+    <component base="ohorn"/>
+    <component base="gravecomb" xOffset="412" yOffset="-232"/>
   </outline>
   <lib>
     <dict>

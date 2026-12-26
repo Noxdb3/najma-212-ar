@@ -2,32 +2,10 @@
 <glyph name="Uhungarumlaut" format="2">
   <advance width="1020"/>
   <unicode hex="0170"/>
+  <anchor x="510" y="1280" name="top"/>
+  <anchor x="510" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="933" type="line"/>
-      <point x="70" y="174" type="line"/>
-      <point x="283" y="0" type="line"/>
-      <point x="737" y="0" type="line"/>
-      <point x="950" y="174" type="line"/>
-      <point x="950" y="1000" type="line"/>
-      <point x="816" y="933" type="line"/>
-      <point x="816" y="238" type="line"/>
-      <point x="689" y="134" type="line"/>
-      <point x="331" y="134" type="line"/>
-      <point x="204" y="238" type="line"/>
-      <point x="204" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="372" y="1070" type="line"/>
-      <point x="508" y="1210" type="line"/>
-      <point x="380" y="1209" type="line"/>
-      <point x="292" y="1070" type="line"/>
-    </contour>
-    <contour>
-      <point x="592" y="1070" type="line"/>
-      <point x="728" y="1210" type="line"/>
-      <point x="600" y="1209" type="line"/>
-      <point x="512" y="1070" type="line"/>
-    </contour>
+    <component base="U"/>
+    <component base="uni030B" xOffset="510" yOffset="40"/>
   </outline>
 </glyph>

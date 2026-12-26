@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0326.alt" format="2">
+  <outline>
+    <contour>
+      <point x="67" y="955" type="line"/>
+      <point x="74" y="1245" type="line"/>
+      <point x="-16" y="1167" type="line"/>
+      <point x="-74" y="955" type="line"/>
+    </contour>
+  </outline>
+</glyph>

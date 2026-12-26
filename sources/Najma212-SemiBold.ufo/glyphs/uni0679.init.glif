@@ -1,33 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0679.init" format="2">
   <advance width="750"/>
+  <anchor x="251" y="1224" name="top"/>
+  <anchor x="325" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="460" y="484" type="line"/>
-      <point x="460" y="200" type="line"/>
-      <point x="-10" y="200" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="660" y="0" type="line"/>
-      <point x="660" y="636" type="line"/>
-    </contour>
-    <contour>
-      <point x="210" y="772" type="line"/>
-      <point x="540" y="772" type="line"/>
-      <point x="610" y="992" type="line"/>
-      <point x="450" y="992" type="line"/>
-    </contour>
-    <contour>
-      <point x="375" y="836" type="line"/>
-      <point x="475" y="928" type="line"/>
-      <point x="522" y="928" type="line"/>
-      <point x="493" y="836" type="line"/>
-    </contour>
-    <contour>
-      <point x="210" y="1101" type="line"/>
-      <point x="210" y="772" type="line"/>
-      <point x="292" y="772" type="line"/>
-      <point x="292" y="1164" type="line"/>
-    </contour>
+    <component base="body.uni067E.init"/>
+    <component base="part.smalltah" xOffset="-420" yOffset="390"/>
   </outline>
   <lib>
     <dict>

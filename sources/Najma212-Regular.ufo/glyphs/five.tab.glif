@@ -2,21 +2,6 @@
 <glyph name="five.tab" format="2">
   <advance width="1020"/>
   <outline>
-    <contour>
-      <point x="207" y="1000" type="line"/>
-      <point x="79" y="473" type="line"/>
-      <point x="701" y="473" type="line"/>
-      <point x="743" y="323" type="line"/>
-      <point x="539" y="171" type="line"/>
-      <point x="221" y="171" type="line"/>
-      <point x="97" y="0" type="line"/>
-      <point x="596" y="0" type="line"/>
-      <point x="940" y="258" type="line"/>
-      <point x="822" y="632" type="line"/>
-      <point x="269" y="632" type="line"/>
-      <point x="327" y="829" type="line"/>
-      <point x="817" y="829" type="line"/>
-      <point x="941" y="1000" type="line"/>
-    </contour>
+    <component base="five" xOffset="39"/>
   </outline>
 </glyph>

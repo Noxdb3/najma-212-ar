@@ -3,11 +3,6 @@
   <advance width="541"/>
   <unicode hex="0060"/>
   <outline>
-    <contour>
-      <point x="486" y="806" type="line"/>
-      <point x="320" y="994" type="line"/>
-      <point x="55" y="992" type="line"/>
-      <point x="303" y="806" type="line"/>
-    </contour>
+    <component base="gravecomb" xOffset="270" yOffset="-200"/>
   </outline>
 </glyph>

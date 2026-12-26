@@ -2,24 +2,10 @@
 <glyph name="Cacute" format="2">
   <advance width="889"/>
   <unicode hex="0106"/>
+  <anchor x="485" y="1310" name="top"/>
+  <anchor x="445" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="835" y="225" type="line"/>
-      <point x="835" y="485" type="line"/>
-      <point x="540" y="260" type="line"/>
-      <point x="276" y="461" type="line"/>
-      <point x="377" y="787" type="line"/>
-      <point x="703" y="787" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="290" y="1070" type="line"/>
-      <point x="450" y="1070" type="line"/>
-      <point x="680" y="1240" type="line"/>
-      <point x="440" y="1240" type="line"/>
-    </contour>
+    <component base="C"/>
+    <component base="acutecomb" xOffset="485" yOffset="55"/>
   </outline>
 </glyph>

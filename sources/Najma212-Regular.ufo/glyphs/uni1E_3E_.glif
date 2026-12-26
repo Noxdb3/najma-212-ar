@@ -2,24 +2,10 @@
 <glyph name="uni1E3E" format="2">
   <advance width="1247"/>
   <unicode hex="1E3E"/>
+  <anchor x="623" y="1295" name="top"/>
+  <anchor x="623" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="207" y="0" type="line"/>
-      <point x="365" y="717" type="line"/>
-      <point x="623" y="520" type="line"/>
-      <point x="882" y="717" type="line"/>
-      <point x="1040" y="0" type="line"/>
-      <point x="1207" y="0" type="line"/>
-      <point x="985" y="1000" type="line"/>
-      <point x="623" y="725" type="line"/>
-      <point x="262" y="1000" type="line"/>
-      <point x="40" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="448" y="1070" type="line"/>
-      <point x="586" y="1070" type="line"/>
-      <point x="799" y="1225" type="line"/>
-      <point x="583" y="1223" type="line"/>
-    </contour>
+    <component base="M"/>
+    <component base="acutecomb" xOffset="624" yOffset="48"/>
   </outline>
 </glyph>

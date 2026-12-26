@@ -2,34 +2,10 @@
 <glyph name="Edieresis" format="2">
   <advance width="955"/>
   <unicode hex="00CB"/>
+  <anchor x="525" y="1310" name="top"/>
+  <anchor x="485" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="1000" type="line"/>
-      <point x="70" y="0" type="line"/>
-      <point x="900" y="0" type="line"/>
-      <point x="750" y="210" type="line"/>
-      <point x="280" y="210" type="line"/>
-      <point x="280" y="410" type="line"/>
-      <point x="590" y="410" type="line"/>
-      <point x="720" y="600" type="line"/>
-      <point x="280" y="600" type="line"/>
-      <point x="280" y="790" type="line"/>
-      <point x="750" y="790" type="line"/>
-      <point x="900" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="315" y="1135" type="line"/>
-      <point x="400" y="1070" type="line"/>
-      <point x="485" y="1135" type="line"/>
-      <point x="453" y="1240" type="line"/>
-      <point x="347" y="1240" type="line"/>
-    </contour>
-    <contour>
-      <point x="565" y="1135" type="line"/>
-      <point x="650" y="1070" type="line"/>
-      <point x="735" y="1135" type="line"/>
-      <point x="703" y="1240" type="line"/>
-      <point x="597" y="1240" type="line"/>
-    </contour>
+    <component base="E"/>
+    <component base="uni0308" xOffset="525" yOffset="55"/>
   </outline>
 </glyph>

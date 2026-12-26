@@ -2,29 +2,10 @@
 <glyph name="hcircumflex" format="2">
   <advance width="910"/>
   <unicode hex="0125"/>
+  <anchor x="260" y="1410" name="top"/>
+  <anchor x="505" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="170" y="1010" type="line"/>
-      <point x="170" y="0" type="line"/>
-      <point x="350" y="90" type="line"/>
-      <point x="350" y="380" type="line"/>
-      <point x="530" y="520" type="line"/>
-      <point x="660" y="420" type="line"/>
-      <point x="660" y="0" type="line"/>
-      <point x="840" y="90" type="line"/>
-      <point x="840" y="500" type="line"/>
-      <point x="530" y="720" type="line"/>
-      <point x="350" y="590" type="line"/>
-      <point x="350" y="1100" type="line"/>
-    </contour>
-    <contour>
-      <point x="20" y="1170" type="line"/>
-      <point x="180" y="1170" type="line"/>
-      <point x="260" y="1240" type="line"/>
-      <point x="340" y="1170" type="line"/>
-      <point x="500" y="1170" type="line"/>
-      <point x="340" y="1340" type="line"/>
-      <point x="180" y="1340" type="line"/>
-    </contour>
+    <component base="h" xOffset="100"/>
+    <component base="uni0302" xOffset="260" yOffset="155"/>
   </outline>
 </glyph>

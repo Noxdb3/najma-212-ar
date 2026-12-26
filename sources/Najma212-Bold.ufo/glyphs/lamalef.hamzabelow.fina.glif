@@ -1,34 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lamalef.hamzabelow.fina" format="2">
   <advance width="1307"/>
+  <anchor x="1047" y="1033" name="top_1"/>
+  <anchor x="1047" y="-60" name="bottom_1"/>
+  <anchor x="226" y="1060" name="top_2"/>
+  <anchor x="594" y="-664" name="bottom_2"/>
   <anchor x="654" y="0" name="caret_1"/>
   <outline>
-    <contour>
-      <point x="100" y="823" type="line"/>
-      <point x="354" y="0" type="line"/>
-      <point x="1317" y="0" type="line"/>
-      <point x="1317" y="252" type="line"/>
-      <point x="540" y="252" type="line"/>
-      <point x="313" y="985" type="line"/>
-    </contour>
-    <contour>
-      <point x="921" y="808" type="line"/>
-      <point x="921" y="40" type="line"/>
-      <point x="1173" y="40" type="line"/>
-      <point x="1173" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="737" y="-92" type="line"/>
-      <point x="574" y="-92" type="line"/>
-      <point x="515" y="-282" type="line"/>
-      <point x="620" y="-360" type="line"/>
-      <point x="546" y="-416" type="line"/>
-      <point x="488" y="-604" type="line"/>
-      <point x="814" y="-360" type="line"/>
-      <point x="650" y="-238" type="line"/>
-      <point x="659" y="-208" type="line"/>
-      <point x="737" y="-208" type="line"/>
-    </contour>
+    <component base="lamalef.fina"/>
+    <component base="part.hamza" xOffset="418" yOffset="-1440"/>
   </outline>
   <lib>
     <dict>

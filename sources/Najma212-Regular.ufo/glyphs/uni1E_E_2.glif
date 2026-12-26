@@ -2,36 +2,11 @@
 <glyph name="uni1EE2" format="2">
   <advance width="1168"/>
   <unicode hex="1EE2"/>
+  <anchor x="594" y="1218" name="top"/>
+  <anchor x="594" y="-271" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="345" y="834" type="line"/>
-      <point x="735" y="834" type="line"/>
-      <point x="856" y="444" type="line"/>
-      <point x="540" y="202" type="line"/>
-      <point x="224" y="444" type="line"/>
-    </contour>
-    <contour>
-      <point x="773" y="868" type="line"/>
-      <point x="1085" y="868" type="line"/>
-      <point x="1148" y="1148" type="line"/>
-      <point x="996" y="1072" type="line"/>
-      <point x="979" y="1000" type="line"/>
-      <point x="773" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="500" y="-70" type="line"/>
-      <point x="475" y="-151" type="line"/>
-      <point x="540" y="-201" type="line"/>
-      <point x="605" y="-151" type="line"/>
-      <point x="580" y="-70" type="line"/>
-    </contour>
+    <component base="Ohorn"/>
+    <component base="dotbelowcomb" xOffset="540" yOffset="-25"/>
   </outline>
   <lib>
     <dict>

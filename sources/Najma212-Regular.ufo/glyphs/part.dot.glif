@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="part.dot" format="2">
+  <outline>
+    <contour>
+      <point x="722" y="-158" type="line"/>
+      <point x="682" y="-284" type="line"/>
+      <point x="785" y="-362" type="line"/>
+      <point x="888" y="-284" type="line"/>
+      <point x="848" y="-158" type="line"/>
+    </contour>
+  </outline>
+</glyph>

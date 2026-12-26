@@ -2,26 +2,10 @@
 <glyph name="uni06AF" format="2">
   <advance width="1958"/>
   <unicode hex="06AF"/>
+  <anchor x="1162" y="1379" name="top"/>
+  <anchor x="1018" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="100" y="404" type="line"/>
-      <point x="100" y="213" type="line"/>
-      <point x="418" y="0" type="line"/>
-      <point x="1858" y="0" type="line"/>
-      <point x="1123" y="563" type="line"/>
-      <point x="1693" y="1000" type="line"/>
-      <point x="1279" y="1000" type="line"/>
-      <point x="708" y="563" type="line"/>
-      <point x="1114" y="252" type="line"/>
-      <point x="494" y="252" type="line"/>
-      <point x="352" y="347" type="line"/>
-      <point x="352" y="596" type="line"/>
-    </contour>
-    <contour>
-      <point x="1075" y="1074" type="line"/>
-      <point x="1395" y="1319" type="line"/>
-      <point x="1137" y="1319" type="line"/>
-      <point x="817" y="1074" type="line"/>
-    </contour>
+    <component base="uni06A9"/>
+    <component base="part.gafbar" xOffset="606"/>
   </outline>
 </glyph>

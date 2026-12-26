@@ -1,29 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06D3.fina" format="2">
   <advance width="1284"/>
+  <anchor x="872" y="776" name="top"/>
+  <anchor x="696" y="-440" name="bottom"/>
   <outline>
-    <contour>
-      <point x="1294" y="200" type="line"/>
-      <point x="746" y="200" type="line"/>
-      <point x="90" y="-380" type="line"/>
-      <point x="1253" y="-380" type="line"/>
-      <point x="1315" y="-180" type="line"/>
-      <point x="618" y="-180" type="line"/>
-      <point x="822" y="0" type="line"/>
-      <point x="1294" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="974" y="716" type="line"/>
-      <point x="820" y="716" type="line"/>
-      <point x="767" y="543" type="line"/>
-      <point x="877" y="460" type="line"/>
-      <point x="777" y="385" type="line"/>
-      <point x="731" y="235" type="line"/>
-      <point x="1031" y="460" type="line"/>
-      <point x="874" y="577" type="line"/>
-      <point x="888" y="624" type="line"/>
-      <point x="974" y="624" type="line"/>
-    </contour>
+    <component base="uni06D2.fina"/>
+    <component base="part.hamza" xOffset="671" yOffset="-620"/>
   </outline>
   <lib>
     <dict>

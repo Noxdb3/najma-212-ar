@@ -2,39 +2,11 @@
 <glyph name="uni1EE1" format="2">
   <advance width="941"/>
   <unicode hex="1EE1"/>
+  <anchor x="481" y="1060" name="top"/>
+  <anchor x="481" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="182" y="720" type="line"/>
-      <point x="40" y="275" type="line"/>
-      <point x="412" y="0" type="line"/>
-      <point x="784" y="275" type="line"/>
-      <point x="642" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="298" y="557" type="line"/>
-      <point x="526" y="557" type="line"/>
-      <point x="597" y="336" type="line"/>
-      <point x="412" y="199" type="line"/>
-      <point x="227" y="336" type="line"/>
-    </contour>
-    <contour>
-      <point x="561" y="580" type="line"/>
-      <point x="865" y="580" type="line"/>
-      <point x="921" y="852" type="line"/>
-      <point x="761" y="772" type="line"/>
-      <point x="750" y="720" type="line"/>
-      <point x="561" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="162" y="910" type="line"/>
-      <point x="162" y="790" type="line"/>
-      <point x="302" y="850" type="line"/>
-      <point x="512" y="790" type="line"/>
-      <point x="662" y="870" type="line"/>
-      <point x="662" y="990" type="line"/>
-      <point x="532" y="930" type="line"/>
-      <point x="322" y="990" type="line"/>
-    </contour>
+    <component base="ohorn"/>
+    <component base="tildecomb" xOffset="412" yOffset="-210"/>
   </outline>
   <lib>
     <dict>

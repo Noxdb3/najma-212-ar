@@ -2,32 +2,10 @@
 <glyph name="Ohungarumlaut" format="2">
   <advance width="1080"/>
   <unicode hex="0150"/>
+  <anchor x="580" y="1280" name="top"/>
+  <anchor x="540" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="316" y="876" type="line"/>
-      <point x="764" y="876" type="line"/>
-      <point x="902" y="428" type="line"/>
-      <point x="540" y="151" type="line"/>
-      <point x="178" y="428" type="line"/>
-    </contour>
-    <contour>
-      <point x="442" y="1070" type="line"/>
-      <point x="578" y="1210" type="line"/>
-      <point x="450" y="1209" type="line"/>
-      <point x="362" y="1070" type="line"/>
-    </contour>
-    <contour>
-      <point x="662" y="1070" type="line"/>
-      <point x="798" y="1210" type="line"/>
-      <point x="670" y="1209" type="line"/>
-      <point x="582" y="1070" type="line"/>
-    </contour>
+    <component base="O"/>
+    <component base="uni030B" xOffset="580" yOffset="40"/>
   </outline>
 </glyph>

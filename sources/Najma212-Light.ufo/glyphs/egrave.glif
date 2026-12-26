@@ -2,29 +2,10 @@
 <glyph name="egrave" format="2">
   <advance width="818"/>
   <unicode hex="00E8"/>
+  <anchor x="409" y="1002" name="top"/>
+  <anchor x="409" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="426" y="0" type="line"/>
-      <point x="763" y="147" type="line"/>
-      <point x="738" y="240" type="line"/>
-      <point x="456" y="147" type="line"/>
-      <point x="287" y="296" type="line"/>
-      <point x="738" y="438" type="line"/>
-      <point x="647" y="720" type="line"/>
-      <point x="193" y="720" type="line"/>
-      <point x="55" y="283" type="line"/>
-    </contour>
-    <contour>
-      <point x="560" y="618" type="line"/>
-      <point x="603" y="487" type="line"/>
-      <point x="170" y="353" type="line"/>
-      <point x="259" y="618" type="line"/>
-    </contour>
-    <contour>
-      <point x="567" y="790" type="line"/>
-      <point x="446" y="929" type="line"/>
-      <point x="250" y="932" type="line"/>
-      <point x="448" y="790" type="line"/>
-    </contour>
+    <component base="e"/>
+    <component base="gravecomb" xOffset="408" yOffset="-239"/>
   </outline>
 </glyph>

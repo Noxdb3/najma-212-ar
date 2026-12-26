@@ -3,17 +3,6 @@
   <advance width="647"/>
   <unicode hex="02DD"/>
   <outline>
-    <contour>
-      <point x="190" y="806" type="line"/>
-      <point x="372" y="993" type="line"/>
-      <point x="174" y="994" type="line"/>
-      <point x="55" y="806" type="line"/>
-    </contour>
-    <contour>
-      <point x="410" y="806" type="line"/>
-      <point x="592" y="993" type="line"/>
-      <point x="394" y="994" type="line"/>
-      <point x="275" y="806" type="line"/>
-    </contour>
+    <component base="uni030B" xOffset="324" yOffset="-200"/>
   </outline>
 </glyph>

@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0308" format="2">
   <unicode hex="0308"/>
+  <anchor x="0" y="1015" name="_top"/>
+  <anchor x="0" y="1255" name="top"/>
   <outline>
     <contour>
       <point x="-210" y="1080" type="line"/>

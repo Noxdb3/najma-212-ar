@@ -1,29 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lamalef.hamza" format="2">
   <advance width="1141"/>
+  <anchor x="1018" y="1060" name="top_1"/>
+  <anchor x="1018" y="-60" name="bottom_1"/>
+  <anchor x="187" y="1397" name="top_2"/>
+  <anchor x="693" y="-60" name="bottom_2"/>
   <anchor x="570" y="0" name="caret_1"/>
   <outline>
-    <contour>
-      <point x="129" y="743" type="line"/>
-      <point x="359" y="0" type="line"/>
-      <point x="1076" y="0" type="line"/>
-      <point x="1076" y="1000" type="line"/>
-      <point x="960" y="912" type="line"/>
-      <point x="960" y="116" type="line"/>
-      <point x="444" y="116" type="line"/>
-      <point x="228" y="817" type="line"/>
-    </contour>
-    <contour>
-      <point x="268" y="1337" type="line"/>
-      <point x="129" y="1337" type="line"/>
-      <point x="83" y="1190" type="line"/>
-      <point x="204" y="1100" type="line"/>
-      <point x="62" y="993" type="line"/>
-      <point x="35" y="907" type="line"/>
-      <point x="293" y="1100" type="line"/>
-      <point x="146" y="1210" type="line"/>
-      <point x="168" y="1283" type="line"/>
-      <point x="268" y="1283" type="line"/>
-    </contour>
+    <component base="body.lamalef.hamza"/>
+    <component base="part.hamza" yOffset="20"/>
   </outline>
 </glyph>

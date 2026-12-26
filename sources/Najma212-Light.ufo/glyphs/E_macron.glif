@@ -2,26 +2,10 @@
 <glyph name="Emacron" format="2">
   <advance width="936"/>
   <unicode hex="0112"/>
+  <anchor x="515" y="1218" name="top"/>
+  <anchor x="475" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="1000" type="line"/>
-      <point x="70" y="0" type="line"/>
-      <point x="881" y="0" type="line"/>
-      <point x="780" y="137" type="line"/>
-      <point x="212" y="137" type="line"/>
-      <point x="212" y="450" type="line"/>
-      <point x="594" y="450" type="line"/>
-      <point x="675" y="561" type="line"/>
-      <point x="212" y="561" type="line"/>
-      <point x="212" y="863" type="line"/>
-      <point x="780" y="863" type="line"/>
-      <point x="881" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="719" y="1148" type="line"/>
-      <point x="311" y="1148" type="line"/>
-      <point x="311" y="1070" type="line"/>
-      <point x="719" y="1070" type="line"/>
-    </contour>
+    <component base="E"/>
+    <component base="uni0304" xOffset="515" yOffset="9"/>
   </outline>
 </glyph>

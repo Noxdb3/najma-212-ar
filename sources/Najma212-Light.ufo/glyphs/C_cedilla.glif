@@ -2,31 +2,11 @@
 <glyph name="Ccedilla" format="2">
   <advance width="910"/>
   <unicode hex="00C7"/>
+  <anchor x="495" y="1070" name="top"/>
+  <anchor x="455" y="-297" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="870" y="252" type="line"/>
-      <point x="870" y="403" type="line"/>
-      <point x="540" y="151" type="line"/>
-      <point x="178" y="428" type="line"/>
-      <point x="316" y="876" type="line"/>
-      <point x="764" y="876" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="513" y="60" type="line"/>
-      <point x="513" y="-49" type="line"/>
-      <point x="599" y="-101" type="line"/>
-      <point x="538" y="-173" type="line"/>
-      <point x="426" y="-173" type="line"/>
-      <point x="426" y="-227" type="line"/>
-      <point x="562" y="-227" type="line"/>
-      <point x="681" y="-88" type="line"/>
-      <point x="567" y="-19" type="line"/>
-      <point x="567" y="60" type="line"/>
-    </contour>
+    <component base="C"/>
+    <component base="uni0327" xOffset="554" yOffset="26"/>
   </outline>
   <lib>
     <dict>

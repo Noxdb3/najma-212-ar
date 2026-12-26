@@ -1,58 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06A4.fina" format="2">
   <advance width="1955"/>
+  <anchor x="1515" y="1363" name="top"/>
+  <anchor x="1069" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="1515" y="156" type="line"/>
-      <point x="414" y="156" type="line"/>
-      <point x="233" y="315" type="line"/>
-      <point x="233" y="619" type="line"/>
-      <point x="77" y="501" type="line"/>
-      <point x="77" y="245" type="line"/>
-      <point x="356" y="0" type="line"/>
-      <point x="1515" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="1305" y="760" type="line"/>
-      <point x="1175" y="340" type="line"/>
-      <point x="1515" y="80" type="line"/>
-      <point x="1855" y="340" type="line"/>
-      <point x="1725" y="760" type="line"/>
-    </contour>
-    <contour>
-      <point x="1406" y="623" type="line"/>
-      <point x="1624" y="623" type="line"/>
-      <point x="1696" y="391" type="line"/>
-      <point x="1515" y="253" type="line"/>
-      <point x="1334" y="391" type="line"/>
-    </contour>
-    <contour>
-      <point x="1455" y="156" type="line"/>
-      <point x="1455" y="0" type="line"/>
-      <point x="1965" y="0" type="line"/>
-      <point x="1965" y="156" type="line"/>
-    </contour>
-    <contour>
-      <point x="1315" y="1102" type="line"/>
-      <point x="1276" y="976" type="line"/>
-      <point x="1378" y="898" type="line"/>
-      <point x="1480" y="976" type="line"/>
-      <point x="1441" y="1102" type="line"/>
-    </contour>
-    <contour>
-      <point x="1589" y="1102" type="line"/>
-      <point x="1550" y="976" type="line"/>
-      <point x="1652" y="898" type="line"/>
-      <point x="1754" y="976" type="line"/>
-      <point x="1715" y="1102" type="line"/>
-    </contour>
-    <contour>
-      <point x="1452" y="1303" type="line"/>
-      <point x="1412" y="1177" type="line"/>
-      <point x="1515" y="1098" type="line"/>
-      <point x="1618" y="1177" type="line"/>
-      <point x="1578" y="1303" type="line"/>
-    </contour>
+    <component base="uni06A1.fina"/>
+    <component base="part.threedots" xOffset="730" yOffset="500"/>
   </outline>
   <lib>
     <dict>

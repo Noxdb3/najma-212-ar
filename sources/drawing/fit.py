@@ -42,7 +42,7 @@ def place(g):
         if c.endswith('tab'):ls=rs=(102-(r-l))/2
         of=ls-l
         wid=(r-l)+ls+rs
-        if c in marks:
+        if c in marks or c in ALT:
             of=0;wid=0
         if c in mapping:
             # Safeguard wide diacritics on the narrower letters.

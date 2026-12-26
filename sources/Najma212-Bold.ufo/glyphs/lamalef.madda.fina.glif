@@ -1,32 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lamalef.madda.fina" format="2">
   <advance width="1370"/>
+  <anchor x="1110" y="1033" name="top_1"/>
+  <anchor x="1110" y="-60" name="bottom_1"/>
+  <anchor x="289" y="1213" name="top_2"/>
+  <anchor x="855" y="-60" name="bottom_2"/>
   <anchor x="685" y="0" name="caret_1"/>
   <outline>
-    <contour>
-      <point x="163" y="699" type="line"/>
-      <point x="379" y="0" type="line"/>
-      <point x="1380" y="0" type="line"/>
-      <point x="1380" y="252" type="line"/>
-      <point x="565" y="252" type="line"/>
-      <point x="377" y="861" type="line"/>
-    </contour>
-    <contour>
-      <point x="984" y="808" type="line"/>
-      <point x="984" y="40" type="line"/>
-      <point x="1236" y="40" type="line"/>
-      <point x="1236" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="470" y="1153" type="line"/>
-      <point x="339" y="1052" type="line"/>
-      <point x="199" y="1152" type="line"/>
-      <point x="70" y="1053" type="line"/>
-      <point x="70" y="907" type="line"/>
-      <point x="201" y="1008" type="line"/>
-      <point x="341" y="908" type="line"/>
-      <point x="470" y="1007" type="line"/>
-    </contour>
+    <component base="body.lamalef.hamza.fina" xOffset="41"/>
+    <component base="part.madda" yOffset="30"/>
   </outline>
   <lib>
     <dict>

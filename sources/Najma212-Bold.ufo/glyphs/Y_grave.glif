@@ -2,23 +2,10 @@
 <glyph name="Ygrave" format="2">
   <advance width="1045"/>
   <unicode hex="1EF2"/>
+  <anchor x="522" y="1327" name="top"/>
+  <anchor x="522" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="25" y="1000" type="line"/>
-      <point x="402" y="456" type="line"/>
-      <point x="402" y="0" type="line"/>
-      <point x="643" y="120" type="line"/>
-      <point x="643" y="456" type="line"/>
-      <point x="1020" y="1000" type="line"/>
-      <point x="723" y="1000" type="line"/>
-      <point x="522" y="711" type="line"/>
-      <point x="322" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="738" y="1070" type="line"/>
-      <point x="572" y="1257" type="line"/>
-      <point x="307" y="1255" type="line"/>
-      <point x="555" y="1070" type="line"/>
-    </contour>
+    <component base="Y"/>
+    <component base="gravecomb" xOffset="522" yOffset="64"/>
   </outline>
 </glyph>

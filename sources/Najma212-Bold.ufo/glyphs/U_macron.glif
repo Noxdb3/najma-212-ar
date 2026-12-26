@@ -2,26 +2,10 @@
 <glyph name="Umacron" format="2">
   <advance width="1020"/>
   <unicode hex="016A"/>
+  <anchor x="510" y="1267" name="top"/>
+  <anchor x="510" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="876" type="line"/>
-      <point x="70" y="147" type="line"/>
-      <point x="331" y="0" type="line"/>
-      <point x="689" y="0" type="line"/>
-      <point x="950" y="147" type="line"/>
-      <point x="950" y="1000" type="line"/>
-      <point x="702" y="876" type="line"/>
-      <point x="702" y="292" type="line"/>
-      <point x="623" y="248" type="line"/>
-      <point x="397" y="248" type="line"/>
-      <point x="318" y="292" type="line"/>
-      <point x="318" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="739" y="1197" type="line"/>
-      <point x="281" y="1197" type="line"/>
-      <point x="281" y="1070" type="line"/>
-      <point x="739" y="1070" type="line"/>
-    </contour>
+    <component base="U"/>
+    <component base="uni0304" xOffset="510" yOffset="34"/>
   </outline>
 </glyph>

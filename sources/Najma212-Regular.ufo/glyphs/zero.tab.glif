@@ -2,21 +2,6 @@
 <glyph name="zero.tab" format="2">
   <advance width="1020"/>
   <outline>
-    <contour>
-      <point x="89" y="500" type="line"/>
-      <point x="259" y="0" type="line"/>
-      <point x="761" y="0" type="line"/>
-      <point x="931" y="500" type="line"/>
-      <point x="761" y="1000" type="line"/>
-      <point x="259" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="639" y="839" type="line"/>
-      <point x="753" y="500" type="line"/>
-      <point x="639" y="161" type="line"/>
-      <point x="381" y="161" type="line"/>
-      <point x="267" y="500" type="line"/>
-      <point x="381" y="839" type="line"/>
-    </contour>
+    <component base="zero" xOffset="49"/>
   </outline>
 </glyph>

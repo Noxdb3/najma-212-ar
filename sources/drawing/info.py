@@ -2,7 +2,7 @@
 URL='https://github.com/artpumpkin/najma-212'
 INFO=dict(
  familyName='Najma 212',
- versionMajor=1,versionMinor=200,
+ versionMajor=1,versionMinor=201,
  copyright=f'Copyright 2026 The Najma 212 Project Authors ({URL})',
  openTypeNameDesigner='Salah Eddine Lachkar',
  openTypeNameDesignerURL='https://github.com/artpumpkin',

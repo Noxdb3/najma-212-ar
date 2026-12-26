@@ -1,41 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0688.fina" format="2">
   <advance width="1019"/>
+  <anchor x="383" y="1303" name="top"/>
+  <anchor x="553" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="680" type="line"/>
-      <point x="709" y="315" type="line"/>
-      <point x="660" y="156" type="line"/>
-      <point x="282" y="156" type="line"/>
-      <point x="77" y="0" type="line"/>
-      <point x="775" y="0" type="line"/>
-      <point x="890" y="373" type="line"/>
-      <point x="488" y="680" type="line"/>
-    </contour>
-    <contour>
-      <point x="639" y="156" type="line"/>
-      <point x="639" y="0" type="line"/>
-      <point x="1029" y="0" type="line"/>
-      <point x="1029" y="156" type="line"/>
-    </contour>
-    <contour>
-      <point x="349" y="858" type="line"/>
-      <point x="679" y="858" type="line"/>
-      <point x="749" y="1078" type="line"/>
-      <point x="589" y="1078" type="line"/>
-    </contour>
-    <contour>
-      <point x="493" y="914" type="line"/>
-      <point x="611" y="1022" type="line"/>
-      <point x="673" y="1022" type="line"/>
-      <point x="638" y="914" type="line"/>
-    </contour>
-    <contour>
-      <point x="349" y="1192" type="line"/>
-      <point x="349" y="858" type="line"/>
-      <point x="417" y="858" type="line"/>
-      <point x="417" y="1243" type="line"/>
-    </contour>
+    <component base="uni062F.fina"/>
+    <component base="part.smalltah" xOffset="-246" yOffset="460"/>
   </outline>
   <lib>
     <dict>

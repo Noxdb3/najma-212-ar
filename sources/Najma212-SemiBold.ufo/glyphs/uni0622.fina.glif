@@ -1,24 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0622.fina" format="2">
   <advance width="580"/>
+  <anchor x="260" y="1168" name="top"/>
+  <anchor x="375" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="160" y="684" type="line"/>
-      <point x="160" y="0" type="line"/>
-      <point x="590" y="0" type="line"/>
-      <point x="590" y="200" type="line"/>
-      <point x="360" y="200" type="line"/>
-      <point x="360" y="836" type="line"/>
-    </contour>
-    <contour>
-      <point x="460" y="1108" type="line"/>
-      <point x="329" y="1007" type="line"/>
-      <point x="189" y="1107" type="line"/>
-      <point x="60" y="1008" type="line"/>
-      <point x="60" y="892" type="line"/>
-      <point x="191" y="993" type="line"/>
-      <point x="331" y="893" type="line"/>
-      <point x="460" y="992" type="line"/>
-    </contour>
+    <component base="body.uni0623.fina" xOffset="47"/>
+    <component base="part.madda"/>
   </outline>
 </glyph>

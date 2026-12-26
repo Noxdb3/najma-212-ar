@@ -10,8 +10,9 @@ import ufoLib2
 from fontTools.ttLib import TTFont
 v=TTFont('fonts/variable/Najma212[wght].ttf')['gvar'].variations
 a,b=(ufoLib2.Font.open(f'sources/Najma212-{s}.ufo') for s in('Light','Bold'))
-xy=lambda g:[[(p.x,p.y) for p in c] for c in g]
-flat=[n for n in a.keys() if xy(a[n])!=xy(b[n]) and not v.get(n)]
+xy=lambda g:([[(p.x,p.y) for p in c] for c in g],[(c.baseGlyph,tuple(c.transformation)) for c in g.components],g.width)
+parts=set(a.lib['public.skipExportGlyphs'])      # shared parts that are not in the font themselves
+flat=[n for n in a.keys() if n not in parts and xy(a[n])!=xy(b[n]) and not v.get(n)]
 if flat:raise SystemExit(f'No weight variation in: {flat}')
 print('All weights present')
 CHECK

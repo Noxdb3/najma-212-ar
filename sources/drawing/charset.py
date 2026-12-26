@@ -37,6 +37,7 @@ def horn(c,s,w):
     S=align.STEM[w] if c in 'OU' else align.LOW[w];k=1 if c in 'OU' else .84;t=S*.78;l,T,r,_=s.bounds
     x,y=(l+(r-l)*.809,T+t/2) if c in 'Oo' else (r,T+t/2+S*.14)
     return _a.st([(x-S*.45,y),(x+13*k+t*.4,y),(x+17*k+t*.4,T-11*k)],t,_a.PLUMB,(21,-10.5))
+ALT={'uni030C.alt','uni0326.alt','uni0328.alt'}      # as parts: the caron of ď ľ ť Ľ, the turned comma of ģ, the narrower ogonek of į
 def getmark(mark,weight):
     if mark=='\u0309':return hook({300:5.8,400:9,700:10.4}[weight])
     m=marks[mark]
@@ -136,11 +137,13 @@ def fullversions():
                 tx=[p[0] for z in get_parts(q) for p in z.exterior.coords if p[1]<q.bounds[1]+1.5];m=mv(q,max((iv[0]+iv[2])/2-(min(tx)+max(tx))/2,iv[0]+.4-min(tx))+({300:3.2 if c=='Į' else 2.3,400:1,700:0}[w] if c in 'Įį' else {300:2,400:.6,700:.4}[w] if c=='ţ' else 0),b[3]-(12 if c in 'ĮįŢ' else 6)-q.bounds[1])
             if c=='į' and w==300:
                 m=mv(scale(mv(m,-3.2,0),.94,1),3.2,0)
+            if c=='į':g['uni0328.alt']=centered(m,0,111)
             if mk not in '\u0327\u0328' and s.intersects(m):
                 m=mv(m,0,s.bounds[3]-m.bounds[1]+1.1)
             g[c]=MultiPolygon(list(get_parts(s))+list(get_parts(m)))
         for c,mk in spacing.items():g[c]=centered(getmark(mk,w),0,10 if mk not in bottom else 115)
         for c,mk in marks.items():g[c]=centered(getmark(c,w),0,-10 if c not in bottom else 111)
+        g['uni030C.alt']=centered(scale(g['’'],.69,.72),0,3);g['uni0326.alt']=centered(scale(g['‘'],.8,.8),0,-10)
         for c in 'ďľťĽ':
             base={'ď':'d','ľ':'l','ť':'t','Ľ':'L'}[c]
             s=g[base];xx=s.bounds[2]+16 if c in 'ľď' else 49 if c=='ť' else 38

@@ -2,18 +2,10 @@
 <glyph name="Imacron" format="2">
   <advance width="448"/>
   <unicode hex="012A"/>
+  <anchor x="224" y="1218" name="top"/>
+  <anchor x="224" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="157" y="933" type="line"/>
-      <point x="157" y="0" type="line"/>
-      <point x="291" y="67" type="line"/>
-      <point x="291" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="428" y="1148" type="line"/>
-      <point x="20" y="1148" type="line"/>
-      <point x="20" y="1070" type="line"/>
-      <point x="428" y="1070" type="line"/>
-    </contour>
+    <component base="I" xOffset="87"/>
+    <component base="uni0304" xOffset="224" yOffset="9"/>
   </outline>
 </glyph>

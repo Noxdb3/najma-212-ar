@@ -2,25 +2,11 @@
 <glyph name="uni1E5F" format="2">
   <advance width="667"/>
   <unicode hex="1E5F"/>
+  <anchor x="502" y="790" name="top"/>
+  <anchor x="341" y="-250" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="630" type="line"/>
-      <point x="70" y="0" type="line"/>
-      <point x="250" y="90" type="line"/>
-      <point x="250" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="222" y="405" type="line"/>
-      <point x="612" y="720" type="line"/>
-      <point x="346" y="720" type="line"/>
-      <point x="116" y="535" type="line"/>
-    </contour>
-    <contour>
-      <point x="561" y="-70" type="line"/>
-      <point x="121" y="-70" type="line"/>
-      <point x="121" y="-180" type="line"/>
-      <point x="561" y="-180" type="line"/>
-    </contour>
+    <component base="r"/>
+    <component base="uni0331" xOffset="341" yOffset="-15"/>
   </outline>
   <lib>
     <dict>

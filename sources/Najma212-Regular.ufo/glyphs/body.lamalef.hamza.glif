@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="body.lamalef.hamza" format="2">
+  <outline>
+    <contour>
+      <point x="129" y="730" type="line"/>
+      <point x="354" y="0" type="line"/>
+      <point x="1113" y="0" type="line"/>
+      <point x="1113" y="1000" type="line"/>
+      <point x="957" y="881" type="line"/>
+      <point x="957" y="156" type="line"/>
+      <point x="470" y="156" type="line"/>
+      <point x="261" y="830" type="line"/>
+    </contour>
+  </outline>
+</glyph>

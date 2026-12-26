@@ -2,6 +2,8 @@
 <glyph name="uni062F" format="2">
   <advance width="967"/>
   <unicode hex="062F"/>
+  <anchor x="464" y="740" name="top"/>
+  <anchor x="451" y="-60" name="bottom"/>
   <outline>
     <contour>
       <point x="231" y="680" type="line"/>

@@ -2,21 +2,9 @@
 <glyph name="Ohorn" format="2">
   <advance width="1142"/>
   <unicode hex="01A0"/>
+  <anchor x="580" y="1070" name="top"/>
+  <anchor x="540" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="316" y="876" type="line"/>
-      <point x="764" y="876" type="line"/>
-      <point x="902" y="428" type="line"/>
-      <point x="540" y="151" type="line"/>
-      <point x="178" y="428" type="line"/>
-    </contour>
     <contour>
       <point x="789" y="895" type="line"/>
       <point x="1062" y="895" type="line"/>
@@ -25,6 +13,7 @@
       <point x="980" y="1000" type="line"/>
       <point x="789" y="1000" type="line"/>
     </contour>
+    <component base="O"/>
   </outline>
   <lib>
     <dict>

@@ -2,24 +2,10 @@
 <glyph name="wgrave" format="2">
   <advance width="1069"/>
   <unicode hex="1E81"/>
+  <anchor x="534" y="1027" name="top"/>
+  <anchor x="534" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="249" y="720" type="line"/>
-      <point x="40" y="720" type="line"/>
-      <point x="230" y="0" type="line"/>
-      <point x="534" y="231" type="line"/>
-      <point x="838" y="0" type="line"/>
-      <point x="1029" y="720" type="line"/>
-      <point x="820" y="720" type="line"/>
-      <point x="720" y="343" type="line"/>
-      <point x="534" y="484" type="line"/>
-      <point x="348" y="343" type="line"/>
-    </contour>
-    <contour>
-      <point x="750" y="770" type="line"/>
-      <point x="584" y="957" type="line"/>
-      <point x="319" y="955" type="line"/>
-      <point x="567" y="770" type="line"/>
-    </contour>
+    <component base="w"/>
+    <component base="gravecomb" xOffset="534" yOffset="-236"/>
   </outline>
 </glyph>

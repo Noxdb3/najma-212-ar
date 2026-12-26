@@ -1,22 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06C1.init" format="2">
   <advance width="646"/>
+  <anchor x="441" y="716" name="top"/>
+  <anchor x="291" y="-440" name="bottom"/>
   <outline>
-    <contour>
-      <point x="294" y="464" type="line"/>
-      <point x="294" y="252" type="line"/>
-      <point x="-10" y="252" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="546" y="0" type="line"/>
-      <point x="546" y="656" type="line"/>
-    </contour>
-    <contour>
-      <point x="184" y="-266" type="line"/>
-      <point x="232" y="-266" type="line"/>
-      <point x="150" y="-380" type="line"/>
-      <point x="318" y="-380" type="line"/>
-      <point x="496" y="-130" type="line"/>
-      <point x="184" y="-130" type="line"/>
-    </contour>
+    <component base="uni0649.init"/>
+    <component base="part.hehgoalhook"/>
   </outline>
 </glyph>

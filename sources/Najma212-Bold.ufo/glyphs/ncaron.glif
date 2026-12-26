@@ -2,29 +2,10 @@
 <glyph name="ncaron" format="2">
   <advance width="816"/>
   <unicode hex="0148"/>
+  <anchor x="408" y="1047" name="top"/>
+  <anchor x="408" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="615" type="line"/>
-      <point x="70" y="0" type="line"/>
-      <point x="280" y="105" type="line"/>
-      <point x="280" y="368" type="line"/>
-      <point x="432" y="482" type="line"/>
-      <point x="536" y="405" type="line"/>
-      <point x="536" y="0" type="line"/>
-      <point x="746" y="105" type="line"/>
-      <point x="746" y="496" type="line"/>
-      <point x="432" y="720" type="line"/>
-      <point x="280" y="607" type="line"/>
-      <point x="280" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="148" y="977" type="line"/>
-      <point x="324" y="790" type="line"/>
-      <point x="492" y="790" type="line"/>
-      <point x="668" y="977" type="line"/>
-      <point x="485" y="977" type="line"/>
-      <point x="408" y="911" type="line"/>
-      <point x="331" y="977" type="line"/>
-    </contour>
+    <component base="n"/>
+    <component base="uni030C" xOffset="408" yOffset="-216"/>
   </outline>
 </glyph>

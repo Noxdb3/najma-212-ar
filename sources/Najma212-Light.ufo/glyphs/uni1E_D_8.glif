@@ -2,36 +2,10 @@
 <glyph name="uni1ED8" format="2">
   <advance width="1080"/>
   <unicode hex="1ED8"/>
+  <anchor x="540" y="1279" name="top"/>
+  <anchor x="540" y="-255" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="316" y="876" type="line"/>
-      <point x="764" y="876" type="line"/>
-      <point x="902" y="428" type="line"/>
-      <point x="540" y="151" type="line"/>
-      <point x="178" y="428" type="line"/>
-    </contour>
-    <contour>
-      <point x="506" y="-70" type="line"/>
-      <point x="484" y="-141" type="line"/>
-      <point x="540" y="-185" type="line"/>
-      <point x="596" y="-141" type="line"/>
-      <point x="574" y="-70" type="line"/>
-    </contour>
-    <contour>
-      <point x="376" y="1070" type="line"/>
-      <point x="494" y="1070" type="line"/>
-      <point x="580" y="1146" type="line"/>
-      <point x="666" y="1070" type="line"/>
-      <point x="784" y="1070" type="line"/>
-      <point x="653" y="1209" type="line"/>
-      <point x="507" y="1209" type="line"/>
-    </contour>
+    <component base="uni1ECC"/>
+    <component base="uni0302" xOffset="580" yOffset="40"/>
   </outline>
 </glyph>

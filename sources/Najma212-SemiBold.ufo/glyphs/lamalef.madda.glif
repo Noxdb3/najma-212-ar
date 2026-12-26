@@ -1,27 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lamalef.madda" format="2">
   <advance width="1290"/>
+  <anchor x="1100" y="1052" name="top_1"/>
+  <anchor x="1100" y="-60" name="bottom_1"/>
+  <anchor x="275" y="1198" name="top_2"/>
+  <anchor x="773" y="-60" name="bottom_2"/>
   <anchor x="645" y="0" name="caret_1"/>
   <outline>
-    <contour>
-      <point x="175" y="715" type="line"/>
-      <point x="396" y="0" type="line"/>
-      <point x="1200" y="0" type="line"/>
-      <point x="1200" y="1000" type="line"/>
-      <point x="1000" y="848" type="line"/>
-      <point x="1000" y="200" type="line"/>
-      <point x="544" y="200" type="line"/>
-      <point x="345" y="845" type="line"/>
-    </contour>
-    <contour>
-      <point x="460" y="1138" type="line"/>
-      <point x="329" y="1037" type="line"/>
-      <point x="189" y="1137" type="line"/>
-      <point x="60" y="1038" type="line"/>
-      <point x="60" y="922" type="line"/>
-      <point x="191" y="1023" type="line"/>
-      <point x="331" y="923" type="line"/>
-      <point x="460" y="1022" type="line"/>
-    </contour>
+    <component base="body.lamalef.hamza" xOffset="47"/>
+    <component base="part.madda" yOffset="30"/>
   </outline>
 </glyph>

@@ -1,37 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni0686.init" format="2">
   <advance width="1487"/>
+  <anchor x="365" y="798" name="top"/>
+  <anchor x="560" y="-623" name="bottom"/>
   <outline>
-    <contour>
-      <point x="75" y="582" type="line"/>
-      <point x="394" y="582" type="line"/>
-      <point x="950" y="156" type="line"/>
-      <point x="-10" y="156" type="line"/>
-      <point x="-10" y="0" type="line"/>
-      <point x="1410" y="0" type="line"/>
-      <point x="446" y="738" type="line"/>
-      <point x="165" y="738" type="line"/>
-    </contour>
-    <contour>
-      <point x="360" y="-158" type="line"/>
-      <point x="320" y="-284" type="line"/>
-      <point x="423" y="-362" type="line"/>
-      <point x="526" y="-284" type="line"/>
-      <point x="486" y="-158" type="line"/>
-    </contour>
-    <contour>
-      <point x="634" y="-158" type="line"/>
-      <point x="594" y="-284" type="line"/>
-      <point x="697" y="-362" type="line"/>
-      <point x="800" y="-284" type="line"/>
-      <point x="760" y="-158" type="line"/>
-    </contour>
-    <contour>
-      <point x="497" y="-358" type="line"/>
-      <point x="458" y="-485" type="line"/>
-      <point x="560" y="-563" type="line"/>
-      <point x="662" y="-485" type="line"/>
-      <point x="623" y="-358" type="line"/>
-    </contour>
+    <component base="uni062D.init"/>
+    <component base="part.threedotsdown.init" xOffset="160"/>
   </outline>
 </glyph>

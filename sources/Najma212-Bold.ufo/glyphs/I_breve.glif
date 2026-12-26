@@ -2,22 +2,10 @@
 <glyph name="Ibreve" format="2">
   <advance width="541"/>
   <unicode hex="012C"/>
+  <anchor x="271" y="1327" name="top"/>
+  <anchor x="271" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="147" y="876" type="line"/>
-      <point x="147" y="0" type="line"/>
-      <point x="395" y="124" type="line"/>
-      <point x="395" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="20" y="1257" type="line"/>
-      <point x="131" y="1070" type="line"/>
-      <point x="411" y="1070" type="line"/>
-      <point x="521" y="1257" type="line"/>
-      <point x="372" y="1257" type="line"/>
-      <point x="322" y="1198" type="line"/>
-      <point x="220" y="1198" type="line"/>
-      <point x="170" y="1257" type="line"/>
-    </contour>
+    <component base="I" xOffset="77"/>
+    <component base="uni0306" xOffset="271" yOffset="64"/>
   </outline>
 </glyph>

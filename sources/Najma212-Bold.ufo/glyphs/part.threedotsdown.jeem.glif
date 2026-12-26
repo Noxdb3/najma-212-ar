@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="part.threedotsdown.jeem" format="2">
+  <outline>
+    <contour>
+      <point x="1031" y="287" type="line"/>
+      <point x="994" y="167" type="line"/>
+      <point x="1091" y="93" type="line"/>
+      <point x="1189" y="167" type="line"/>
+      <point x="1152" y="287" type="line"/>
+    </contour>
+    <contour>
+      <point x="1272" y="287" type="line"/>
+      <point x="1235" y="167" type="line"/>
+      <point x="1333" y="93" type="line"/>
+      <point x="1430" y="167" type="line"/>
+      <point x="1393" y="287" type="line"/>
+    </contour>
+    <contour>
+      <point x="1152" y="93" type="line"/>
+      <point x="1115" y="-27" type="line"/>
+      <point x="1212" y="-102" type="line"/>
+      <point x="1309" y="-27" type="line"/>
+      <point x="1272" y="93" type="line"/>
+    </contour>
+  </outline>
+</glyph>

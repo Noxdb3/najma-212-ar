@@ -1,23 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iogonek.dotless" format="2">
   <advance width="312"/>
+  <anchor x="172" y="790" name="top"/>
+  <anchor x="172" y="-191" name="bottom"/>
   <outline>
-    <contour>
-      <point x="112" y="0" type="line"/>
-      <point x="232" y="60" type="line"/>
-      <point x="232" y="720" type="line"/>
-      <point x="112" y="660" type="line"/>
-    </contour>
-    <contour>
-      <point x="137" y="118" type="line"/>
-      <point x="20" y="28" type="line"/>
-      <point x="86" y="-121" type="line"/>
-      <point x="287" y="-121" type="line"/>
-      <point x="287" y="-53" type="line"/>
-      <point x="152" y="-53" type="line"/>
-      <point x="113" y="17" type="line"/>
-      <point x="229" y="120" type="line"/>
-    </contour>
+    <component base="dotlessi" xOffset="27"/>
+    <component base="uni0328.alt" xOffset="153" yOffset="110"/>
   </outline>
   <lib>
     <dict>

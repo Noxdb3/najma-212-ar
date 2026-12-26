@@ -2,27 +2,10 @@
 <glyph name="wcircumflex" format="2">
   <advance width="1006"/>
   <unicode hex="0175"/>
+  <anchor x="503" y="994" name="top"/>
+  <anchor x="503" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="186" y="720" type="line"/>
-      <point x="40" y="720" type="line"/>
-      <point x="215" y="0" type="line"/>
-      <point x="503" y="219" type="line"/>
-      <point x="792" y="0" type="line"/>
-      <point x="966" y="720" type="line"/>
-      <point x="820" y="720" type="line"/>
-      <point x="705" y="245" type="line"/>
-      <point x="503" y="398" type="line"/>
-      <point x="302" y="245" type="line"/>
-    </contour>
-    <contour>
-      <point x="282" y="770" type="line"/>
-      <point x="420" y="770" type="line"/>
-      <point x="503" y="843" type="line"/>
-      <point x="586" y="770" type="line"/>
-      <point x="724" y="770" type="line"/>
-      <point x="580" y="924" type="line"/>
-      <point x="427" y="924" type="line"/>
-    </contour>
+    <component base="w"/>
+    <component base="uni0302" xOffset="503" yOffset="-253"/>
   </outline>
 </glyph>

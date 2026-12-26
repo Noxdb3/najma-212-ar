@@ -2,25 +2,10 @@
 <glyph name="Tcaron" format="2">
   <advance width="1045"/>
   <unicode hex="0164"/>
+  <anchor x="562" y="1327" name="top"/>
+  <anchor x="522" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="25" y="1000" type="line"/>
-      <point x="197" y="759" type="line"/>
-      <point x="388" y="759" type="line"/>
-      <point x="388" y="0" type="line"/>
-      <point x="629" y="120" type="line"/>
-      <point x="629" y="759" type="line"/>
-      <point x="848" y="759" type="line"/>
-      <point x="1020" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="302" y="1257" type="line"/>
-      <point x="478" y="1070" type="line"/>
-      <point x="646" y="1070" type="line"/>
-      <point x="823" y="1257" type="line"/>
-      <point x="639" y="1257" type="line"/>
-      <point x="562" y="1191" type="line"/>
-      <point x="486" y="1257" type="line"/>
-    </contour>
+    <component base="T"/>
+    <component base="uni030C" xOffset="562" yOffset="64"/>
   </outline>
 </glyph>

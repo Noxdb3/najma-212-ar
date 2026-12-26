@@ -2,25 +2,11 @@
 <glyph name="racute" format="2">
   <advance width="657"/>
   <unicode hex="0155"/>
+  <anchor x="461" y="1015" name="top"/>
+  <anchor x="321" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="70" y="646" type="line"/>
-      <point x="70" y="0" type="line"/>
-      <point x="218" y="74" type="line"/>
-      <point x="218" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="195" y="416" type="line"/>
-      <point x="571" y="720" type="line"/>
-      <point x="352" y="720" type="line"/>
-      <point x="108" y="524" type="line"/>
-    </contour>
-    <contour>
-      <point x="286" y="790" type="line"/>
-      <point x="424" y="790" type="line"/>
-      <point x="637" y="945" type="line"/>
-      <point x="421" y="943" type="line"/>
-    </contour>
+    <component base="r"/>
+    <component base="acutecomb" xOffset="462" yOffset="-232"/>
   </outline>
   <lib>
     <dict>

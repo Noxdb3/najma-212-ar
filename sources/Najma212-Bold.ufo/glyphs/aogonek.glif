@@ -2,33 +2,11 @@
 <glyph name="aogonek" format="2">
   <advance width="817"/>
   <unicode hex="0105"/>
+  <anchor x="458" y="790" name="top"/>
+  <anchor x="408" y="-297" name="bottom"/>
   <outline>
-    <contour>
-      <point x="414" y="0" type="line"/>
-      <point x="576" y="97" type="line"/>
-      <point x="576" y="0" type="line"/>
-      <point x="777" y="0" type="line"/>
-      <point x="777" y="720" type="line"/>
-      <point x="182" y="720" type="line"/>
-      <point x="40" y="280" type="line"/>
-    </contour>
-    <contour>
-      <point x="324" y="532" type="line"/>
-      <point x="567" y="532" type="line"/>
-      <point x="567" y="334" type="line"/>
-      <point x="415" y="217" type="line"/>
-      <point x="265" y="349" type="line"/>
-    </contour>
-    <contour>
-      <point x="595" y="60" type="line"/>
-      <point x="446" y="-46" type="line"/>
-      <point x="532" y="-227" type="line"/>
-      <point x="786" y="-227" type="line"/>
-      <point x="786" y="-110" type="line"/>
-      <point x="633" y="-110" type="line"/>
-      <point x="609" y="-71" type="line"/>
-      <point x="758" y="59" type="line"/>
-    </contour>
+    <component base="a"/>
+    <component base="uni0328" xOffset="616" yOffset="27"/>
   </outline>
   <lib>
     <dict>

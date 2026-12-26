@@ -3,27 +3,7 @@
   <advance width="1068"/>
   <unicode hex="010F"/>
   <outline>
-    <contour>
-      <point x="789" y="161" type="line"/>
-      <point x="789" y="1026" type="line"/>
-      <point x="641" y="1100" type="line"/>
-      <point x="641" y="720" type="line"/>
-      <point x="193" y="720" type="line"/>
-      <point x="55" y="282" type="line"/>
-      <point x="423" y="0" type="line"/>
-    </contour>
-    <contour>
-      <point x="301" y="590" type="line"/>
-      <point x="641" y="590" type="line"/>
-      <point x="641" y="239" type="line"/>
-      <point x="438" y="156" type="line"/>
-      <point x="206" y="330" type="line"/>
-    </contour>
-    <contour>
-      <point x="891" y="1100" type="line"/>
-      <point x="885" y="840" type="line"/>
-      <point x="963" y="910" type="line"/>
-      <point x="1013" y="1100" type="line"/>
-    </contour>
+    <component base="d"/>
+    <component base="uni030C.alt" xOffset="949"/>
   </outline>
 </glyph>

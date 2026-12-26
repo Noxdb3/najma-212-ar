@@ -2,33 +2,11 @@
 <glyph name="uni06C2" format="2">
   <advance width="1014"/>
   <unicode hex="06C2"/>
+  <anchor x="519" y="1396" name="top"/>
+  <anchor x="507" y="-60" name="bottom"/>
   <outline>
-    <contour>
-      <point x="241" y="860" type="line"/>
-      <point x="77" y="328" type="line"/>
-      <point x="507" y="0" type="line"/>
-      <point x="937" y="328" type="line"/>
-      <point x="773" y="860" type="line"/>
-    </contour>
-    <contour>
-      <point x="345" y="720" type="line"/>
-      <point x="669" y="720" type="line"/>
-      <point x="774" y="381" type="line"/>
-      <point x="507" y="177" type="line"/>
-      <point x="240" y="381" type="line"/>
-    </contour>
-    <contour>
-      <point x="617" y="1336" type="line"/>
-      <point x="471" y="1336" type="line"/>
-      <point x="421" y="1176" type="line"/>
-      <point x="537" y="1090" type="line"/>
-      <point x="415" y="998" type="line"/>
-      <point x="379" y="882" type="line"/>
-      <point x="657" y="1090" type="line"/>
-      <point x="505" y="1204" type="line"/>
-      <point x="523" y="1264" type="line"/>
-      <point x="617" y="1264" type="line"/>
-    </contour>
+    <component base="uni0647"/>
+    <component base="part.hamza" xOffset="332" yOffset="10"/>
   </outline>
   <lib>
     <dict>

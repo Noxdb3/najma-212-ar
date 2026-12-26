@@ -2,29 +2,10 @@
 <glyph name="Ocircumflex" format="2">
   <advance width="1080"/>
   <unicode hex="00D4"/>
+  <anchor x="580" y="1294" name="top"/>
+  <anchor x="540" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="231" y="1000" type="line"/>
-      <point x="40" y="382" type="line"/>
-      <point x="540" y="0" type="line"/>
-      <point x="1040" y="382" type="line"/>
-      <point x="849" y="1000" type="line"/>
-    </contour>
-    <contour>
-      <point x="345" y="834" type="line"/>
-      <point x="735" y="834" type="line"/>
-      <point x="856" y="444" type="line"/>
-      <point x="540" y="202" type="line"/>
-      <point x="224" y="444" type="line"/>
-    </contour>
-    <contour>
-      <point x="359" y="1070" type="line"/>
-      <point x="497" y="1070" type="line"/>
-      <point x="580" y="1143" type="line"/>
-      <point x="663" y="1070" type="line"/>
-      <point x="801" y="1070" type="line"/>
-      <point x="656" y="1224" type="line"/>
-      <point x="504" y="1224" type="line"/>
-    </contour>
+    <component base="O"/>
+    <component base="uni0302" xOffset="580" yOffset="47"/>
   </outline>
 </glyph>

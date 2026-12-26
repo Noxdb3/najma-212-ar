@@ -2,18 +2,6 @@
 <glyph name="two.tab" format="2">
   <advance width="1020"/>
   <outline>
-    <contour>
-      <point x="75" y="790" type="line"/>
-      <point x="645" y="790" type="line"/>
-      <point x="675" y="690" type="line"/>
-      <point x="75" y="230" type="line"/>
-      <point x="75" y="0" type="line"/>
-      <point x="945" y="0" type="line"/>
-      <point x="795" y="210" type="line"/>
-      <point x="385" y="210" type="line"/>
-      <point x="915" y="620" type="line"/>
-      <point x="795" y="1000" type="line"/>
-      <point x="225" y="1000" type="line"/>
-    </contour>
+    <component base="two" xOffset="35"/>
   </outline>
 </glyph>

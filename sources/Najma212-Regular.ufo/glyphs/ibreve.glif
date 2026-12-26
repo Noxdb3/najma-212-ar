@@ -2,22 +2,10 @@
 <glyph name="ibreve" format="2">
   <advance width="480"/>
   <unicode hex="012D"/>
+  <anchor x="240" y="1098" name="top"/>
+  <anchor x="240" y="-70" name="bottom"/>
   <outline>
-    <contour>
-      <point x="166" y="646" type="line"/>
-      <point x="166" y="0" type="line"/>
-      <point x="314" y="74" type="line"/>
-      <point x="314" y="720" type="line"/>
-    </contour>
-    <contour>
-      <point x="20" y="943" type="line"/>
-      <point x="110" y="790" type="line"/>
-      <point x="370" y="790" type="line"/>
-      <point x="460" y="943" type="line"/>
-      <point x="349" y="943" type="line"/>
-      <point x="299" y="883" type="line"/>
-      <point x="181" y="883" type="line"/>
-      <point x="131" y="943" type="line"/>
-    </contour>
+    <component base="dotlessi" xOffset="81"/>
+    <component base="uni0306" xOffset="240" yOffset="-233"/>
   </outline>
 </glyph>
